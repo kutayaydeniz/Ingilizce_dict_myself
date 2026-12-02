@@ -1,0 +1,44 @@
+{
+  "timid": {
+    "kind": "adjective",
+    "ipa": "/ˈtɪmɪd/",
+    "translation": "çekingen, ürkek",
+    "definition": "Easily frightened or lacking the confidence to speak up or act.",
+    "synonyms": ["shy", "timorous", "bashful"],
+    "antonyms": ["bold", "confident"],
+    "literature": {
+      "quote": "She is very timid and silent.",
+      "translation": "Çok çekingen ve sessiz biri.",
+      "source": "Jane Austen · Emma, II. cilt, 15. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/158"
+    }
+  },
+  "reluctant": {
+    "kind": "adjective",
+    "ipa": "/rɪˈlʌktənt/",
+    "translation": "isteksiz, gönülsüz",
+    "definition": "Unwilling or hesitant to do something, even if you may end up doing it.",
+    "synonyms": ["unwilling", "disinclined"],
+    "antonyms": ["willing", "eager"],
+    "literature": {
+      "quote": "the dog that came out of the kennel was reverend-looking and reluctant to bark",
+      "translation": "Kulübesinden çıkan köpek vakur görünüyordu ve havlamaya isteksizdi.",
+      "source": "G. K. Chesterton · The Wisdom of Father Brown, 11. öykü",
+      "url": "https://www.gutenberg.org/ebooks/223"
+    }
+  },
+  "reckless": {
+    "kind": "adjective",
+    "ipa": "/ˈrekləs/",
+    "translation": "gözü kara, tehlikeyi umursamayan",
+    "definition": "Taking risks without giving enough thought to the danger or possible harm.",
+    "synonyms": ["rash", "foolhardy", "heedless"],
+    "antonyms": ["cautious", "careful"],
+    "literature": {
+      "quote": "After the fifth day he was reckless, and poked his head into the corner.",
+      "translation": "Beşinci günden sonra düşüncesizce davranıp başını köşeye doğru uzattı.",
+      "source": "G. K. Chesterton · The Ball and the Cross, 17. bölüm",
+      "url": "https://www.gutenberg.org/ebooks/5265"
+    }
+  }
+}

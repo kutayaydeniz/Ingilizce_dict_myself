@@ -195,3 +195,14 @@ progress { width: 100%; accent-color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.relations.grouped { display: grid; }
+.synonym-group { margin-bottom: 16px; }
+.synonym-group h3 { font-size: .95rem; margin: 0 0 7px; }
+.synonym-group p { font-size: .88rem; color: var(--muted); line-height: 1.55; margin: 6px 0 0; }
+.collocations { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.collocations dl { display: grid; gap: 8px; }
+.collocations dl div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 2px 12px; }
+.collocations dt { font-weight: 650; }
+.collocations dd { margin: 0; color: var(--muted); }
+.example-item + .example-item { border-top: 1px solid var(--line); margin-top: 13px; padding-top: 8px; }

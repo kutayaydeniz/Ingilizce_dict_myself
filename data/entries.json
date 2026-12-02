@@ -4,13 +4,132 @@
     "ipa": "/ˈtɪmɪd/",
     "translation": "çekingen, ürkek",
     "definition": "Easily frightened or lacking the confidence to speak up or act.",
-    "synonyms": ["shy", "timorous", "bashful"],
-    "antonyms": ["bold", "confident"],
-    "literature": {
-      "quote": "She is very timid and silent.",
-      "translation": "Çok çekingen ve sessiz biri.",
-      "source": "Jane Austen · Emma, II. cilt, 15. bölüm",
-      "url": "https://www.gutenberg.org/ebooks/158"
+    "antonyms": [
+      "bold",
+      "confident"
+    ],
+    "literature": [
+      {
+        "quote": "She is very timid and silent.",
+        "translation": "Çok çekingen ve sessiz biri.",
+        "source": "Jane Austen · Emma, II. cilt, 15. bölüm",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      },
+      {
+        "quote": "'It's--it's a very fine day!' said a timid voice at her side.",
+        "translation": "Yanı başında çekingen bir ses, ‘Hava… hava çok güzel!’ dedi.",
+        "source": "Lewis Carroll · Alice’s Adventures in Wonderland, 8. bölüm",
+        "url": "https://www.gutenberg.org/ebooks/11"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Sosyal çekingenlik",
+        "words": [
+          "shy",
+          "bashful",
+          "diffident",
+          "self-conscious"
+        ],
+        "note": "shy genel bir seçenek. bashful mahcubiyet, diffident (daha resmî) özgüven eksikliği, self-conscious ise başkalarının seni nasıl gördüğünü düşünmekten doğan rahatsızlık vurgular."
+      },
+      {
+        "label": "Korku ve ürkeklik",
+        "words": [
+          "timorous",
+          "fearful",
+          "skittish",
+          "fainthearted"
+        ],
+        "note": "timorous daha edebîdir. fearful korkuya, skittish kolay irkilmeye, fainthearted ise zor veya riskli bir durumda cesaret gösterememeye odaklanır."
+      },
+      {
+        "label": "Tereddüt ve temkin",
+        "words": [
+          "hesitant",
+          "tentative",
+          "overcautious"
+        ],
+        "note": "hesitant karar vermekte duraksayan birini, tentative çekinerek yapılan bir hareketi, overcautious ise gereğinden fazla temkinli bir yaklaşımı anlatabilir."
+      },
+      {
+        "label": "Kendini geri planda tutma",
+        "words": [
+          "unassertive",
+          "meek"
+        ],
+        "note": "unassertive fikrini veya isteklerini öne sürmemeyi, meek ise yumuşak başlılık ve boyun eğme eğilimini vurgular."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a timid child",
+        "translation": "çekingen bir çocuk"
+      },
+      {
+        "phrase": "a timid voice",
+        "translation": "çekingen bir ses tonu"
+      },
+      {
+        "phrase": "a timid smile",
+        "translation": "çekingen bir gülümseme"
+      },
+      {
+        "phrase": "a timid glance",
+        "translation": "ürkek bir bakış"
+      },
+      {
+        "phrase": "a timid knock",
+        "translation": "kapıya çekinerek vurma"
+      },
+      {
+        "phrase": "a timid response",
+        "translation": "çekingen bir karşılık"
+      },
+      {
+        "phrase": "a timid approach",
+        "translation": "fazla temkinli bir yaklaşım"
+      },
+      {
+        "phrase": "too timid to do something",
+        "translation": "bir şeyi yapamayacak kadar çekingen olmak"
+      },
+      {
+        "phrase": "timid around strangers",
+        "translation": "yabancıların yanında çekingen olmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She was too timid to ask the teacher for help.",
+        "translation": "Öğretmenden yardım istemeye çekindi."
+      },
+      {
+        "quote": "He gave me a timid smile and looked away.",
+        "translation": "Bana çekingen bir şekilde gülümsedi ve bakışlarını kaçırdı."
+      },
+      {
+        "quote": "The puppy was timid around strangers at first.",
+        "translation": "Yavru köpek başta yabancıların yanında ürkekti."
+      },
+      {
+        "quote": "A timid knock came from the other side of the door.",
+        "translation": "Kapının öte yanından çekingen bir tıklatma duyuldu."
+      },
+      {
+        "quote": "His timid response made it clear that he wasn't used to speaking up in meetings.",
+        "translation": "Çekingen yanıtından, toplantılarda söz almaya alışık olmadığı belliydi."
+      },
+      {
+        "quote": "Critics called the government's approach to the problem too timid.",
+        "translation": "Eleştirmenler hükümetin soruna yaklaşımını fazla temkinli buldu."
+      }
+    ],
+    "lyrics": {
+      "quote": "And with timid step I go--",
+      "translation": "Ve çekingen adımlarla ilerlerim.",
+      "source": "Gilbert ve Sullivan · The Sorcerer, II. perde, Dr. Daly’nin şarkısı",
+      "url": "https://www.gutenberg.org/ebooks/808"
     }
   },
   "reluctant": {

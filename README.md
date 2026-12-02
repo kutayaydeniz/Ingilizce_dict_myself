@@ -32,3 +32,7 @@ Vocab, içerikli kelimeleri en fazla 15 kelimelik bölümlere ayırır. Her quiz
 - **Şarkı sözleri:** Kelimenin geçtiği şarkılar Genius API ile bulunur, satır LRCLIB'den doğrulanır. Uygulamada şarkının tamamı değil, yalnızca ilgili satır ve kaynağı gösterilir.
 
 Her kelimenin hangi kaynaklardan derlendiği, kelime sayfasının altındaki notta yazar.
+
+## Yayın
+
+Site Cloudflare Workers üzerinde yayınlanır. `main` dalına yapılan her push, Cloudflare Workers Builds tarafından otomatik olarak `npx wrangler deploy` ile yayına alınır; ayrı bir build adımı yoktur. Hangi dosyaların yayına girmeyeceği `.assetsignore` dosyasında yazar.

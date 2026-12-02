@@ -1,12 +1,14 @@
 {
   "timid": {
     "kind": "adjective",
-    "ipa": "/ˈtɪmɪd/",
+    "ipa": "/ˈtɪmɪd/ · ABD /ˈtɪməd/",
     "translation": "çekingen, ürkek",
-    "definition": "Easily frightened or lacking the confidence to speak up or act.",
+    "definition": "Feeling or showing a lack of courage or confidence; easily frightened.",
     "antonyms": [
       "bold",
-      "confident"
+      "brave",
+      "confident",
+      "daring"
     ],
     "literature": [
       {
@@ -39,9 +41,22 @@
           "timorous",
           "fearful",
           "skittish",
-          "fainthearted"
+          "fainthearted",
+          "mousy",
+          "tremulous"
         ],
-        "note": "timorous daha edebîdir. fearful korkuya, skittish kolay irkilmeye, fainthearted ise zor veya riskli bir durumda cesaret gösterememeye odaklanır."
+        "note": "timorous daha edebîdir. fearful korkuya, skittish kolay irkilmeye, fainthearted zor bir durumda cesaret gösterememeye odaklanır. mousy fare gibi sessiz ve silik birini, tremulous ise korkudan titreyen bir sesi ya da hareketi anlatır."
+      },
+      {
+        "label": "Kaygı ve tedirginlik",
+        "words": [
+          "nervous",
+          "apprehensive",
+          "anxious",
+          "jittery",
+          "jumpy"
+        ],
+        "note": "Webster bunları 'ilgili kelimeler' arasında verir. timid bir kişilik özelliğidir, bunlar ise o anki ruh halini anlatır: nervous gergin, apprehensive kötü bir şey olacak diye endişeli, jittery/jumpy (gündelik dil) diken üstünde."
       },
       {
         "label": "Tereddüt ve temkin",
@@ -59,6 +74,17 @@
           "meek"
         ],
         "note": "unassertive fikrini veya isteklerini öne sürmemeyi, meek ise yumuşak başlılık ve boyun eğme eğilimini vurgular."
+      },
+      {
+        "label": "Korkaklık (sert, aşağılayıcı)",
+        "words": [
+          "cowardly",
+          "spineless",
+          "gutless",
+          "lily-livered",
+          "pusillanimous"
+        ],
+        "note": "Bunlar 'çekingen' değil 'korkak' demektir ve eleştiri ya da hakaret içerir. timid ise kibar ve tarafsızdır; birine timid demek onu aşağılamak sayılmaz. pusillanimous çok resmî/edebîdir."
       }
     ],
     "collocations": [
@@ -97,16 +123,39 @@
       {
         "phrase": "timid around strangers",
         "translation": "yabancıların yanında çekingen olmak"
+      },
+      {
+        "phrase": "a timid creature",
+        "translation": "ürkek bir yaratık/hayvan"
+      },
+      {
+        "phrase": "timid souls",
+        "translation": "çekingen, yüreksiz kimseler"
+      },
+      {
+        "phrase": "a timid policy",
+        "translation": "cesaretsiz, fazla temkinli bir politika"
       }
     ],
     "examples": [
       {
-        "quote": "She was too timid to ask the teacher for help.",
-        "translation": "Öğretmenden yardım istemeye çekindi."
+        "quote": "She's very timid and shy when meeting strangers.",
+        "translation": "Yabancılarla tanışırken çok çekingen ve utangaç oluyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
       },
       {
-        "quote": "He gave me a timid smile and looked away.",
-        "translation": "Bana çekingen bir şekilde gülümsedi ve bakışlarını kaçırdı."
+        "quote": "He gave her a timid smile.",
+        "translation": "Ona çekingen bir gülümsemeyle baktı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A timid rabbit hopped cautiously out of the hedge.",
+        "translation": "Ürkek bir tavşan çalılıktan temkinle zıplayarak çıktı.",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "She was too timid to ask the teacher for help.",
+        "translation": "Öğretmenden yardım istemeye çekindi."
       },
       {
         "quote": "The puppy was timid around strangers at first.",
@@ -130,15 +179,86 @@
       "translation": "Ve çekingen adımlarla ilerlerim.",
       "source": "Gilbert ve Sullivan · The Sorcerer, II. perde, Dr. Daly’nin şarkısı",
       "url": "https://www.gutenberg.org/ebooks/808"
-    }
+    },
+    "grammar": "more timid / most timid (timider / timidest da kullanılır)",
+    "forms": [
+      {
+        "word": "timidity",
+        "kind": "isim · sayılamaz",
+        "ipa": "/təˈmɪdəti/",
+        "translation": "çekingenlik, ürkeklik",
+        "example": {
+          "quote": "Her timidity made it hard for her to make new friends.",
+          "translation": "Çekingenliği yeni arkadaşlar edinmesini zorlaştırıyordu."
+        }
+      },
+      {
+        "word": "timidly",
+        "kind": "zarf",
+        "ipa": "/ˈtɪmədli/",
+        "translation": "çekinerek, ürkekçe",
+        "example": {
+          "quote": "She timidly entered the room.",
+          "translation": "Odaya çekinerek girdi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "timidness",
+        "kind": "isim",
+        "translation": "çekingenlik (timidity kadar yaygın değil)"
+      }
+    ],
+    "antonymGroups": [
+      {
+        "label": "Cesur ve atak",
+        "words": [
+          "bold",
+          "brave",
+          "daring",
+          "audacious",
+          "fearless",
+          "courageous"
+        ],
+        "note": "bold timid'in en doğrudan zıttıdır. audacious cüretkâr; bazen 'haddini aşan' olumsuz anlamı da taşır."
+      },
+      {
+        "label": "Özgüvenli",
+        "words": [
+          "confident",
+          "self-confident",
+          "self-assured",
+          "assured"
+        ],
+        "note": "timid'in 'özgüven eksikliği' anlamının zıttıdır."
+      },
+      {
+        "label": "Gözü kara, maceracı",
+        "words": [
+          "adventurous",
+          "venturesome",
+          "gutsy",
+          "plucky",
+          "spunky"
+        ],
+        "note": "gutsy, plucky ve spunky gündelik dildir; küçük ya da zayıf görünen birinin beklenmedik cesaretini över."
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı."
   },
   "reluctant": {
     "kind": "adjective",
     "ipa": "/rɪˈlʌktənt/",
     "translation": "isteksiz, gönülsüz",
     "definition": "Unwilling or hesitant to do something, even if you may end up doing it.",
-    "synonyms": ["unwilling", "disinclined"],
-    "antonyms": ["willing", "eager"],
+    "synonyms": [
+      "unwilling",
+      "disinclined"
+    ],
+    "antonyms": [
+      "willing",
+      "eager"
+    ],
     "literature": {
       "quote": "the dog that came out of the kennel was reverend-looking and reluctant to bark",
       "translation": "Kulübesinden çıkan köpek vakur görünüyordu ve havlamaya isteksizdi.",
@@ -151,8 +271,15 @@
     "ipa": "/ˈrekləs/",
     "translation": "gözü kara, tehlikeyi umursamayan",
     "definition": "Taking risks without giving enough thought to the danger or possible harm.",
-    "synonyms": ["rash", "foolhardy", "heedless"],
-    "antonyms": ["cautious", "careful"],
+    "synonyms": [
+      "rash",
+      "foolhardy",
+      "heedless"
+    ],
+    "antonyms": [
+      "cautious",
+      "careful"
+    ],
     "literature": {
       "quote": "After the fifth day he was reckless, and poked his head into the corner.",
       "translation": "Beşinci günden sonra düşüncesizce davranıp başını köşeye doğru uzattı.",

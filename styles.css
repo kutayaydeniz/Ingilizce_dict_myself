@@ -206,3 +206,11 @@ progress { width: 100%; accent-color: var(--ink); }
 .collocations dt { font-weight: 650; }
 .collocations dd { margin: 0; color: var(--muted); }
 .example-item + .example-item { border-top: 1px solid var(--line); margin-top: 13px; padding-top: 8px; }
+.grammar { font-size: .88rem; color: var(--muted); margin: 4px 0 14px; }
+.forms { border-top: 1px solid var(--line); padding-bottom: 14px; }
+.forms dl { display: grid; gap: 12px; margin: 0; }
+.forms dt span { color: var(--muted); font-size: .86rem; }
+.forms dd { margin: 3px 0 0; display: grid; gap: 2px; }
+.forms dd q { font-style: italic; }
+.forms dd span { color: var(--muted); font-size: .88rem; }
+.example cite { font-size: .86rem; color: var(--muted); font-style: normal; }

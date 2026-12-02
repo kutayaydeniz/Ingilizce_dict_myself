@@ -111,7 +111,8 @@ function start(words) {
       ...(quotes.length ? quotes.map(item => el('div', { class: 'example-item' },
         el('blockquote', { lang: 'en' }, '“' + item.quote + '”'),
         el('p', {}, item.translation),
-        ...(item.url ? [el('a', { href: item.url, target: '_blank', rel: 'noopener noreferrer' }, item.source)] : [])))
+        ...(item.url ? [el('a', { href: item.url, target: '_blank', rel: 'noopener noreferrer' }, item.source)]
+          : item.source ? [el('cite', {}, item.source)] : [])))
         : [el('p', {}, fallback)]));
   }
 
@@ -120,24 +121,33 @@ function start(words) {
   }
 
   function detail(entry, back, backLabel) {
-    const { word, ipa, definition, translation, synonyms, synonymGroups, antonyms,
-      collocations, examples, literature, lyrics } = entry;
+    const { word, ipa, definition, translation, synonyms, synonymGroups, antonyms, antonymGroups,
+      grammar, forms, collocations, examples, literature, lyrics, sourceNote } = entry;
     const top = heading(el('span', { lang: 'en' }, word), ipa ? 'sıfat · ' + ipa : 'İçerik henüz eklenmedi.', back, backLabel);
     if (!definition) {
       show(top);
       return;
     }
-    const closeWords = synonymGroups
-      ? synonymGroups.map(group => el('div', { class: 'synonym-group' },
-          el('h3', {}, group.label), chips(group.words), el('p', {}, group.note)))
-      : [chips(synonyms)];
+    const groups = list => list.map(group => el('div', { class: 'synonym-group' },
+      el('h3', {}, group.label), chips(group.words), el('p', {}, group.note)));
+    const closeWords = synonymGroups ? groups(synonymGroups) : [chips(synonyms)];
+    const opposites = antonymGroups ? groups(antonymGroups) : [chips(antonyms)];
 
     show(top, el('article', { class: 'entry' },
       el('p', { class: 'translation' }, translation),
       el('p', { class: 'definition', lang: 'en' }, definition),
-      el('div', { class: 'relations' + (synonymGroups ? ' grouped' : '') },
+      ...(grammar ? [el('p', { class: 'grammar' }, 'Dereceleme: ', el('span', { lang: 'en' }, grammar))] : []),
+      ...(forms?.length ? [el('section', { class: 'forms' },
+        el('h2', {}, 'Türetilmiş kelimeler'),
+        el('dl', {}, ...forms.map(form => el('div', {},
+          el('dt', {}, el('strong', { lang: 'en' }, form.word), ' ',
+            el('span', {}, [form.kind, form.ipa].filter(Boolean).join(' · '))),
+          el('dd', {}, form.translation,
+            ...(form.example ? [el('q', { lang: 'en' }, form.example.quote),
+              ...(form.example.translation ? [el('span', {}, form.example.translation)] : [])] : []))))))] : []),
+      el('div', { class: 'relations' + (synonymGroups || antonymGroups ? ' grouped' : '') },
         el('section', {}, el('h2', {}, 'Eş anlamlılar'), ...closeWords),
-        el('section', {}, el('h2', {}, 'Zıt anlamlılar'), chips(antonyms))),
+        el('section', {}, el('h2', {}, 'Zıt anlamlılar'), ...opposites)),
       ...(collocations?.length ? [el('section', { class: 'collocations' },
         el('h2', {}, 'Kalıplar · Collocations'),
         el('dl', {}, ...collocations.map(({ phrase, translation }) => el('div', {},
@@ -146,7 +156,7 @@ function start(words) {
       ...(examples?.length ? [example('Öğrenme cümleleri', examples)] : []),
       example('Edebî kullanım', literature, 'Edebî örnek eklenmedi.'),
       example('Şarkı sözü', lyrics, 'OneLook Lyrics erişimi olmadığı için örnek doğrulanamadı.'),
-      el('p', { class: 'source-note' }, 'Anlam kontrolü Princeton WordNet ile yapıldı. OneLook doğrulaması bekliyor.')));
+      el('p', { class: 'source-note' }, sourceNote || 'Anlam kontrolü Princeton WordNet ile yapıldı. OneLook doğrulaması bekliyor.')));
   }
 
   function units() {

@@ -1,0 +1,7 @@
+{
+  "name": "ingilizce-dict-myself",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Statik site: build adımı yok\""
+  }
+}

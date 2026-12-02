@@ -269,22 +269,195 @@
   "reckless": {
     "kind": "adjective",
     "ipa": "/ˈrekləs/",
-    "translation": "gözü kara, tehlikeyi umursamayan",
-    "definition": "Taking risks without giving enough thought to the danger or possible harm.",
-    "synonyms": [
-      "rash",
-      "foolhardy",
-      "heedless"
+    "translation": "pervasız, tehlikeyi umursamayan",
+    "definition": "Not showing proper concern about the possible bad results of your actions; foolishly bold.",
+    "grammar": "more reckless / most reckless",
+    "forms": [
+      {
+        "word": "recklessly",
+        "kind": "zarf",
+        "ipa": "/ˈrekləsli/",
+        "translation": "pervasızca, gözü kara bir şekilde",
+        "example": {
+          "quote": "They recklessly threw themselves into battle.",
+          "translation": "Kendilerini pervasızca savaşın ortasına attılar.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "recklessness",
+        "kind": "isim · sayılamaz",
+        "ipa": "/ˈrekləsnəs/",
+        "translation": "pervasızlık, düşüncesizlik",
+        "example": {
+          "quote": "Financial recklessness can ruin a company.",
+          "translation": "Mali pervasızlık bir şirketi batırabilir."
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Gözü kara, aşırı cüretkâr",
+        "words": [
+          "foolhardy",
+          "daredevil",
+          "devil-may-care",
+          "kamikaze",
+          "overbold",
+          "temerarious"
+        ],
+        "note": "Webster'ın 'aptalca cesur' anlamındaki eş anlamlıları. foolhardy en yaygın olanı ve aptalca riski vurgular. daredevil tehlikeli gösteriler yapan birini anlatır (isim olarak da kullanılır). devil-may-care 'bana ne' umursamazlığını, kamikaze ise kendini feda edercesine bir gözü karalığı anlatır. temerarious çok resmî ve nadirdir."
+      },
+      {
+        "label": "Aceleci, düşünmeden davranan",
+        "words": [
+          "rash",
+          "impetuous",
+          "impulsive",
+          "hasty",
+          "headlong",
+          "hotheaded"
+        ],
+        "note": "rash, reckless'a en yakın kelimedir: düşünmeden verilen ani bir karar ya da hareket. impetuous ve impulsive dürtüsellik, hotheaded çabuk parlama, headlong ise 'paldır küldür, dalarcasına' anlamı taşır."
+      },
+      {
+        "label": "Dikkatsiz, umursamaz",
+        "words": [
+          "careless",
+          "heedless",
+          "thoughtless",
+          "irresponsible",
+          "incautious",
+          "negligent"
+        ],
+        "note": "careless genel dikkatsizlik. heedless uyarıları duymazdan gelmeyi, irresponsible sorumsuzluğu vurgular. negligent hukukta 'ihmalkâr' anlamında kullanılır; reckless orada daha ağır bir suçlamadır (bilerek risk almak)."
+      },
+      {
+        "label": "Vurdumduymaz, kaygısız",
+        "words": [
+          "harum-scarum",
+          "madcap",
+          "happy-go-lucky",
+          "carefree"
+        ],
+        "note": "Daha hafif ve gündelik kelimeler. harum-scarum ve madcap delidolu, çılgınca davranışı; happy-go-lucky ve carefree ise tasasız bir kişiliği anlatır. Bu son ikisi olumlu da olabilir, reckless ise neredeyse her zaman olumsuzdur."
+      }
     ],
     "antonyms": [
       "cautious",
-      "careful"
+      "careful",
+      "prudent",
+      "responsible"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Dikkatli, temkinli",
+        "words": [
+          "careful",
+          "cautious",
+          "prudent",
+          "wary",
+          "circumspect",
+          "guarded",
+          "heedful"
+        ],
+        "note": "cautious ve careful en temel zıtlarıdır. prudent sağduyulu ve ileriyi düşünen, wary şüpheci ve tetikte, circumspect (resmî) her yönü hesaba katan anlamına gelir."
+      },
+      {
+        "label": "Sorumlu, aklı başında",
+        "words": [
+          "responsible",
+          "sensible",
+          "levelheaded",
+          "calm"
+        ],
+        "note": "Webster 'responsible'ı reckless'ın doğrudan zıttı olarak verir. sensible ve levelheaded aklı başında, soğukkanlı birini anlatır."
+      },
+      {
+        "label": "Aşırı ürkek (öbür uç)",
+        "words": [
+          "timid",
+          "timorous",
+          "overcautious"
+        ],
+        "note": "Webster bunları 'yakın zıt' olarak listeler: reckless gereğinden fazla risk alır, timid ise hiç almaz."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reckless driving",
+        "translation": "tehlikeli/dikkatsiz araç kullanma (trafik suçu)"
+      },
+      {
+        "phrase": "a reckless driver",
+        "translation": "pervasız bir sürücü"
+      },
+      {
+        "phrase": "reckless disregard for something",
+        "translation": "bir şeyi pervasızca hiçe sayma"
+      },
+      {
+        "phrase": "with reckless abandon",
+        "translation": "hiçbir şeyi umursamadan, kendini tamamen bırakarak"
+      },
+      {
+        "phrase": "reckless behaviour / conduct",
+        "translation": "pervasız davranış"
+      },
+      {
+        "phrase": "reckless spending",
+        "translation": "savurganca harcama"
+      },
+      {
+        "phrase": "reckless endangerment",
+        "translation": "başkalarının hayatını pervasızca tehlikeye atma (hukuk terimi)"
+      },
+      {
+        "phrase": "reckless courage / bravery",
+        "translation": "gözü kara cesaret"
+      },
+      {
+        "phrase": "reckless youth",
+        "translation": "pervasız gençlik"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He is a wild and reckless young man.",
+        "translation": "O, deli dolu ve pervasız bir genç adam.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She has gotten two tickets for reckless driving.",
+        "translation": "Tehlikeli araç kullanmaktan iki kez ceza yedi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He showed a reckless disregard for the safety of others.",
+        "translation": "Başkalarının güvenliğini pervasızca hiçe saydı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He spends money with reckless abandon.",
+        "translation": "Parayı hiç düşünmeden, saçıp savurarak harcıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The reckless skiers were making everyone nervous by schussing down the mountainside at lightning speed.",
+        "translation": "Pervasız kayakçılar yamaçtan şimşek hızıyla dümdüz aşağı kayarak herkesi tedirgin ediyordu.",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "It would be reckless to invest all your savings in a single company.",
+        "translation": "Bütün birikimini tek bir şirkete yatırmak pervasızlık olur."
+      }
     ],
     "literature": {
       "quote": "After the fifth day he was reckless, and poked his head into the corner.",
       "translation": "Beşinci günden sonra düşüncesizce davranıp başını köşeye doğru uzattı.",
       "source": "G. K. Chesterton · The Ball and the Cross, 17. bölüm",
       "url": "https://www.gutenberg.org/ebooks/5265"
-    }
+    },
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı."
   }
 }

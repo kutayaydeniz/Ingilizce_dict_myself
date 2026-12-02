@@ -174,12 +174,19 @@
         "translation": "Eleştirmenler hükümetin soruna yaklaşımını fazla temkinli buldu."
       }
     ],
-    "lyrics": {
-      "quote": "And with timid step I go--",
-      "translation": "Ve çekingen adımlarla ilerlerim.",
-      "source": "Gilbert ve Sullivan · The Sorcerer, II. perde, Dr. Daly’nin şarkısı",
-      "url": "https://www.gutenberg.org/ebooks/808"
-    },
+    "lyrics": [
+      {
+        "quote": "And with timid step I go--",
+        "translation": "Ve çekingen adımlarla ilerlerim.",
+        "source": "Gilbert ve Sullivan · The Sorcerer, II. perde, Dr. Daly’nin şarkısı",
+        "url": "https://www.gutenberg.org/ebooks/808"
+      },
+      {
+        "quote": "Wanna let these feelings show but I'm timid",
+        "translation": "Bu duyguları göstermek istiyorum ama çekiniyorum.",
+        "source": "Kiarrah Ireland · Timid · sözler LRCLIB ile doğrulandı"
+      }
+    ],
     "grammar": "more timid / most timid (timider / timidest da kullanılır)",
     "forms": [
       {
@@ -244,7 +251,7 @@
         "note": "gutsy, plucky ve spunky gündelik dildir; küçük ya da zayıf görünen birinin beklenmedik cesaretini över."
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı."
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkı sözleri LRCLIB'den doğrulandı."
   },
   "reluctant": {
     "kind": "adjective",
@@ -419,13 +426,25 @@
         "translation": "Espriyi duyunca yüzünde bastırmaya çalıştığı bir gülümseme belirdi."
       }
     ],
-    "lyrics": {
-      "quote": "Our sister love so true and deep From many an eye unused to weep Hath oft beguiled The coy reluctant tear!",
-      "translation": "İçten ve derin kardeş sevgimiz, ağlamaya alışkın olmayan nice gözden dökülmeye direnen o nazlı yaşı akıtmıştır.",
-      "source": "Gilbert ve Sullivan · The Grand Duke, Julia’nın şarkısı",
-      "url": "https://www.gutenberg.org/ebooks/808"
-    },
-    "sourceNote": "Anlam ve yakın anlamlılar WordNet ile karşılaştırıldı. Öğrenme cümleleri ve kalıp örnekleri bu sözlük için yazıldı. Edebî alıntılar ve şarkı sözü Project Gutenberg metinlerinden doğrulandı."
+    "lyrics": [
+      {
+        "quote": "Song for the reluctant heroes",
+        "translation": "İsteksiz kahramanlar için bir şarkı.",
+        "source": "Hiroyuki Sawano · The Reluctant Heroes (Attack on Titan) · sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "I'm reluctant to change",
+        "translation": "Değişmeye pek gönüllü değilim.",
+        "source": "Monrroe & Duskee ft. Nina Arya · Reluctant · sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Our sister love so true and deep From many an eye unused to weep Hath oft beguiled The coy reluctant tear!",
+        "translation": "İçten ve derin kardeş sevgimiz, ağlamaya alışkın olmayan nice gözden dökülmeye direnen o nazlı yaşı akıtmıştır.",
+        "source": "Gilbert ve Sullivan · The Grand Duke, Julia’nın şarkısı",
+        "url": "https://www.gutenberg.org/ebooks/808"
+      }
+    ],
+    "sourceNote": "Anlam ve yakın anlamlılar WordNet ile karşılaştırıldı. Öğrenme cümleleri ve kalıp örnekleri bu sözlük için yazıldı. Edebî alıntılar ve Gilbert ve Sullivan şarkısı Project Gutenberg'den, diğer şarkı sözleri LRCLIB'den doğrulandı."
   },
   "reckless": {
     "kind": "adjective",
@@ -619,6 +638,18 @@
       "source": "G. K. Chesterton · The Ball and the Cross, 17. bölüm",
       "url": "https://www.gutenberg.org/ebooks/5265"
     },
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı."
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkı sözleri LRCLIB'den doğrulandı.",
+    "lyrics": [
+      {
+        "quote": "How could you be so reckless with my heart?",
+        "translation": "Kalbime karşı nasıl bu kadar pervasız olabildin?",
+        "source": "Madison Beer · Reckless · sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Don't be so reckless",
+        "translation": "Bu kadar pervasız olma.",
+        "source": "Australian Crawl · Reckless · sözler LRCLIB ile doğrulandı"
+      }
+    ]
   }
 }

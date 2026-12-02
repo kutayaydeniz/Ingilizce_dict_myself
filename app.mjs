@@ -155,7 +155,7 @@ function start(words) {
       el('h2', {}, 'Kullanım örnekleri'),
       ...(examples?.length ? [example('Öğrenme cümleleri', examples)] : []),
       example('Edebî kullanım', literature, 'Edebî örnek eklenmedi.'),
-      example('Şarkı sözü', lyrics, 'OneLook Lyrics erişimi olmadığı için örnek doğrulanamadı.'),
+      example('Şarkı sözleri', lyrics, 'Henüz şarkı sözü örneği eklenmedi.'),
       el('p', { class: 'source-note' }, sourceNote || 'Anlam kontrolü Princeton WordNet ile yapıldı. OneLook doğrulaması bekliyor.')));
   }
 

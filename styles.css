@@ -239,3 +239,5 @@ progress { width: 100%; accent-color: var(--ink); }
 .answer.small { padding: 4px 10px; font-size: .85rem; width: auto; }
 .mark { font-weight: 700; font-size: .9rem; }
 .mark.revealed { color: var(--muted); }
+.blank { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ink); text-align: center; margin: 0 4px; }
+.answer.picked { background: var(--sky); border-color: var(--ink); }

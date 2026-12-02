@@ -179,7 +179,27 @@ function start(words, grammar) {
 
   const cleanAnswer = text => text.trim().toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/[.?!]+$/, '');
 
+  function choiceItem(item) {
+    const [before, after = ''] = item.prompt.split('___');
+    const mark = el('span', { class: 'mark', role: 'status' });
+    const options = item.options.map(option => button(option, () => {
+      const right = item.answers.includes(option);
+      mark.textContent = right ? '✓' : '✗ ' + item.answers.join(' / ');
+      mark.className = 'mark ' + (right ? 'correct' : 'incorrect');
+      options.forEach(other => other.classList.toggle('picked', other === node(option)));
+    }, 'answer small'));
+    const node = option => options[item.options.indexOf(option)];
+    const box = el('div', { class: 'gap-item' },
+      el('p', { lang: 'en' }, before, el('span', { class: 'blank' }, '…'), after), ...options, mark);
+    box.reveal = () => {
+      mark.textContent = item.answers.join(' / ');
+      mark.className = 'mark revealed';
+    };
+    return box;
+  }
+
   function exerciseItem(item) {
+    if (item.options) return choiceItem(item);
     const [before, after = ''] = item.prompt.split('___');
     const input = el('input', { autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': 'Cevap', lang: 'en' });
     const mark = el('span', { class: 'mark', role: 'status' });

@@ -247,5 +247,284 @@
         ]
       }
     ]
+  },
+  {
+    "id": "much-many-few-little",
+    "title": "much, many, little, few, a lot, plenty",
+    "source": "English Grammar in Use (5. baskı) · Unit 87",
+    "summary": "much / little → sayılamayan, many / few → çoğul sayılabilen, a lot of / lots of / plenty of → ikisi de. Olumlu cümlede much yerine a lot (of) (too / so / as much hariç). Başında a varsa (a few, a little) 'biraz, yetiyor'; a yoksa 'çok az, yetmiyor'.",
+    "sections": [
+      {
+        "title": "1 · Hangi isimle?",
+        "text": "Önce ismin sayılıp sayılamadığına bak. plenty of = gerekenden fazla, bol bol.",
+        "patterns": [
+          "much / little + sayılamayan",
+          "many / few + çoğul isim",
+          "a lot of / lots of / plenty of + ikisi de"
+        ],
+        "examples": [
+          {
+            "en": "I don't have much time.",
+            "tr": "Fazla vaktim yok."
+          },
+          {
+            "en": "She has many friends.",
+            "tr": "Birçok arkadaşı var."
+          },
+          {
+            "en": "Don't hurry. We've got plenty of time.",
+            "tr": "Acele etme. Bol bol vaktimiz var."
+          }
+        ]
+      },
+      {
+        "title": "2 · Olumlu cümlede much değil, a lot (of)",
+        "text": "much soru ve olumsuz cümlede doğaldır, olumlu cümlede (özellikle konuşmada) pek kullanılmaz. Fiili nitelerken tek başına a lot denir. many ve a lot of ise her tür cümlede kullanılır.",
+        "patterns": [
+          "We didn't spend much. ↔ We spent a lot.",
+          "too much / so much / as much → olumluda da olur",
+          "many years (a lot of years değil)"
+        ],
+        "examples": [
+          {
+            "en": "Do you see David much? — I see him a lot.",
+            "tr": "David'i sık görür müsün? — Evet, sık sık görürüm."
+          },
+          {
+            "en": "We spent too much money.",
+            "tr": "Çok fazla para harcadık."
+          },
+          {
+            "en": "There aren't many / a lot of tourists here.",
+            "tr": "Burada pek turist yok."
+          }
+        ]
+      },
+      {
+        "title": "3 · few / little ile a few / a little",
+        "text": "a yoksa olumsuz bir anlam taşır: çok az, yetmiyor (genelde very few / very little). a varsa olumludur: az ama var, yetiyor. only'den sonra hep a gelir: only a few, only a little. quite a few ise 'epey, bir hayli' demektir.",
+        "patterns": [
+          "few / little = çok az (yetmez)",
+          "a few / a little = biraz (yeter)",
+          "only a few / only a little",
+          "quite a few = epey"
+        ],
+        "examples": [
+          {
+            "en": "He spoke little English, so it was difficult to communicate.",
+            "tr": "Çok az İngilizce biliyordu, anlaşmak zordu."
+          },
+          {
+            "en": "He spoke a little English, so we could communicate.",
+            "tr": "Biraz İngilizce biliyordu, anlaşabildik."
+          },
+          {
+            "en": "I have a few friends here and we meet quite often.",
+            "tr": "Burada birkaç arkadaşım var, sık sık buluşuyoruz."
+          }
+        ]
+      },
+      {
+        "title": "Ek · some, any, a number of",
+        "text": "Bu ünitede yok ama yakından ilgili. some ve any iki tür isimle de kullanılır. some olumlu cümlede, teklifte ve ricada; any olumsuz cümlede ve soruda. a number of = birçok, sadece çoğul sayılabilen isimle ve çoğul fiille (ama the number of … is: tekil fiil).",
+        "patterns": [
+          "Would you like some coffee?",
+          "There isn't any milk.",
+          "A number of people were late."
+        ],
+        "examples": [
+          {
+            "en": "Could I borrow some money?",
+            "tr": "Biraz borç alabilir miyim?"
+          },
+          {
+            "en": "Is there any money in your account?",
+            "tr": "Hesabında hiç para var mı?"
+          }
+        ]
+      }
+    ],
+    "compare": [
+      {
+        "form": "much",
+        "after": "sayılamayan",
+        "link": "soru / olumsuz (olumluda: too/so/as much)",
+        "use": "çok"
+      },
+      {
+        "form": "many",
+        "after": "çoğul sayılabilen",
+        "link": "her tür cümle",
+        "use": "çok"
+      },
+      {
+        "form": "a lot of / lots of",
+        "after": "ikisi de",
+        "link": "her tür cümle",
+        "use": "çok"
+      },
+      {
+        "form": "a lot",
+        "after": "fiilden sonra",
+        "link": "her tür cümle",
+        "use": "çok (He travels a lot)"
+      },
+      {
+        "form": "plenty of",
+        "after": "ikisi de",
+        "link": "her tür cümle",
+        "use": "bol, fazlasıyla"
+      },
+      {
+        "form": "little / a little",
+        "after": "sayılamayan",
+        "link": "—",
+        "use": "çok az / biraz"
+      },
+      {
+        "form": "few / a few",
+        "after": "çoğul sayılabilen",
+        "link": "—",
+        "use": "çok az / birkaç"
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "My mother drinks much tea.",
+        "right": "My mother drinks a lot of tea.",
+        "note": "Olumlu cümlede much doğal değil."
+      },
+      {
+        "wrong": "He travels much.",
+        "right": "He travels a lot.",
+        "note": "Fiili nitelerken a lot."
+      },
+      {
+        "wrong": "I don't know much people.",
+        "right": "I don't know many people.",
+        "note": "people sayılabilir → many."
+      },
+      {
+        "wrong": "I know only few words.",
+        "right": "I only know a few words.",
+        "note": "only'den sonra a few / a little."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "much yerine doğrusunu yaz",
+        "source": "87.1",
+        "instruction": "Bu cümlelerde much yanlış ya da doğal değil. Örnek: My mother drinks much tea. → a lot of",
+        "items": [
+          {
+            "prompt": "It cost ___ to repair the car.",
+            "answers": [
+              "a lot",
+              "a lot of money"
+            ]
+          },
+          {
+            "prompt": "You have ___ luggage. Let me help you.",
+            "answers": [
+              "a lot of",
+              "lots of"
+            ]
+          },
+          {
+            "prompt": "I don't know ___ people in this town.",
+            "answers": [
+              "many",
+              "a lot of",
+              "lots of"
+            ]
+          },
+          {
+            "prompt": "Mike likes travelling. He travels ___.",
+            "answers": [
+              "a lot",
+              "lots"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hangisi doğru?",
+        "source": "87.4",
+        "instruction": "Örnek: She's lucky. She has few problems.",
+        "items": [
+          {
+            "prompt": "Can you lend me ___ dollars?",
+            "options": [
+              "few",
+              "a few"
+            ],
+            "answers": [
+              "a few"
+            ]
+          },
+          {
+            "prompt": "It was the middle of the night, so there was ___ traffic.",
+            "options": [
+              "little",
+              "a little"
+            ],
+            "answers": [
+              "little"
+            ]
+          },
+          {
+            "prompt": "I can't give you a decision yet. I need ___ time to think.",
+            "options": [
+              "little",
+              "a little"
+            ],
+            "answers": [
+              "a little"
+            ]
+          },
+          {
+            "prompt": "It was a surprise that he won the game. ___ people expected him to win.",
+            "options": [
+              "Few",
+              "A few"
+            ],
+            "answers": [
+              "Few"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "little / a little / few / a few",
+        "source": "87.5",
+        "instruction": "Örnek: Gary is very busy with his job. He has little time for other things.",
+        "items": [
+          {
+            "prompt": "Listen carefully. I'm going to give you ___ advice.",
+            "answers": [
+              "a little"
+            ]
+          },
+          {
+            "prompt": "It's not a very interesting place, so ___ tourists visit.",
+            "answers": [
+              "few"
+            ]
+          },
+          {
+            "prompt": "I don't think Amy would be a good teacher. She has ___ patience.",
+            "answers": [
+              "little"
+            ]
+          },
+          {
+            "prompt": "I know Hong Kong quite well. I've been there ___ times.",
+            "answers": [
+              "a few"
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]

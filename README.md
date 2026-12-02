@@ -24,4 +24,11 @@ Tarayıcıda [http://127.0.0.1:3000/](http://127.0.0.1:3000/) adresini açın. *
 
 Vocab, içerikli kelimeleri en fazla 15 kelimelik bölümlere ayırır. Her quiz seçilen bölümdeki her kelimeyi bir kez sorar.
 
-Başlangıç kelimelerinin anlamları Princeton WordNet, edebî alıntıları Project Gutenberg üzerinden doğrulandı. OneLook doğrulaması ve şarkı sözü örnekleri bekliyor.
+## Kaynaklar
+
+- **Tanım, telaffuz, türetilmiş kelimeler, eş ve zıt anlamlılar:** Merriam-Webster Learner's Dictionary ve Thesaurus API'si.
+- **Kalıplar (collocations):** Datamuse.
+- **Edebî alıntılar:** Project Gutenberg.
+- **Şarkı sözleri:** Kelimenin geçtiği şarkılar Genius API ile bulunur, satır LRCLIB'den doğrulanır. Uygulamada şarkının tamamı değil, yalnızca ilgili satır ve kaynağı gösterilir.
+
+Her kelimenin hangi kaynaklardan derlendiği, kelime sayfasının altındaki notta yazar.

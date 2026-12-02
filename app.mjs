@@ -123,7 +123,9 @@ function start(words) {
   function detail(entry, back, backLabel) {
     const { word, ipa, definition, translation, synonyms, synonymGroups, antonyms, antonymGroups,
       grammar, forms, collocations, examples, literature, lyrics, sourceNote } = entry;
-    const top = heading(el('span', { lang: 'en' }, word), ipa ? 'sıfat · ' + ipa : 'İçerik henüz eklenmedi.', back, backLabel);
+    const kinds = { adjective: 'sıfat', noun: 'isim', verb: 'fiil', adverb: 'zarf', phrase: 'kalıp', idiom: 'deyim' };
+    const label = [kinds[entry.kind] || entry.kind, ipa].filter(Boolean).join(' · ');
+    const top = heading(el('span', { lang: 'en' }, word), definition ? label : 'İçerik henüz eklenmedi.', back, backLabel);
     if (!definition) {
       show(top);
       return;
@@ -156,7 +158,7 @@ function start(words) {
       ...(examples?.length ? [example('Öğrenme cümleleri', examples)] : []),
       example('Edebî kullanım', literature, 'Edebî örnek eklenmedi.'),
       example('Şarkı sözleri', lyrics, 'Henüz şarkı sözü örneği eklenmedi.'),
-      el('p', { class: 'source-note' }, sourceNote || 'Anlam kontrolü Princeton WordNet ile yapıldı. OneLook doğrulaması bekliyor.')));
+      el('p', { class: 'source-note' }, sourceNote || 'Kaynak notu eklenmedi.')));
   }
 
   function units() {

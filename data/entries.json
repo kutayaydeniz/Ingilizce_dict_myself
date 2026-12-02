@@ -250,21 +250,182 @@
     "kind": "adjective",
     "ipa": "/rɪˈlʌktənt/",
     "translation": "isteksiz, gönülsüz",
-    "definition": "Unwilling or hesitant to do something, even if you may end up doing it.",
-    "synonyms": [
-      "unwilling",
-      "disinclined"
+    "definition": "Unwilling or hesitant to do something, though you may still do it.",
+    "literature": [
+      {
+        "quote": "the dog that came out of the kennel was reverend-looking and reluctant to bark",
+        "translation": "Kulübesinden çıkan köpek vakur görünüyordu ve havlamaya isteksizdi.",
+        "source": "G. K. Chesterton · The Wisdom of Father Brown, 11. öykü",
+        "url": "https://www.gutenberg.org/ebooks/223"
+      },
+      {
+        "quote": "This, though late, and reluctant, and ungracious, was yet better than nothing, and her spirits improved.",
+        "translation": "Bu gecikmiş, gönülsüz ve nezaketsiz reverans hiç yoktan iyiydi; morali düzeldi.",
+        "source": "Jane Austen · Persuasion, 20. bölüm",
+        "url": "https://www.gutenberg.org/ebooks/105"
+      }
     ],
-    "antonyms": [
-      "willing",
-      "eager"
+    "grammar": "more reluctant / most reluctant",
+    "forms": [
+      {
+        "word": "reluctance",
+        "kind": "isim · genellikle sayılamaz",
+        "ipa": "/rɪˈlʌktəns/",
+        "translation": "isteksizlik, gönülsüzlük",
+        "example": {
+          "quote": "Her reluctance to ask for help surprised me.",
+          "translation": "Yardım istemeye yanaşmaması beni şaşırttı."
+        }
+      },
+      {
+        "word": "reluctantly",
+        "kind": "zarf",
+        "ipa": "/rɪˈlʌktəntli/",
+        "translation": "istemeyerek, gönülsüzce",
+        "example": {
+          "quote": "He reluctantly agreed to stay another night.",
+          "translation": "Bir gece daha kalmayı istemeye istemeye kabul etti."
+        }
+      }
     ],
-    "literature": {
-      "quote": "the dog that came out of the kennel was reverend-looking and reluctant to bark",
-      "translation": "Kulübesinden çıkan köpek vakur görünüyordu ve havlamaya isteksizdi.",
-      "source": "G. K. Chesterton · The Wisdom of Father Brown, 11. öykü",
-      "url": "https://www.gutenberg.org/ebooks/223"
-    }
+    "synonymGroups": [
+      {
+        "label": "İsteksizlik ve gönülsüzlük",
+        "words": [
+          "unwilling",
+          "disinclined",
+          "loath"
+        ],
+        "note": "unwilling bazen daha güçlüdür ve reddetme çağrışımı yapar. disinclined daha resmî ve ılımlıdır. loath güçlü bir isteksizlik belirtir ve çoğunlukla loath to do something kalıbında kullanılır."
+      },
+      {
+        "label": "Tereddüt ve çekince",
+        "words": [
+          "hesitant",
+          "reticent",
+          "wary"
+        ],
+        "note": "hesitant kararsızlığı vurgular. reticent özellikle konuşmaya veya bilgi paylaşmaya isteksizlikle, wary ise risk ya da güvensizlikten doğan temkinle örtüşür."
+      },
+      {
+        "label": "İşin gönülsüzce yapılması",
+        "words": [
+          "grudging",
+          "half-hearted"
+        ],
+        "note": "grudging, reluctant agreement gibi kalıplarda içerlemeden doğan gönülsüzlüğü vurgular. half-hearted, yapılan bir girişimin veya verilen desteğin isteksiz olduğunu anlatır."
+      }
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yapmaya hazır olma",
+        "words": [
+          "willing",
+          "ready"
+        ],
+        "note": "willing en doğrudan zıttır. ready, istekli veya hazır olma bağlamında yaklaşır."
+      },
+      {
+        "label": "Heves ve istek",
+        "words": [
+          "eager",
+          "keen",
+          "enthusiastic"
+        ],
+        "note": "eager ve keen daha güçlü istek belirtir. enthusiastic, bir fikir ya da etkinliğe duyulan heyecanı vurgular."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "be reluctant to do something",
+        "translation": "bir şeyi yapmaya yanaşmamak"
+      },
+      {
+        "phrase": "seem reluctant to do something",
+        "translation": "bir şeyi yapmaya isteksiz görünmek"
+      },
+      {
+        "phrase": "reluctant to admit a mistake",
+        "translation": "hatasını kabul etmeye yanaşmayan"
+      },
+      {
+        "phrase": "reluctant to ask for help",
+        "translation": "yardım istemeye çekinen"
+      },
+      {
+        "phrase": "reluctant to commit",
+        "translation": "taahhütte bulunmaya isteksiz"
+      },
+      {
+        "phrase": "reluctant to share details",
+        "translation": "ayrıntıları paylaşmaya yanaşmayan"
+      },
+      {
+        "phrase": "reluctant to give up",
+        "translation": "vazgeçmeye gönlü olmayan"
+      },
+      {
+        "phrase": "increasingly reluctant",
+        "translation": "giderek daha isteksiz"
+      },
+      {
+        "phrase": "a reluctant participant",
+        "translation": "gönülsüz bir katılımcı"
+      },
+      {
+        "phrase": "a reluctant witness",
+        "translation": "tanıklık etmeye yanaşmayan biri"
+      },
+      {
+        "phrase": "reluctant agreement",
+        "translation": "gönülsüzce verilen onay"
+      },
+      {
+        "phrase": "a reluctant smile",
+        "translation": "isteksizce beliren bir gülümseme"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I was reluctant to accept the offer without seeing the contract.",
+        "translation": "Sözleşmeyi görmeden teklifi kabul etmeye yanaşmadım."
+      },
+      {
+        "quote": "She seemed reluctant to ask for help, even though she needed it.",
+        "translation": "Yardıma ihtiyacı olmasına rağmen yardım istemeye çekiniyor gibiydi."
+      },
+      {
+        "quote": "The witness was reluctant to share details in front of the cameras.",
+        "translation": "Tanık kameraların önünde ayrıntıları paylaşmaya yanaşmadı."
+      },
+      {
+        "quote": "I'm reluctant to commit until I know how much time it will take.",
+        "translation": "Ne kadar zaman alacağını öğrenmeden söz vermek istemiyorum."
+      },
+      {
+        "quote": "As costs rose, investors became increasingly reluctant to fund the project.",
+        "translation": "Maliyetler arttıkça yatırımcılar projeyi finanse etmeye giderek daha isteksiz davrandı."
+      },
+      {
+        "quote": "He was a reluctant participant in the team-building exercise.",
+        "translation": "Ekip kaynaştırma etkinliğine gönülsüzce katıldı."
+      },
+      {
+        "quote": "The committee's reluctant agreement came after hours of debate.",
+        "translation": "Kurul, saatler süren tartışmanın ardından gönülsüzce onay verdi."
+      },
+      {
+        "quote": "A reluctant smile crossed her face when she heard the joke.",
+        "translation": "Espriyi duyunca yüzünde bastırmaya çalıştığı bir gülümseme belirdi."
+      }
+    ],
+    "lyrics": {
+      "quote": "Our sister love so true and deep From many an eye unused to weep Hath oft beguiled The coy reluctant tear!",
+      "translation": "İçten ve derin kardeş sevgimiz, ağlamaya alışkın olmayan nice gözden dökülmeye direnen o nazlı yaşı akıtmıştır.",
+      "source": "Gilbert ve Sullivan · The Grand Duke, Julia’nın şarkısı",
+      "url": "https://www.gutenberg.org/ebooks/808"
+    },
+    "sourceNote": "Anlam ve yakın anlamlılar WordNet ile karşılaştırıldı. Öğrenme cümleleri ve kalıp örnekleri bu sözlük için yazıldı. Edebî alıntılar ve şarkı sözü Project Gutenberg metinlerinden doğrulandı."
   },
   "reckless": {
     "kind": "adjective",

@@ -176,15 +176,25 @@
     ],
     "lyrics": [
       {
+        "quote": "Timid and shy and scared are you",
+        "translation": "Çekingen, utangaç ve korkmuşsun.",
+        "source": "Dan Truhitte · Sixteen Going On Seventeen (The Sound of Music) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Timid heart, hide my scars",
+        "translation": "Ürkek kalp, sakla yaralarımı.",
+        "source": "Pentatonix · Water · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Don't know why you acting so timid",
+        "translation": "Neden bu kadar çekingen davrandığını anlamıyorum.",
+        "source": "Tinashe · Just a Taste · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
         "quote": "And with timid step I go--",
         "translation": "Ve çekingen adımlarla ilerlerim.",
         "source": "Gilbert ve Sullivan · The Sorcerer, II. perde, Dr. Daly’nin şarkısı",
         "url": "https://www.gutenberg.org/ebooks/808"
-      },
-      {
-        "quote": "Wanna let these feelings show but I'm timid",
-        "translation": "Bu duyguları göstermek istiyorum ama çekiniyorum.",
-        "source": "Kiarrah Ireland · Timid · sözler LRCLIB ile doğrulandı"
       }
     ],
     "grammar": "more timid / most timid (timider / timidest da kullanılır)",
@@ -251,7 +261,7 @@
         "note": "gutsy, plucky ve spunky gündelik dildir; küçük ya da zayıf görünen birinin beklenmedik cesaretini över."
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkı sözleri LRCLIB'den doğrulandı."
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı."
   },
   "reluctant": {
     "kind": "adjective",

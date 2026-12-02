@@ -1,0 +1,251 @@
+[
+  {
+    "id": "prefer-would-rather",
+    "title": "prefer ve would rather",
+    "source": "English Grammar in Use (5. baskı) · Unit 59",
+    "summary": "Genel tercih → prefer. Şu anki istek → would prefer to / would rather. Başkasının ne yapmasını istediğin → I'd rather + kişi + geçmiş zaman.",
+    "sections": [
+      {
+        "title": "1 · prefer: genel olarak neyi seversin",
+        "text": "Genel, her zaman geçerli tercihler için. prefer to do ile prefer doing aynı anlamdadır. Karşılaştırmada isim ya da -ing'den sonra to, to + fiil'den sonra rather than gelir. Tek başına than kullanılmaz.",
+        "patterns": [
+          "prefer something to something else",
+          "prefer doing to doing",
+          "prefer doing rather than (doing)",
+          "prefer to do rather than (do)"
+        ],
+        "examples": [
+          {
+            "en": "I prefer tea to coffee.",
+            "tr": "Çayı kahveye tercih ederim."
+          },
+          {
+            "en": "I prefer driving to travelling by train.",
+            "tr": "Araba kullanmayı trenle gitmeye tercih ederim."
+          },
+          {
+            "en": "I prefer to drive rather than travel by train.",
+            "tr": "Trenle gitmektense araba kullanmayı tercih ederim."
+          }
+        ]
+      },
+      {
+        "title": "2 · would prefer: şu an, bu durumda ne istersin",
+        "text": "Belirli bir an için tercih. Arkasından genellikle to + fiil gelir (would prefer doing pek kullanılmaz).",
+        "patterns": [
+          "I'd prefer to do",
+          "I'd prefer to do … rather than (do) …"
+        ],
+        "examples": [
+          {
+            "en": "'Shall we go by train?' 'I'd prefer to drive.'",
+            "tr": "'Trenle mi gidelim?' 'Ben arabayla gitmeyi tercih ederim.'"
+          },
+          {
+            "en": "I'd prefer to stay at home tonight rather than go out.",
+            "tr": "Bu akşam dışarı çıkmaktansa evde kalmayı tercih ederim."
+          }
+        ]
+      },
+      {
+        "title": "3 · would rather: would prefer ile aynı anlam, ama to yok",
+        "text": "I'd rather = I'd prefer to. Arkasından yalın fiil gelir (to yok). Olumsuzu I'd rather not, karşılaştırması than ile yapılır. Kısa cevap: I'd rather not.",
+        "patterns": [
+          "I'd rather do",
+          "I'd rather not do",
+          "I'd rather do … than do …"
+        ],
+        "examples": [
+          {
+            "en": "'Shall we go by train?' 'I'd rather drive.'",
+            "tr": "'Trenle mi gidelim?' 'Ben arabayla gitmeyi tercih ederim.'"
+          },
+          {
+            "en": "I'm tired. I'd rather not go out tonight.",
+            "tr": "Yorgunum. Bu akşam dışarı çıkmasam daha iyi."
+          },
+          {
+            "en": "I'd rather stay at home than go to the cinema.",
+            "tr": "Sinemaya gitmektense evde kalmayı tercih ederim."
+          }
+        ]
+      },
+      {
+        "title": "4 · I'd rather + kişi + geçmiş zaman: başkasının yapmasını istemek",
+        "text": "Kendin için yalın fiil kullanırsın: I'd rather make dinner. Başkası (you, he, she, somebody…) için fiil geçmiş zamana geçer, ama anlam şimdiki zamandır: I'd rather you made dinner. I'd rather you didn't … = yapmamanı tercih ederim.",
+        "patterns": [
+          "I'd rather you did …",
+          "I'd rather you didn't …",
+          "Would you rather I did …?"
+        ],
+        "examples": [
+          {
+            "en": "'Who's going to drive?' 'I'd rather you drove.'",
+            "tr": "'Arabayı kim kullanacak?' 'Senin kullanmanı tercih ederim.'"
+          },
+          {
+            "en": "I'd rather you didn't tell anyone.",
+            "tr": "Kimseye söylememeni tercih ederim."
+          },
+          {
+            "en": "Are you going to call her, or would you rather I called her?",
+            "tr": "Onu sen mi arayacaksın, yoksa benim aramamı mı istersin?"
+          }
+        ]
+      }
+    ],
+    "compare": [
+      {
+        "form": "prefer",
+        "after": "isim / -ing / to + fiil",
+        "link": "to (isim, -ing) · rather than",
+        "use": "genel tercih"
+      },
+      {
+        "form": "would prefer",
+        "after": "isim / to + fiil",
+        "link": "rather than",
+        "use": "şu anki tercih"
+      },
+      {
+        "form": "would rather",
+        "after": "yalın fiil",
+        "link": "than",
+        "use": "şu anki tercih"
+      },
+      {
+        "form": "would rather + kişi",
+        "after": "geçmiş zaman",
+        "link": "—",
+        "use": "başkasının yapmasını istemek"
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "I'd rather to stay.",
+        "right": "I'd rather stay.",
+        "note": "would rather'dan sonra to gelmez."
+      },
+      {
+        "wrong": "I'd rather you stay.",
+        "right": "I'd rather you stayed.",
+        "note": "Başkası için geçmiş zaman kullanılır."
+      },
+      {
+        "wrong": "I prefer tea than coffee.",
+        "right": "I prefer tea to coffee.",
+        "note": "prefer ile than değil, to kullanılır."
+      },
+      {
+        "wrong": "I prefer to drive to travel.",
+        "right": "I prefer to drive rather than travel.",
+        "note": "to + fiil ile karşılaştırma rather than ile yapılır."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Boşluğu doldur",
+        "source": "59.2",
+        "instruction": "Bazen bir kelime, bazen daha fazlası gerekiyor. Örnek: Shall we walk home? — I'd rather get a taxi.",
+        "items": [
+          {
+            "prompt": "Would you like to watch TV? — I'd ___ to listen to some music.",
+            "answers": [
+              "prefer"
+            ]
+          },
+          {
+            "prompt": "Do you want to go to a restaurant? — I'd rather ___ at home.",
+            "answers": [
+              "eat",
+              "stay"
+            ]
+          },
+          {
+            "prompt": "What about a game of tennis? — I'd prefer ___ for a swim.",
+            "answers": [
+              "to go"
+            ]
+          },
+          {
+            "prompt": "Do you want me to come with you? — I'd rather ___ alone.",
+            "answers": [
+              "go",
+              "be"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "would you rather I … ile tamamla",
+        "source": "59.3",
+        "instruction": "Örnek: Are you going to make dinner or would you rather I made it?",
+        "items": [
+          {
+            "prompt": "Are you going to pay the bill or would you rather ___?",
+            "answers": [
+              "I paid it",
+              "I paid the bill",
+              "I paid"
+            ]
+          },
+          {
+            "prompt": "Are you going to do the shopping or would you rather ___?",
+            "answers": [
+              "I did it",
+              "I did the shopping"
+            ]
+          },
+          {
+            "prompt": "Are you going to phone Tina or would you rather ___?",
+            "answers": [
+              "I phoned her",
+              "I phoned Tina",
+              "I phoned"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Bir ya da iki kelimeyle tamamla",
+        "source": "59.4",
+        "instruction": "Örnek: 'Shall I tell Anna what happened?' 'No, I'd rather she didn't know.'",
+        "items": [
+          {
+            "prompt": "I don't like this programme. I'd rather not ___ it.",
+            "answers": [
+              "watch",
+              "see"
+            ]
+          },
+          {
+            "prompt": "I'd rather work outdoors ___ work in an office.",
+            "answers": [
+              "than"
+            ]
+          },
+          {
+            "prompt": "The weather here isn't bad, but I'd rather it ___ a little warmer.",
+            "answers": [
+              "was",
+              "were"
+            ]
+          },
+          {
+            "prompt": "'Do you mind if I open the window?' 'I'd rather you ___. I'm feeling cold.'",
+            "answers": [
+              "didn't",
+              "did not"
+            ]
+          },
+          {
+            "prompt": "I'd prefer to go to the beach ___ go shopping.",
+            "answers": [
+              "rather than"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

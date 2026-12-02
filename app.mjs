@@ -37,7 +37,7 @@ async function load(url, format) {
 const normalize = text => text.trim().toLowerCase();
 const turkish = text => text.trim().toLocaleLowerCase('tr');
 
-function start(words) {
+function start(words, grammar) {
   const pool = words.filter(entry => entry.definition);
   const unitNames = [...new Set(pool.map(entry => entry.unit || 'Kişilik ve tutum'))];
   const unitList = unitNames.map(name => {
@@ -77,7 +77,8 @@ function start(words) {
     show(heading('Bugün ne çalışalım?', 'Kelime defterine göz at veya bir quiz çöz.', home, 'Başlangıç'),
       el('div', { class: 'tiles' },
         tile('Aa', 'Sözlük', 'Kelimeleri ara ve ayrıntılarını gör.', dictionary, 'mint'),
-        tile('✦', 'Üniteler ve Vocab', 'Üniteyi aç ve kısa bir quiz çöz.', units, 'peach')));
+        tile('✦', 'Üniteler ve Vocab', 'Üniteyi aç ve kısa bir quiz çöz.', units, 'peach'),
+        tile('¶', 'Grammar', 'Takıldığın konuları oku ve alıştırma yap.', grammarList, 'sky')));
   }
 
   function wordRows(entries, onOpen) {
@@ -166,6 +167,71 @@ function start(words) {
       example('Edebî kullanım', literature, 'Edebî örnek eklenmedi.'),
       example('Şarkı sözleri', lyrics, 'Henüz şarkı sözü örneği eklenmedi.'),
       el('p', { class: 'source-note' }, sourceNote || 'Kaynak notu eklenmedi.')));
+  }
+
+  function grammarList() {
+    show(heading('Grammar', 'Takıldığın konular, kısa ve öz.', menu, 'Seçimler'),
+      grammar.length ? el('ul', { class: 'rows' }, ...grammar.map(topic => el('li', {},
+        button(el('span', {}, el('strong', { lang: 'en' }, topic.title), el('span', {}, topic.source)),
+          () => grammarTopic(topic), 'row'))))
+        : el('p', {}, 'Henüz konu eklenmedi.'));
+  }
+
+  const cleanAnswer = text => text.trim().toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/[.?!]+$/, '');
+
+  function exerciseItem(item) {
+    const [before, after = ''] = item.prompt.split('___');
+    const input = el('input', { autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': 'Cevap', lang: 'en' });
+    const mark = el('span', { class: 'mark', role: 'status' });
+    function check() {
+      const value = cleanAnswer(input.value);
+      if (!value) return;
+      const right = item.answers.some(answer => cleanAnswer(answer) === value);
+      mark.textContent = right ? '✓' : '✗ ' + item.answers.join(' / ');
+      mark.className = 'mark ' + (right ? 'correct' : 'incorrect');
+    }
+    const form = el('form', { class: 'gap-item' },
+      el('p', { lang: 'en' }, before, input, after),
+      el('button', { type: 'submit', class: 'answer small' }, 'Kontrol et'), mark);
+    form.addEventListener('submit', event => { event.preventDefault(); check(); });
+    form.reveal = () => {
+      mark.textContent = item.answers.join(' / ');
+      mark.className = 'mark revealed';
+    };
+    return form;
+  }
+
+  function grammarTopic(topic) {
+    const exercises = topic.exercises.map(exercise => {
+      const forms = exercise.items.map(exerciseItem);
+      return el('section', { class: 'exercise' },
+        el('h3', {}, exercise.title, ' ', el('span', { class: 'source-tag' }, exercise.source)),
+        el('p', { class: 'muted' }, exercise.instruction),
+        ...forms,
+        button('Cevapları göster', () => forms.forEach(form => form.reveal()), 'back'));
+    });
+    show(heading(el('span', { lang: 'en' }, topic.title), topic.source, grammarList, 'Grammar'),
+      el('article', { class: 'entry grammar' },
+        el('p', { class: 'summary' }, topic.summary),
+        el('table', { class: 'compare' },
+          el('thead', {}, el('tr', {}, ...['Kalıp', 'Sonrası', 'Karşılaştırma', 'Ne zaman'].map(text => el('th', {}, text)))),
+          el('tbody', {}, ...topic.compare.map(row => el('tr', {},
+            el('td', { lang: 'en' }, el('strong', {}, row.form)), el('td', {}, row.after), el('td', { lang: 'en' }, row.link), el('td', {}, row.use))))),
+        ...topic.sections.map(section => el('section', { class: 'rule' },
+          el('h2', {}, section.title),
+          el('p', {}, section.text),
+          el('ul', { class: 'chips patterns', lang: 'en' }, ...section.patterns.map(pattern => el('li', {}, pattern))),
+          el('dl', {}, ...section.examples.map(example => el('div', {},
+            el('dt', { lang: 'en' }, example.en), el('dd', {}, example.tr)))))),
+        el('section', { class: 'rule' },
+          el('h2', {}, 'Dikkat'),
+          el('ul', { class: 'pitfalls' }, ...topic.pitfalls.map(pitfall => el('li', {},
+            el('span', { class: 'incorrect', lang: 'en' }, '✗ ' + pitfall.wrong), ' ',
+            el('span', { class: 'correct', lang: 'en' }, '✓ ' + pitfall.right),
+            el('small', {}, pitfall.note))))),
+        el('h2', {}, 'Alıştırmalar'),
+        ...exercises,
+        el('p', { class: 'source-note' }, 'Konu anlatımı ' + topic.source + ' esas alınarak Türkçe özetlendi; alıştırmalar ve cevaplar kitaptan, cevap anahtarıyla kontrol edildi.')));
   }
 
   function units() {
@@ -259,9 +325,10 @@ function start(words) {
 }
 
 try {
-  const [list, content] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json')]);
+  const [list, content, grammar] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json'),
+    load('./data/grammar.json', 'json')]);
   const words = [...new Set(list.split(/\r?\n/).map(normalize).filter(Boolean))];
-  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })));
+  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })), grammar);
 } catch (error) {
   console.error(error);
   show(el('h1', {}, 'Kelime listesi yüklenemedi'),

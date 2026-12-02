@@ -39,8 +39,15 @@ const turkish = text => text.trim().toLocaleLowerCase('tr');
 
 function start(words) {
   const pool = words.filter(entry => entry.definition);
-  const parts = splitParts(pool);
+  const unitNames = [...new Set(pool.map(entry => entry.unit || 'Kişilik ve tutum'))];
+  const unitList = unitNames.map(name => {
+    const entries = pool.filter(entry => (entry.unit || 'Kişilik ve tutum') === name);
+    return { name, entries, parts: splitParts(entries) };
+  });
   const previousFirst = new Map();
+  let current = 0;
+  let parts = unitList[0]?.parts ?? [];
+  const unitTitle = () => 'Ünite ' + (current + 1);
   let query = '';
 
   function home() {
@@ -163,12 +170,17 @@ function start(words) {
 
   function units() {
     show(heading('Üniteler ve Vocab', 'Bir ünite seç ve alıştırmaya başla.', menu, 'Seçimler'),
-      button(el('span', {}, el('strong', {}, 'Ünite 1 · Kişilik ve tutum'),
-        el('span', {}, pool.length + ' kelime')), unit, 'row feature'));
+      el('ul', { class: 'rows' }, ...unitList.map((item, i) => el('li', {},
+        button(el('span', {}, el('strong', {}, 'Ünite ' + (i + 1) + ' · ' + item.name),
+          el('span', {}, item.entries.length + ' kelime')), () => {
+          current = i;
+          parts = item.parts;
+          unit();
+        }, 'row feature')))));
   }
 
   function unit() {
-    show(heading('Ünite 1', 'Kişilik ve tutum', units, 'Üniteler ve Vocab'),
+    show(heading(unitTitle(), unitList[current].name, units, 'Üniteler ve Vocab'),
       el('h2', {}, 'Vocab'),
       parts.length ? el('ul', { class: 'rows' }, ...parts.map((part, i) =>
         el('li', {}, button(el('span', {}, el('strong', {}, 'Bölüm ' + (i + 1)),
@@ -178,14 +190,15 @@ function start(words) {
 
   function partScreen(index) {
     const part = parts[index];
-    show(heading('Vocab · Bölüm ' + (index + 1), part.length + ' kelime', unit, 'Ünite 1'),
+    show(heading('Vocab · Bölüm ' + (index + 1), part.length + ' kelime', unit, unitTitle()),
       wordRows(part, entry => detail(entry, () => partScreen(index), 'Vocab')),
       button('Quizi başlat', () => runQuiz(index)));
   }
 
   function runQuiz(partIndex) {
-    const questions = buildQuiz(parts[partIndex], pool, previousFirst.get(partIndex));
-    previousFirst.set(partIndex, questions[0].entry.word);
+    const key = current + ':' + partIndex;
+    const questions = buildQuiz(parts[partIndex], pool, previousFirst.get(key));
+    previousFirst.set(key, questions[0].entry.word);
     let position = 0;
     let correct = 0;
     const missed = [];

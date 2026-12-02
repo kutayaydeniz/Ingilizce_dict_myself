@@ -261,7 +261,8 @@
         "note": "gutsy, plucky ve spunky gündelik dildir; küçük ya da zayıf görünen birinin beklenmedik cesaretini över."
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı."
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı.",
+    "unit": "Kişilik ve tutum"
   },
   "reluctant": {
     "kind": "adjective",
@@ -454,7 +455,8 @@
         "url": "https://www.gutenberg.org/ebooks/808"
       }
     ],
-    "sourceNote": "Anlam ve yakın anlamlılar WordNet ile karşılaştırıldı. Öğrenme cümleleri ve kalıp örnekleri bu sözlük için yazıldı. Edebî alıntılar ve Gilbert ve Sullivan şarkısı Project Gutenberg'den, diğer şarkı sözleri LRCLIB'den doğrulandı."
+    "sourceNote": "Anlam ve yakın anlamlılar WordNet ile karşılaştırıldı. Öğrenme cümleleri ve kalıp örnekleri bu sözlük için yazıldı. Edebî alıntılar ve Gilbert ve Sullivan şarkısı Project Gutenberg'den, diğer şarkı sözleri LRCLIB'den doğrulandı.",
+    "unit": "Kişilik ve tutum"
   },
   "reckless": {
     "kind": "adjective",
@@ -660,6 +662,232 @@
         "translation": "Bu kadar pervasız olma.",
         "source": "Australian Crawl · Reckless · sözler LRCLIB ile doğrulandı"
       }
-    ]
+    ],
+    "unit": "Kişilik ve tutum"
+  },
+  "confine": {
+    "kind": "verb",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/kənˈfaɪn/",
+    "translation": "sınırlamak, kısıtlamak; kapatmak, hapsetmek",
+    "definition": "1. To keep someone or something within limits. 2. To keep a person or animal in a place such as a prison. 3. To force someone to stay in something such as a bed or wheelchair.",
+    "grammar": "nesne alır · confines, confined, confining · çoğunlukla confine something to … ve be confined to / in … kalıbıyla",
+    "forms": [
+      {
+        "word": "confined",
+        "kind": "sıfat",
+        "translation": "dar, kapalı (alan)",
+        "example": {
+          "quote": "She gets uncomfortable in confined spaces.",
+          "translation": "Dar/kapalı alanlarda rahatsız oluyor.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "confinement",
+        "kind": "isim · sayılamaz",
+        "ipa": "/kənˈfaɪnmənt/",
+        "translation": "kapatılma, hapsedilme, kısıtlanma",
+        "example": {
+          "quote": "After years of confinement, he was finally released.",
+          "translation": "Yıllarca kapalı tutulduktan sonra sonunda serbest bırakıldı."
+        }
+      },
+      {
+        "word": "solitary confinement",
+        "kind": "isim kalıbı",
+        "translation": "hücre hapsi, tecrit"
+      },
+      {
+        "word": "confines",
+        "kind": "isim · çoğul",
+        "ipa": "/ˈkɒnfaɪnz/ · ABD /ˈkɑːnˌfaɪnz/",
+        "translation": "sınırlar, bir şeyin içi/çerçevesi (vurgu baştadır)",
+        "example": {
+          "quote": "The children were told not to venture beyond the confines of the camp.",
+          "translation": "Çocuklara kampın sınırlarının dışına çıkmamaları söylendi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Sınırlamak, kısıtlamak (1. anlam)",
+        "words": [
+          "limit",
+          "restrict",
+          "circumscribe",
+          "cap",
+          "hold down"
+        ],
+        "note": "limit ve restrict en yaygın karşılıklardır ve confine ile çoğu zaman yer değiştirebilir: confine/limit/restrict your comments to 200 words. circumscribe resmîdir. cap bir üst sınır koymayı (fiyat, sayı), hold down ise bir şeyi düşük tutmayı anlatır."
+      },
+      {
+        "label": "Kapatmak, hapsetmek (2. anlam)",
+        "words": [
+          "imprison",
+          "incarcerate",
+          "jail",
+          "lock up",
+          "detain",
+          "intern"
+        ],
+        "note": "imprison ve jail düz anlamıyla hapse atmaktır; incarcerate resmî ve hukuki dildir. detain gözaltına almak, intern (savaşta) kampa kapatmaktır. lock up gündelik dildir."
+      },
+      {
+        "label": "Kuşatmak, içine almak",
+        "words": [
+          "enclose",
+          "contain",
+          "cage",
+          "trap",
+          "hem in",
+          "fence in"
+        ],
+        "note": "Bir yeri ya da canlıyı dört bir yandan çevirip dışarı çıkmasını engellemek. contain ayrıca bir salgını veya yangını 'yayılmasını önlemek' anlamında da kullanılır: The fire was contained."
+      },
+      {
+        "label": "Engellemek, bastırmak (ilgili)",
+        "words": [
+          "restrain",
+          "constrain",
+          "hamper",
+          "hinder",
+          "suppress"
+        ],
+        "note": "Webster bunları 'ilgili kelimeler' arasında verir. restrain ve constrain hareket ya da davranışı dizginlemek, hamper/hinder ilerlemeyi zorlaştırmak, suppress ise bastırmaktır."
+      }
+    ],
+    "antonyms": [
+      "free",
+      "release",
+      "expand",
+      "exceed"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Serbest bırakmak (2. anlamın zıttı)",
+        "words": [
+          "free",
+          "release",
+          "liberate",
+          "discharge",
+          "set free"
+        ],
+        "note": "release ve free en yaygın olanlardır. discharge hastaneden ya da ordudan çıkarmak için kullanılır."
+      },
+      {
+        "label": "Genişletmek (1. anlamın zıttı)",
+        "words": [
+          "expand",
+          "broaden",
+          "widen",
+          "extend"
+        ],
+        "note": "Bir konuyu ya da alanı daraltmak yerine genişletmek: broaden the discussion, expand the search."
+      },
+      {
+        "label": "Sınırı aşmak",
+        "words": [
+          "exceed",
+          "overreach",
+          "overextend"
+        ],
+        "note": "Webster exceed'i doğrudan zıt anlamlı olarak verir: konulan sınırın ötesine geçmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "confine something to something",
+        "translation": "bir şeyi bir şeyle sınırlamak"
+      },
+      {
+        "phrase": "confine yourself to something",
+        "translation": "(konuşurken vb.) yalnızca bir şeyle yetinmek"
+      },
+      {
+        "phrase": "be confined to bed / a wheelchair",
+        "translation": "yatağa / tekerlekli sandalyeye mahkûm olmak"
+      },
+      {
+        "phrase": "be confined to a small area",
+        "translation": "küçük bir alanla sınırlı olmak"
+      },
+      {
+        "phrase": "be confined to quarters",
+        "translation": "(askerî) odasından çıkma cezası almak, oda hapsi"
+      },
+      {
+        "phrase": "confined space",
+        "translation": "dar/kapalı alan (iş güvenliği terimi de)"
+      },
+      {
+        "phrase": "solitary confinement",
+        "translation": "hücre hapsi"
+      },
+      {
+        "phrase": "within the confines of something",
+        "translation": "bir şeyin sınırları içinde"
+      },
+      {
+        "phrase": "the narrow confines of something",
+        "translation": "bir şeyin dar çerçevesi"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Please confine your comments to 200 words.",
+        "translation": "Lütfen yorumlarınızı 200 kelimeyle sınırlayın.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The cancer was confined to the lung.",
+        "translation": "Kanser akciğerle sınırlı kalmıştı (başka yere yayılmamıştı).",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The city's poverty is not confined to just one neighborhood.",
+        "translation": "Şehirdeki yoksulluk tek bir mahalleyle sınırlı değil.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Violent criminals are sometimes confined for life.",
+        "translation": "Şiddet suçluları bazen ömür boyu hapsedilir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She was confined to bed for a week with the flu.",
+        "translation": "Grip yüzünden bir hafta yatağa bağlı kaldı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The accused was confined until the trial could take place.",
+        "translation": "Sanık, duruşma yapılana kadar tutuklu kaldı.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Confined in mountain halls",
+        "translation": "Dağ salonlarına hapsolmuş.",
+        "source": "Ed Sheeran · I See Fire (The Hobbit) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "And I won't be confined to your point of view",
+        "translation": "Ve senin bakış açına hapsolmayacağım.",
+        "source": "Olivia Rodrigo · The Rose Song · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Cannot afford to be confined to a cell",
+        "translation": "Bir hücreye kapatılmayı göze alamam.",
+        "source": "Gang Starr · Above the Clouds · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "In life's confines I try",
+        "translation": "Hayatın sınırları içinde deniyorum.",
+        "source": "Black Pumas · Confines · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg bakımdayken doğrulanamadığı için henüz eklenmedi."
   }
 }

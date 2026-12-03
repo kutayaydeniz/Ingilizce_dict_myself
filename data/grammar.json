@@ -531,7 +531,7 @@
     "id": "conditionals",
     "title": "if: conditionals (0, 1, 2, 3, mixed)",
     "source": "Grammar in Use · Murphy 25, 38–41, 115 + Advanced 83–86 konuları",
-    "summary": "Önce sor: gerçek mi, hayali mi? Gerçek/olası → normal zamanlar (If it rains, we'll stay in). Hayali → bir zaman geri kay: şimdi için past (If I knew…), geçmiş için past perfect (If I'd known…). if-kısmına will / would konmaz; would ana cümlede. Mixed: koşul ve sonuç farklı zamanlardaysa her yarıyı kendi zamanına göre kur.",
+    "summary": "Önce sor: gerçek mi, hayali mi? Gerçek/olası → normal zamanlar (If it rains, we'll stay in). Hayali → bir zaman geri kay: şimdi için past (If I knew…), geçmiş için past perfect (If I'd known…). if-kısmına normalde will / would konmaz (istisnalar aşağıda); would ana cümlede. Mixed: koşul ve sonuç farklı zamanlardaysa her yarıyı kendi zamanına göre kur.",
     "compareHeads": [
       "Tip",
       "if-kısmı",
@@ -594,7 +594,7 @@
             "tr": "Gece kahve içersem uyuyamam."
           },
           {
-            "en": "When/If we were kids, if it snowed, we didn't go to school.",
+            "en": "When we were kids, if it snowed, we didn't go to school.",
             "tr": "Çocukken kar yağarsa okula gitmezdik."
           }
         ]
@@ -646,7 +646,7 @@
       },
       {
         "title": "if + will / would: istisnalar",
-        "text": "if-kısmında will / would normalde yok. Ama koşul değil de istek, rica ya da ısrar anlatıyorlarsa olur. Bir de sonuç koşuldan önce geliyorsa: 'eğer bu, ileride işe yarayacaksa…'.",
+        "text": "if-kısmında will / would normalde yok. Ama koşul değil de istek, rica ya da ısrar anlatıyorlarsa olur. Bir de if-kısmındaki olay ana cümledeki eylemin sonucuysa (ondan sonra olacaksa): 'işe yarayacaksa…'.",
         "patterns": [
           "If you'll wait here, … (rica)",
           "I'd be grateful if you would …",
@@ -674,7 +674,7 @@
       },
       {
         "title": "3 · Second: hayali şimdi / beklenmeyen gelecek",
-        "text": "Gerçek değil ya da olmasını beklemiyorsun. Fiil past ama anlam şimdi/gelecek: bir zaman geriye kayma, uzaklık işareti. I/he/she/it ile were de was da olur; If I were you (tavsiye) kalıbında were daha yaygın ve resmî. could = would be able to; might = belki.",
+        "text": "Gerçek değil ya da olmasını beklemiyorsun. Fiil past ama anlam şimdi/gelecek: bir zaman geriye kayma, uzaklık işareti. I/he/she/it ile were de was da olur; If I were you (tavsiye) kalıbında genelde were; Murphy If I was you'yu da kabul ediyor. could = would be able to; might = belki.",
         "patterns": [
           "If + past simple, would + V1",
           "If I were you, I'd …",
@@ -683,7 +683,7 @@
         "examples": [
           {
             "en": "If I knew his number, I'd phone him.",
-            "tr": "Numarasını bilsem ararım."
+            "tr": "Numarasını bilsem arardım."
           },
           {
             "en": "If we took the bus, it would be cheaper.",
@@ -691,7 +691,7 @@
           },
           {
             "en": "If I won a lot of money, I might buy a house.",
-            "tr": "Çok para kazansam belki ev alırım."
+            "tr": "Çok para kazansam belki ev alırdım."
           },
           {
             "en": "If it stopped raining, we could go out.",
@@ -719,7 +719,7 @@
       },
       {
         "title": "4 · Third: hayali geçmiş",
-        "text": "Geçmişte olmadı, olsaydı ne olurdu. If-kısmında past perfect; would have kesinlikle if-kısmına girmez. 'd hem had hem would olabilir: If I'd seen you (had), I'd have said hello (would). could have = yapabilirdim; might have = belki yapardım.",
+        "text": "Geçmişte olmadı, olsaydı ne olurdu. If-kısmında past perfect; standart İngilizcede would have if-kısmına girmez (konuşmada duyulur ama hata sayılır). 'd hem had hem would olabilir: If I'd seen you (had), I'd have said hello (would). could have = yapabilirdim; might have = belki yapardım.",
         "patterns": [
           "If + had + V3, would have + V3",
           "could have / might have + V3"
@@ -771,7 +771,7 @@
         ]
       },
       {
-        "title": "6 · Gerçek koşulda her zaman olur",
+        "title": "6 · Gerçek koşulda her zaman kombinasyonu olur",
         "text": "Hayali değil, 'eğer şu doğruysa' diyorsan geriye kayma yok; her yarı normal anlamına göre istediği zamanı alır. Bu, mixed conditional değil: gerçek bilgiye dayanan çıkarım.",
         "patterns": [
           "If + past, will …",
@@ -822,12 +822,13 @@
       },
       {
         "title": "8 · Resmî ve az olası: should, were to, devrik",
-        "text": "If + should: 'olur da… ederse', resmî ve az olası (ana cümle çoğunlukla emir veya will). If + were to: uzak, varsayımsal gelecek; were to bütün öznelerle were. Resmî dilde if atılıp yardımcı fiil başa alınır: Should, Were, Had. Olumsuzda not sonra gelir: Had I not… (Hadn't I değil). happen to = tesadüfen.",
+        "text": "If + should: 'olur da… ederse', resmî ve az olası (ana cümle çoğunlukla emir veya will). If + were to: uzak, varsayımsal gelecek; were to bütün öznelerle were. Resmî dilde if atılıp yardımcı fiil başa alınır: Should, Were, Had. Bu şekilde sadece should, were ve had başa alınır (Did I know… ✗). Olumsuzda not sonra gelir: Had I not… (Hadn't I değil). were to durum fiilleriyle tuhaf durur (If I were to know ✗). Devrik 'o olmasaydı': Were it not for … / Had it not been for …. happen to = tesadüfen.",
         "patterns": [
           "Should you need help, call me.",
-          "Were I you, … / Were she to resign, …",
+          "Were I in your position, … / Were she to resign, …",
           "Had I known, …",
           "Had I not seen it, …",
+          "Had it not been for …",
           "If you happen to see her, …"
         ],
         "examples": [
@@ -837,7 +838,7 @@
           },
           {
             "en": "If the company were to close, 500 people would lose their jobs.",
-            "tr": "Şirket kapanacak olsa 500 kişi işini kaybeder."
+            "tr": "Şirket kapanacak olsa 500 kişi işini kaybederdi."
           },
           {
             "en": "Were I in your position, I would accept the offer.",
@@ -851,7 +852,7 @@
       },
       {
         "title": "9 · if yerine geçenler",
-        "text": "unless = except if, olumsuz anlam zaten içinde (unless … not demek çoğu zaman yanlış). as long as / so long as / provided (that) / providing (that) / on condition that = 'şartıyla'. Bunlardan sonra da gelecek için present gelir. even if = olsa bile. otherwise = yoksa. Suppose/supposing, imagine, what if = 'diyelim ki'. in case if değildir: 'ihtimale karşı', önlem anlatır.",
+        "text": "unless = except if, olumsuz anlam zaten içinde 'if … not' anlamı için ayrıca not eklenmez (Unless you don't hurry ✗); anlam gerektiriyorsa unless + olumsuz doğrudur: I'll come unless you don't want me to. Hayali koşul ve pişmanlıkta unless yerine if … not: I'd be happier if I didn't have to work.. as long as / so long as / provided (that) / providing (that) / on condition that = 'şartıyla'. Bunlardan sonra da gelecek için present gelir. even if = olsa bile. otherwise = yoksa. Suppose/supposing, imagine, what if = 'diyelim ki'. in case if değildir: 'ihtimale karşı', önlem anlatır.",
         "patterns": [
           "unless = if … not",
           "as long as / provided (that) = only if",
@@ -889,7 +890,7 @@
       },
       {
         "title": "10 · Kalıplaşmış if'ler",
-        "text": "If it weren't for / If it hadn't been for = 'o olmasaydı' (şimdi / geçmiş); resmî hâli But for + isim. if so / if not = öyleyse / değilse. if anything = aksine. if necessary / if possible gibi kısaltmalar.",
+        "text": "If it weren't for / If it hadn't been for = 'o olmasaydı' (şimdi / geçmiş); resmî hâli But for + isim. if so / if not = öyleyse / değilse. if any = varsa bile çok az; if ever = hiç olmazsa bile çok nadir; if anything = bir fark varsa, tam tersine / hatta. if necessary / if possible gibi eksiltili (fiilsiz) kalıplar da var.",
         "patterns": [
           "If it weren't for X, …",
           "If it hadn't been for X, …",
@@ -913,6 +914,40 @@
           {
             "en": "He rarely, if ever, complains.",
             "tr": "Hemen hemen hiç şikâyet etmez."
+          }
+        ]
+      },
+      {
+        "title": "Koşul, if olmadan da",
+        "text": "even if = olsa bile (belirsiz koşul); even though = -sa da, olduğu hâlde (gerçek). whether … or (not) = ister … ister. only if = sadece … ise; başa gelince ana cümle devrik olur. if only = keşke (wish gibi). with / without + isim ve emir + and / or da koşul anlatır. in case of + isim = … durumunda (resmî).",
+        "patterns": [
+          "even if ↔ even though",
+          "Whether you like it or not, …",
+          "Only if … will/can …",
+          "Without X, I'd …",
+          "Touch it and you'll regret it.",
+          "In case of fire, …"
+        ],
+        "examples": [
+          {
+            "en": "Even if it rains, we'll go. / Even though it was raining, we went.",
+            "tr": "Yağmur yağsa bile gideriz. / Yağmur yağdığı hâlde gittik."
+          },
+          {
+            "en": "Whether you like it or not, you have to go.",
+            "tr": "İstesen de istemesen de gitmek zorundasın."
+          },
+          {
+            "en": "Only if you work hard will you pass.",
+            "tr": "Ancak çok çalışırsan geçersin."
+          },
+          {
+            "en": "Without your help, I'd have failed.",
+            "tr": "Senin yardımın olmasaydı başaramazdım."
+          },
+          {
+            "en": "Say that again and I'll leave.",
+            "tr": "Bunu bir daha söyle, giderim."
           }
         ]
       },
@@ -947,7 +982,7 @@
       },
       {
         "title": "12 · Sıra, virgül ve if mi whether mı?",
-        "text": "if-kısmı başta ise virgül konur, sonda ise genelde konmaz; anlam değişmez. Dolaylı soruda 'olup olmadığını' anlamında if de whether de olur. Ama or not hemen sonra geliyorsa, edattan sonra ve to-infinitive önünde sadece whether kullanılır.",
+        "text": "if-kısmı başta ise virgül konur, sonda ise genelde konmaz; anlam değişmez. Dolaylı soruda 'olup olmadığını' anlamında if de whether de olur. Cümle başında özne olarak (Whether he comes doesn't matter.), or not hemen sonra geliyorsa, edattan sonra ve to-infinitive önünde sadece whether kullanılır.",
         "patterns": [
           "If it rains, we'll stay in.",
           "We'll stay in if it rains.",
@@ -960,7 +995,7 @@
           },
           {
             "en": "I can't decide whether to go.",
-            "tr": "Gidip gitmemeye karar veremiyorum."
+            "tr": "Gidip gitmeyeceğime karar veremiyorum."
           },
           {
             "en": "It depends on whether we have time.",
@@ -1033,7 +1068,7 @@
             ]
           },
           {
-            "prompt": "You often see Sarah. A friend wants to contact her. ___",
+            "prompt": "You often see Sarah. A friend of yours wants to contact her. ___",
             "options": [
               "If I see Sarah, I'll tell her to call you.",
               "If I saw Sarah, I'd tell her to call you."
@@ -1043,7 +1078,7 @@
             ]
           },
           {
-            "prompt": "Somebody asks you the way to a bank. ___",
+            "prompt": "Somebody stops you and asks the way to a bank. ___",
             "options": [
               "If you go right at the end of this street, you'll see a bank on your left.",
               "If you went right at the end of this street, you'd see a bank on your left."
@@ -1053,7 +1088,7 @@
             ]
           },
           {
-            "prompt": "You're in a lift. There's an emergency button. Nobody is going to press it. ___",
+            "prompt": "You're in a lift. There is an emergency button. Nobody is going to press it. ___",
             "options": [
               "What will happen if somebody presses that button?",
               "What would happen if somebody pressed that button?"

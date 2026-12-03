@@ -526,5 +526,664 @@
         ]
       }
     ]
+  },
+  {
+    "id": "conditionals",
+    "title": "if: conditionals (0, 1, 2, 3, mixed)",
+    "source": "Grammar in Use · Murphy 25, 38–41, 115 + Advanced 83–86 konuları",
+    "summary": "Önce sor: gerçek mi, hayali mi? Gerçek/olası → normal zamanlar (If it rains, we'll stay in). Hayali → bir zaman geri kay: şimdi için past (If I knew…), geçmiş için past perfect (If I'd known…). if-kısmına will / would konmaz; would ana cümlede. Mixed: koşul ve sonuç farklı zamanlardaysa her yarıyı kendi zamanına göre kur.",
+    "compareHeads": [
+      "Tip",
+      "if-kısmı",
+      "Ana cümle",
+      "Anlam"
+    ],
+    "compare": [
+      {
+        "form": "0",
+        "after": "present simple",
+        "link": "present simple",
+        "use": "her zaman doğru (if = when)"
+      },
+      {
+        "form": "1",
+        "after": "present simple",
+        "link": "will / can / may / emir",
+        "use": "olası gelecek"
+      },
+      {
+        "form": "2",
+        "after": "past simple (were)",
+        "link": "would / could / might + V1",
+        "use": "hayali şimdi ya da beklenmeyen gelecek"
+      },
+      {
+        "form": "3",
+        "after": "past perfect",
+        "link": "would / could / might have + V3",
+        "use": "hayali geçmiş (olmadı)"
+      },
+      {
+        "form": "Mixed 1",
+        "after": "past perfect",
+        "link": "would + V1 (now)",
+        "use": "geçmiş koşul → şimdiki sonuç"
+      },
+      {
+        "form": "Mixed 2",
+        "after": "past simple",
+        "link": "would have + V3",
+        "use": "kalıcı durum → geçmiş sonuç"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1 · Zero: genel doğrular",
+        "text": "Her seferinde aynı şey oluyorsa: bilim, alışkanlık, kural. Burada if ≈ when / whenever. Geçmişteki alışkanlık için iki taraf da past olur.",
+        "patterns": [
+          "If + present, present",
+          "If + past, past (eski alışkanlık)"
+        ],
+        "examples": [
+          {
+            "en": "If you heat ice, it melts.",
+            "tr": "Buzu ısıtırsan erir."
+          },
+          {
+            "en": "If I drink coffee at night, I can't sleep.",
+            "tr": "Gece kahve içersem uyuyamam."
+          },
+          {
+            "en": "When/If we were kids, if it snowed, we didn't go to school.",
+            "tr": "Çocukken kar yağarsa okula gitmezdik."
+          }
+        ]
+      },
+      {
+        "title": "2 · First: olası gelecek",
+        "text": "Gerçekten olabilecek bir şey. Gelecek anlamı olsa da if-kısmında present kullanılır (will değil). Aynı kural when, as soon as, before, after, until, unless, as long as, provided için de geçerli. Önce biri bitecekse present perfect de olur. Ana cümlede will yerine can, may, might, should, be going to ya da emir gelebilir.",
+        "patterns": [
+          "If + present, will + V1",
+          "If + present perfect, … (önce bitecekse)",
+          "If + present, emir cümlesi"
+        ],
+        "examples": [
+          {
+            "en": "If we don't hurry, we'll be late.",
+            "tr": "Acele etmezsek geç kalacağız."
+          },
+          {
+            "en": "If you've finished, we can go.",
+            "tr": "Bitirdiysen gidebiliriz."
+          },
+          {
+            "en": "If you see Sarah, tell her to call me.",
+            "tr": "Sarah'yı görürsen beni aramasını söyle."
+          },
+          {
+            "en": "If it stops raining, we might go out.",
+            "tr": "Yağmur durursa belki çıkarız."
+          }
+        ]
+      },
+      {
+        "title": "if mi, when mi?",
+        "text": "if = belki olur, belki olmaz. when = kesin olacak, sadece zamanı söylüyorsun.",
+        "patterns": [
+          "If I go out, … (belki çıkarım)",
+          "When I go out, … (çıkacağım kesin)"
+        ],
+        "examples": [
+          {
+            "en": "I might go out later. If I go out, I'll get some bread.",
+            "tr": "Belki çıkarım. Çıkarsam ekmek alırım."
+          },
+          {
+            "en": "I'm going out later. When I go out, I'll get some bread.",
+            "tr": "Birazdan çıkacağım. Çıkınca ekmek alırım."
+          }
+        ]
+      },
+      {
+        "title": "if + will / would: istisnalar",
+        "text": "if-kısmında will / would normalde yok. Ama koşul değil de istek, rica ya da ısrar anlatıyorlarsa olur. Bir de sonuç koşuldan önce geliyorsa: 'eğer bu, ileride işe yarayacaksa…'.",
+        "patterns": [
+          "If you'll wait here, … (rica)",
+          "I'd be grateful if you would …",
+          "If you will keep …, (ısrar, şikâyet)",
+          "If it will help, … (sonucu sonra gelecekse)"
+        ],
+        "examples": [
+          {
+            "en": "If you'll wait a moment, I'll get the manager.",
+            "tr": "Biraz beklerseniz müdürü çağırayım."
+          },
+          {
+            "en": "I'd be grateful if you would reply soon.",
+            "tr": "En kısa sürede yanıt verirseniz minnettar olurum."
+          },
+          {
+            "en": "If you will eat so much, of course you'll feel sick.",
+            "tr": "Bu kadar yemekte ısrar edersen tabii miden bulanır."
+          },
+          {
+            "en": "I'll take a pill if it will help me sleep.",
+            "tr": "Uyumama yardım edecekse hap alırım."
+          }
+        ]
+      },
+      {
+        "title": "3 · Second: hayali şimdi / beklenmeyen gelecek",
+        "text": "Gerçek değil ya da olmasını beklemiyorsun. Fiil past ama anlam şimdi/gelecek: bir zaman geriye kayma, uzaklık işareti. I/he/she/it ile were de was da olur; If I were you (tavsiye) kalıbında were daha yaygın ve resmî. could = would be able to; might = belki.",
+        "patterns": [
+          "If + past simple, would + V1",
+          "If I were you, I'd …",
+          "could / might + V1"
+        ],
+        "examples": [
+          {
+            "en": "If I knew his number, I'd phone him.",
+            "tr": "Numarasını bilsem ararım."
+          },
+          {
+            "en": "If we took the bus, it would be cheaper.",
+            "tr": "Otobüse binsek daha ucuz olurdu."
+          },
+          {
+            "en": "If I won a lot of money, I might buy a house.",
+            "tr": "Çok para kazansam belki ev alırım."
+          },
+          {
+            "en": "If it stopped raining, we could go out.",
+            "tr": "Yağmur dursa dışarı çıkabilirdik."
+          }
+        ]
+      },
+      {
+        "title": "First mi, second mı?",
+        "text": "Gramer değil, bakış açısı. Aynı olay için olası görüyorsan first, uzak/hayali görüyorsan second.",
+        "patterns": [
+          "If I find it, … (olabilir)",
+          "If I found …, (pek sanmıyorum)"
+        ],
+        "examples": [
+          {
+            "en": "I think I left my watch at your house. If you find it, can you call me?",
+            "tr": "Saatimi sende unuttum galiba. Bulursan arar mısın?"
+          },
+          {
+            "en": "If you found a wallet in the street, what would you do?",
+            "tr": "Sokakta cüzdan bulsan ne yapardın?"
+          }
+        ]
+      },
+      {
+        "title": "4 · Third: hayali geçmiş",
+        "text": "Geçmişte olmadı, olsaydı ne olurdu. If-kısmında past perfect; would have kesinlikle if-kısmına girmez. 'd hem had hem would olabilir: If I'd seen you (had), I'd have said hello (would). could have = yapabilirdim; might have = belki yapardım.",
+        "patterns": [
+          "If + had + V3, would have + V3",
+          "could have / might have + V3"
+        ],
+        "examples": [
+          {
+            "en": "If I'd known you were in hospital, I would have visited you.",
+            "tr": "Hastanede olduğunu bilseydim ziyaret ederdim."
+          },
+          {
+            "en": "They would have gone out if they hadn't been so tired.",
+            "tr": "O kadar yorgun olmasalardı çıkarlardı."
+          },
+          {
+            "en": "If the weather hadn't been so bad, we could/might have gone out.",
+            "tr": "Hava o kadar kötü olmasaydı çıkabilirdik / belki çıkardık."
+          }
+        ]
+      },
+      {
+        "title": "5 · Mixed: zamanlar karışınca",
+        "text": "Koşul bir zamanda, sonuç başka bir zamanda. Her yarıyı kendi zamanına göre kur. Tip 1 en sık olan: geçmişteki bir şey yüzünden şimdi. İpuçları: now, today, still → ana cümle would + V1; yesterday, last year → would have + V3. Tip 2'de if-kısmı kalıcı bir özellik ya da durumdur (I'm not organised, he can't swim). Türkçe mantığı: '-saydım, şimdi -ırdım' Tip 1; '-sam (genelde), -ardım (o zaman)' Tip 2.",
+        "patterns": [
+          "If + had V3 → would + V1 (now)",
+          "If + past simple → would have + V3 (then)",
+          "If + had V3 → would be + -ing (yarın)"
+        ],
+        "examples": [
+          {
+            "en": "If I had studied harder at school, I would have a better job now.",
+            "tr": "Okulda daha çok çalışsaydım şimdi daha iyi bir işim olurdu."
+          },
+          {
+            "en": "If you'd had breakfast, you wouldn't be hungry now.",
+            "tr": "Kahvaltı etseydin şimdi aç olmazdın."
+          },
+          {
+            "en": "If I were more organised, I would have finished the project on time.",
+            "tr": "Daha düzenli biri olsam projeyi zamanında bitirirdim."
+          },
+          {
+            "en": "If she didn't speak French, she wouldn't have got the job in Paris.",
+            "tr": "Fransızca bilmese Paris'teki işi alamazdı."
+          },
+          {
+            "en": "If I had booked tickets last week, I would be flying to Rome tomorrow.",
+            "tr": "Geçen hafta bilet alsaydım yarın Roma'ya uçuyor olurdum."
+          }
+        ]
+      },
+      {
+        "title": "6 · Gerçek koşulda her zaman olur",
+        "text": "Hayali değil, 'eğer şu doğruysa' diyorsan geriye kayma yok; her yarı normal anlamına göre istediği zamanı alır. Bu, mixed conditional değil: gerçek bilgiye dayanan çıkarım.",
+        "patterns": [
+          "If + past, will …",
+          "If + present perfect, …",
+          "If + past, past"
+        ],
+        "examples": [
+          {
+            "en": "If you applied yesterday, they will call you tomorrow.",
+            "tr": "Dün başvurduysan yarın seni ararlar."
+          },
+          {
+            "en": "If she left at six, she'll be here soon.",
+            "tr": "Altıda çıktıysa birazdan burada olur."
+          },
+          {
+            "en": "If you didn't study, you won't pass.",
+            "tr": "Çalışmadıysan geçemezsin."
+          },
+          {
+            "en": "If it was raining, they probably stayed at home.",
+            "tr": "Yağmur yağıyorduysa muhtemelen evde kalmışlardır."
+          }
+        ]
+      },
+      {
+        "title": "7 · Ana cümlede modal",
+        "text": "Gerçek koşulda can, may, might, should, must olur. Hayali koşulda can → could, may → might, will → would olur; can / may / will hayali cümlede kullanılmaz. would like to = isterdim (istek); bir şeyi yapabilme anlamı için could daha doğal.",
+        "patterns": [
+          "real: can / may / will",
+          "unreal now: could / might / would (like to)",
+          "unreal past: could have / might have / would have"
+        ],
+        "examples": [
+          {
+            "en": "If I had more money, I could buy that jacket.",
+            "tr": "Daha çok param olsa o ceketi alabilirdim."
+          },
+          {
+            "en": "If I had more time, I'd like to learn the piano.",
+            "tr": "Daha çok vaktim olsa piyano öğrenmek isterdim."
+          },
+          {
+            "en": "If you'd asked me, I might have helped.",
+            "tr": "Bana sorsaydın belki yardım ederdim."
+          }
+        ]
+      },
+      {
+        "title": "8 · Resmî ve az olası: should, were to, devrik",
+        "text": "If + should: 'olur da… ederse', resmî ve az olası (ana cümle çoğunlukla emir veya will). If + were to: uzak, varsayımsal gelecek; were to bütün öznelerle were. Resmî dilde if atılıp yardımcı fiil başa alınır: Should, Were, Had. Olumsuzda not sonra gelir: Had I not… (Hadn't I değil). happen to = tesadüfen.",
+        "patterns": [
+          "Should you need help, call me.",
+          "Were I you, … / Were she to resign, …",
+          "Had I known, …",
+          "Had I not seen it, …",
+          "If you happen to see her, …"
+        ],
+        "examples": [
+          {
+            "en": "If you should see Tom, tell him to call me. / Should you see Tom, …",
+            "tr": "Olur da Tom'u görürsen beni aramasını söyle."
+          },
+          {
+            "en": "If the company were to close, 500 people would lose their jobs.",
+            "tr": "Şirket kapanacak olsa 500 kişi işini kaybeder."
+          },
+          {
+            "en": "Were I in your position, I would accept the offer.",
+            "tr": "Senin yerinde olsam teklifi kabul ederdim."
+          },
+          {
+            "en": "Had I known the truth, I would never have signed.",
+            "tr": "Gerçeği bilseydim asla imzalamazdım."
+          }
+        ]
+      },
+      {
+        "title": "9 · if yerine geçenler",
+        "text": "unless = except if, olumsuz anlam zaten içinde (unless … not demek çoğu zaman yanlış). as long as / so long as / provided (that) / providing (that) / on condition that = 'şartıyla'. Bunlardan sonra da gelecek için present gelir. even if = olsa bile. otherwise = yoksa. Suppose/supposing, imagine, what if = 'diyelim ki'. in case if değildir: 'ihtimale karşı', önlem anlatır.",
+        "patterns": [
+          "unless = if … not",
+          "as long as / provided (that) = only if",
+          "even if",
+          "in case = ihtimale karşı",
+          "otherwise = yoksa",
+          "Suppose / What if …?"
+        ],
+        "examples": [
+          {
+            "en": "You can't go in unless you are a member.",
+            "tr": "Üye değilsen giremezsin."
+          },
+          {
+            "en": "You can borrow my car as long as you drive carefully.",
+            "tr": "Dikkatli sürmen şartıyla arabamı alabilirsin."
+          },
+          {
+            "en": "I'll go even if it rains.",
+            "tr": "Yağmur yağsa bile giderim."
+          },
+          {
+            "en": "Take an umbrella in case it rains.",
+            "tr": "Yağmur yağar diye şemsiye al. (yağsın yağmasın, önlem)"
+          },
+          {
+            "en": "Hurry, otherwise we'll miss the train.",
+            "tr": "Acele et, yoksa treni kaçıracağız."
+          },
+          {
+            "en": "What if he doesn't come?",
+            "tr": "Ya gelmezse?"
+          }
+        ]
+      },
+      {
+        "title": "10 · Kalıplaşmış if'ler",
+        "text": "If it weren't for / If it hadn't been for = 'o olmasaydı' (şimdi / geçmiş); resmî hâli But for + isim. if so / if not = öyleyse / değilse. if anything = aksine. if necessary / if possible gibi kısaltmalar.",
+        "patterns": [
+          "If it weren't for X, …",
+          "If it hadn't been for X, …",
+          "But for X, …",
+          "if so / if not",
+          "if any / if ever"
+        ],
+        "examples": [
+          {
+            "en": "If it weren't for you, I'd be lost.",
+            "tr": "Sen olmasan kaybolurdum."
+          },
+          {
+            "en": "If it hadn't been for his help, we would have failed.",
+            "tr": "Onun yardımı olmasaydı başaramazdık."
+          },
+          {
+            "en": "Are you free tonight? If so, let's eat out. If not, maybe tomorrow.",
+            "tr": "Bu akşam boş musun? Öyleyse dışarıda yiyelim; değilse belki yarın."
+          },
+          {
+            "en": "He rarely, if ever, complains.",
+            "tr": "Hemen hemen hiç şikâyet etmez."
+          }
+        ]
+      },
+      {
+        "title": "11 · wish / if only",
+        "text": "Pişmanlık ve özlem de aynı geriye kaymayı kullanır. wish + past = şimdi böyle olmasını isterdim; wish + past perfect = geçmişte keşke. wish + could = yapabilsem. wish + would = birinin bir şeyi değiştirmesini istemek ya da şikâyet; durum anlatmak için değil (I wish I had a car, I wish I would have değil). if only aynı yapıyı alır ve daha duygusaldır. Gelecek dileği için wish değil hope: I hope you feel better.",
+        "patterns": [
+          "I wish I knew (now)",
+          "I wish I'd known (past)",
+          "I wish I could …",
+          "I wish you would stop …",
+          "If only I had …"
+        ],
+        "examples": [
+          {
+            "en": "I wish I knew Paul's number.",
+            "tr": "Keşke Paul'un numarasını bilsem."
+          },
+          {
+            "en": "I wish I hadn't eaten so much.",
+            "tr": "Keşke o kadar yemeseydim."
+          },
+          {
+            "en": "I wish it would stop raining.",
+            "tr": "Keşke yağmur dursa."
+          },
+          {
+            "en": "I wish you wouldn't keep interrupting me.",
+            "tr": "Lafımı kesip durmasan keşke."
+          }
+        ]
+      },
+      {
+        "title": "12 · Sıra, virgül ve if mi whether mı?",
+        "text": "if-kısmı başta ise virgül konur, sonda ise genelde konmaz; anlam değişmez. Dolaylı soruda 'olup olmadığını' anlamında if de whether de olur. Ama or not hemen sonra geliyorsa, edattan sonra ve to-infinitive önünde sadece whether kullanılır.",
+        "patterns": [
+          "If it rains, we'll stay in.",
+          "We'll stay in if it rains.",
+          "whether or not / whether to …"
+        ],
+        "examples": [
+          {
+            "en": "I don't know if/whether she's coming.",
+            "tr": "Gelip gelmediğini bilmiyorum."
+          },
+          {
+            "en": "I can't decide whether to go.",
+            "tr": "Gidip gitmemeye karar veremiyorum."
+          },
+          {
+            "en": "It depends on whether we have time.",
+            "tr": "Vaktimizin olup olmamasına bağlı."
+          }
+        ]
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "If it will rain, we'll stay in.",
+        "right": "If it rains, we'll stay in.",
+        "note": "if-kısmında gelecek için present."
+      },
+      {
+        "wrong": "If I would be rich, I'd travel.",
+        "right": "If I were rich, I'd travel.",
+        "note": "would ana cümlede."
+      },
+      {
+        "wrong": "If I would have known, …",
+        "right": "If I had known, …",
+        "note": "Third'de if-kısmı past perfect."
+      },
+      {
+        "wrong": "If I had more money, I can buy it.",
+        "right": "If I had more money, I could buy it.",
+        "note": "Hayali cümlede can → could."
+      },
+      {
+        "wrong": "If I didn't go to the party, I wouldn't be tired now.",
+        "right": "If I hadn't gone to the party, I wouldn't be tired now.",
+        "note": "Geçmişteki koşul → past perfect (mixed)."
+      },
+      {
+        "wrong": "Hadn't I known, …",
+        "right": "Had I not known, …",
+        "note": "Devrikte not sonra."
+      },
+      {
+        "wrong": "Unless you don't hurry, you'll be late.",
+        "right": "Unless you hurry, you'll be late.",
+        "note": "unless zaten olumsuz."
+      },
+      {
+        "wrong": "I wish I would have a car.",
+        "right": "I wish I had a car.",
+        "note": "Durum için wish + past."
+      },
+      {
+        "wrong": "I'll take an umbrella if it rains. (önlem demek istiyorsan)",
+        "right": "I'll take an umbrella in case it rains.",
+        "note": "in case = ihtimale karşı, önceden."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Olası mı, hayali mi?",
+        "source": "38.2",
+        "instruction": "Duruma uyanı seç. Örnek: Piyangoyu kazanmayı beklemiyorsun → If I won the lottery, I'd buy a big house.",
+        "items": [
+          {
+            "prompt": "You're not going to sell your car because it's old and not worth much. ___",
+            "options": [
+              "If I sell my car, I won't get much money for it.",
+              "If I sold my car, I wouldn't get much money for it."
+            ],
+            "answers": [
+              "If I sold my car, I wouldn't get much money for it."
+            ]
+          },
+          {
+            "prompt": "You often see Sarah. A friend wants to contact her. ___",
+            "options": [
+              "If I see Sarah, I'll tell her to call you.",
+              "If I saw Sarah, I'd tell her to call you."
+            ],
+            "answers": [
+              "If I see Sarah, I'll tell her to call you."
+            ]
+          },
+          {
+            "prompt": "Somebody asks you the way to a bank. ___",
+            "options": [
+              "If you go right at the end of this street, you'll see a bank on your left.",
+              "If you went right at the end of this street, you'd see a bank on your left."
+            ],
+            "answers": [
+              "If you go right at the end of this street, you'll see a bank on your left."
+            ]
+          },
+          {
+            "prompt": "You're in a lift. There's an emergency button. Nobody is going to press it. ___",
+            "options": [
+              "What will happen if somebody presses that button?",
+              "What would happen if somebody pressed that button?"
+            ],
+            "answers": [
+              "What would happen if somebody pressed that button?"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Second: fiili çek",
+        "source": "39.1",
+        "instruction": "Parantezdeki fiili doğru biçimde yaz. Örnek: If I knew (I / know) his number, I would phone him.",
+        "items": [
+          {
+            "prompt": "___ (I / help) you if I could, but I'm afraid I can't.",
+            "answers": [
+              "I'd help",
+              "I would help"
+            ]
+          },
+          {
+            "prompt": "This soup isn't very nice. ___ (it / taste) better if it wasn't so salty.",
+            "answers": [
+              "It would taste",
+              "It'd taste"
+            ]
+          },
+          {
+            "prompt": "I'd make a lot of changes if ___ (I / be) the manager of the company.",
+            "answers": [
+              "I was",
+              "I were"
+            ]
+          },
+          {
+            "prompt": "I wouldn't call someone in the middle of the night if ___ (it / not / be) important.",
+            "answers": [
+              "it wasn't",
+              "it weren't",
+              "it was not",
+              "it were not"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Third ve mixed",
+        "source": "40.1 · 40.2",
+        "instruction": "Boşluğu tamamla. Biri mixed: sonuç şimdi!",
+        "items": [
+          {
+            "prompt": "Thanks for reminding me about Lisa's birthday. I'd have forgotten if ___ (you / not / remind) me.",
+            "answers": [
+              "you hadn't reminded",
+              "you had not reminded"
+            ]
+          },
+          {
+            "prompt": "The accident happened because the road was icy. If the road hadn't been icy, the accident ___.",
+            "answers": [
+              "wouldn't have happened",
+              "would not have happened"
+            ]
+          },
+          {
+            "prompt": "You didn't have any breakfast – that's why you're hungry now. If you'd had some breakfast, you ___ hungry now.",
+            "answers": [
+              "wouldn't be",
+              "would not be"
+            ]
+          },
+          {
+            "prompt": "Dan didn't do well at school, so he couldn't go to university. If Dan had done better at school, he ___ to university.",
+            "answers": [
+              "could have gone",
+              "would have gone"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "unless / as long as / providing",
+        "source": "115.3",
+        "instruction": "Doğru olanı seç. Örnek: You can borrow my car as long as you promise not to drive too fast.",
+        "items": [
+          {
+            "prompt": "We're going to the beach tomorrow ___ the weather is bad.",
+            "options": [
+              "unless",
+              "providing"
+            ],
+            "answers": [
+              "unless"
+            ]
+          },
+          {
+            "prompt": "We're going to the beach tomorrow ___ the weather is good.",
+            "options": [
+              "unless",
+              "providing"
+            ],
+            "answers": [
+              "providing"
+            ]
+          },
+          {
+            "prompt": "I don't watch TV ___ I have nothing else to do.",
+            "options": [
+              "unless",
+              "as long as"
+            ],
+            "answers": [
+              "unless"
+            ]
+          },
+          {
+            "prompt": "___ they are with an adult, children are not allowed to use the swimming pool.",
+            "options": [
+              "Unless",
+              "Provided"
+            ],
+            "answers": [
+              "Unless"
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Konu anlatımı Murphy English Grammar in Use 5. baskı (Unit 25, 38–41, 115), senin conditionals özet sayfan ve Advanced Grammar in Use 83–86'nın if konuları esas alınarak Türkçe özetlendi. Advanced kitabının Drive kopyası taranmış görüntü olduğu için metni doğrudan okunamadı. Alıştırmalar ve cevaplar Murphy'den, cevap anahtarıyla kontrol edildi."
   }
 ]

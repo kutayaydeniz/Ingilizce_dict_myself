@@ -234,7 +234,7 @@ function start(words, grammar) {
       el('article', { class: 'entry grammar' },
         el('p', { class: 'summary' }, topic.summary),
         el('table', { class: 'compare' },
-          el('thead', {}, el('tr', {}, ...['Kalıp', 'Sonrası', 'Karşılaştırma', 'Ne zaman'].map(text => el('th', {}, text)))),
+          el('thead', {}, el('tr', {}, ...(topic.compareHeads || ['Kalıp', 'Sonrası', 'Karşılaştırma', 'Ne zaman']).map(text => el('th', {}, text)))),
           el('tbody', {}, ...topic.compare.map(row => el('tr', {},
             el('td', { lang: 'en' }, el('strong', {}, row.form)), el('td', {}, row.after), el('td', { lang: 'en' }, row.link), el('td', {}, row.use))))),
         ...topic.sections.map(section => el('section', { class: 'rule' },
@@ -251,7 +251,7 @@ function start(words, grammar) {
             el('small', {}, pitfall.note))))),
         el('h2', {}, 'Alıştırmalar'),
         ...exercises,
-        el('p', { class: 'source-note' }, 'Konu anlatımı ' + topic.source + ' esas alınarak Türkçe özetlendi; alıştırmalar ve cevaplar kitaptan, cevap anahtarıyla kontrol edildi.')));
+        el('p', { class: 'source-note' }, topic.sourceNote || 'Konu anlatımı ' + topic.source + ' esas alınarak Türkçe özetlendi; alıştırmalar ve cevaplar kitaptan, cevap anahtarıyla kontrol edildi.')));
   }
 
   function units() {

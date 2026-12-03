@@ -601,7 +601,7 @@
       },
       {
         "title": "2 · First: olası gelecek",
-        "text": "Gerçekten olabilecek bir şey. Gelecek anlamı olsa da if-kısmında present kullanılır (will değil). Aynı kural when, as soon as, before, after, until, unless, as long as, provided için de geçerli. Konuşmada if-kısmında be going to da olur (If I'm going to catch the train…). Önce biri bitecekse present perfect gelir; ana cümlede will, present continuous ya da be going to olabilir. Ana cümlede will yerine can, may, might, should ya da emir (öneri, talimat) da gelebilir. Dikkat: geçmişteki bir olayın sonucunu konuşuyorsan present perfect anlamı değiştirir: If I've failed my exam again (sınava girdim, sonucu bilmiyorum) ↔ If I fail my exam again (sınava girip girmediğim belli değil).",
+        "text": "Gerçekten olabilecek bir şey. Gelecek anlamı olsa da if-kısmında present kullanılır (will değil). Aynı kural when, as soon as, before, after, until, unless, as long as, provided için de geçerli. Konuşmada if-kısmında be going to da olur (If I'm going to catch the train…). Önce biri bitecekse present perfect gelir; ana cümlede will, present continuous ya da be going to olabilir; aynı anlamda present simple da olur (if I finish). Ana cümlede will yerine can, may, might, should ya da emir (öneri, talimat) da gelebilir. Dikkat: geçmişteki bir olayın sonucunu konuşuyorsan present perfect anlamı değiştirir: If I've failed my exam again (sınava girdim, sonucu bilmiyorum) ↔ If I fail my exam again (sınava girip girmediğim belli değil).",
         "patterns": [
           "If + present, will + V1",
           "If I'm going to …, I'll have to …",
@@ -669,15 +669,15 @@
           },
           {
             "en": "A: I'm tired. B: Well, if you will go to bed so late, I'm not surprised.",
-            "tr": "A: Yorgunum. B: E her gece o kadar geç yatmakta ısrar edersen şaşırmadım."
+            "tr": "A: Yorgunum. B: E o kadar geç yatmakta ısrar ediyorsan buna şaşırmadım."
           },
           {
             "en": "There's no point in trying to teach the class if they won't pay attention.",
-            "tr": "Dinlemiyorlarsa sınıfa ders anlatmaya çalışmanın anlamı yok."
+            "tr": "Dinlemeye yanaşmıyorlarsa sınıfa ders anlatmaya çalışmanın anlamı yok."
           },
           {
             "en": "I'm willing to go by public transport if it'll save money.",
-            "tr": "Para kazandıracaksa toplu taşımayla gitmeye razıyım."
+            "tr": "Para tasarrufu sağlayacaksa toplu taşımayla gitmeye razıyım."
           }
         ]
       },
@@ -835,17 +835,17 @@
       },
       {
         "title": "8 · were to, should, happen to",
-        "text": "if + were to + V1: hayali, pek olası olmayan gelecek (were to her özneyle). Durum fiilleriyle (belong, doubt, enjoy, know, like, remember, understand) kullanılmaz; normal past gelir: If I knew… (If I were to know ✗). Öneriyi kibarlaştırmak için de kullanılır. Gerçek koşulda olası ama pek beklenmeyen şey için if … happen to / if … should / if … should happen to; konuşmada en yaygını happen to. Ama imkânsız ya da çok uzak bir durum için hayali koşul kullanılır, happen to / should değil.",
+        "text": "if + were to + V1: hayali, pek olası olmayan gelecek (were to her özneyle). Durum fiilleriyle (belong, doubt, enjoy, know, like, remember, understand) genelde kullanılmaz; normal past gelir: If I knew… (If I were to know ✗). Öneriyi kibarlaştırmak için de kullanılır. Gerçek koşulda olası ama pek beklenmeyen şey için if … happen to / if … should / if … should happen to; konuşmada en yaygını happen to. Ama imkânsız ya da çok uzak bir durum için hayali koşul kullanılır, happen to / should değil.",
         "patterns": [
           "If + were to + V1, would …",
           "Would it be too early if we were to meet at 5:30?",
           "If you happen to / should (happen to) …",
-          "If the North Sea froze … (happened to ✗)"
+          "If the North Sea froze … (happened to pek kullanılmaz)"
         ],
         "examples": [
           {
             "en": "If the technology were to become available, we would be able to expand the business.",
-            "tr": "Teknoloji bulunacak olsa işi büyütebilirdik."
+            "tr": "Bu teknoloji kullanılabilir hâle gelse işi büyütebilirdik."
           },
           {
             "en": "If I knew they were honest, I'd gladly lend them the money.",
@@ -873,11 +873,11 @@
         "examples": [
           {
             "en": "Should any of this cost you anything, send me the bill.",
-            "tr": "Bunlar sana bir şeye mal olursa faturayı bana gönder."
+            "tr": "Bunların sana herhangi bir masrafı olursa faturayı bana gönder."
           },
           {
             "en": "It would be embarrassing, were she to find out the truth.",
-            "tr": "Gerçeği öğrenecek olsa utanç verici olurdu."
+            "tr": "Gerçeği öğrense utanç verici olurdu."
           },
           {
             "en": "Had they not rushed Jo to hospital, she would have died.",
@@ -888,14 +888,14 @@
             "tr": "Seçim bugün yapılsa Liberaller kolayca kazanırdı."
           },
           {
-            "en": "Were I not in my seventies and rather unfit, I might take up squash.",
-            "tr": "Yetmişlerimde ve bu kadar formsuz olmasam squasha başlayabilirdim."
+            "en": "Were I not in my seventies and rather unfit, I might consider taking up squash.",
+            "tr": "Yetmişlerimde ve bu kadar formsuz olmasam squash'a başlamayı düşünebilirdim."
           }
         ]
       },
       {
         "title": "10 · if yerine geçenler",
-        "text": "unless = except if; gelecek için yine present (Unless it rains ✓, Unless it will rain ✗). 'if … not' anlamını zaten taşıdığı için ayrıca not eklenmez (Unless you don't hurry ✗); anlam gerektiriyorsa unless + olumsuz doğru: I'll come unless you don't want me to. Gerçek koşulda çoğu zaman unless de if … not da olur (unless 'sadece … ise' imasını taşır). Ama şu durumlarda sadece if … not: (1) ana cümle if-kısmındakinin beklenmedik olacağını söylüyorsa, (2) genelde sorularda, (3) 'sadece … ise' anlamı yoksa. Hayali koşulda da genelde if … not; ana cümle olumsuzsa unless olur. as long as / so long as / provided (that) / providing (that) / on condition that = 'şartıyla'. Bunlardan sonra da gelecek için present gelir. even if = olsa bile. otherwise = yoksa. Suppose/supposing, imagine, what if = 'diyelim ki'. in case if değildir: 'ihtimale karşı', önlem anlatır.",
+        "text": "unless = except if; gelecek için yine present (Unless it rains ✓, Unless it will rain ✗). 'if … not' anlamını zaten taşıdığı için ayrıca not eklenmez (Unless you don't hurry ✗); anlam gerektiriyorsa unless + olumsuz doğru: I'll come unless you don't want me to. Gerçek koşulda çoğu zaman unless de if … not da olur (unless 'ancak … olmazsa' imasını taşır). Ama şu durumlarda sadece if … not: (1) ana cümle if-kısmındakinin beklenmedik olacağını söylüyorsa, (2) genelde sorularda, (3) 'ancak … olmazsa' anlamı yoksa. Hayali koşulda da genelde if … not; ana cümle olumsuzsa unless olur. as long as / so long as / provided (that) / providing (that) / on condition that = 'şartıyla'. Bunlardan sonra da gelecek için present gelir. even if = olsa bile. otherwise = yoksa. Suppose/supposing, imagine, what if = 'diyelim ki'. in case if değildir: 'ihtimale karşı', önlem anlatır.",
         "patterns": [
           "unless = if … not",
           "as long as / provided (that) = only if",
@@ -916,6 +916,10 @@
           {
             "en": "If you don't pass the test, what will you do?",
             "tr": "Sınavı geçemezsen ne yapacaksın? (soru: unless ✗)"
+          },
+          {
+            "en": "If it wasn't the best performance of Hamlet I've seen, it was certainly the strangest.",
+            "tr": "İzlediğim en iyi Hamlet değilse bile kesinlikle en tuhafıydı. ('ancak' anlamı yok)"
           },
           {
             "en": "If I weren't so tired, I'd give you a hand.",
@@ -949,7 +953,7 @@
       },
       {
         "title": "11 · O olmasaydı ve kalıplaşmış if'ler",
-        "text": "If it wasn't / weren't for + isim = 'o olmasaydı' (bir durum başka bir şeye ya da birine bağlıysa); geçmiş için If it hadn't been for (bazen yine If it wasn't/weren't for). Resmî: Were it not for … / Had it not been for … ve But for + isim. if so / if not = öyleyse / değilse. if any = varsa bile çok az; if ever = hiç olmazsa bile çok nadir; if anything = bir fark varsa, tam tersine / hatta. if necessary / if possible gibi eksiltili (fiilsiz) kalıplar da var.",
+        "text": "If it wasn't / weren't for + isim = 'o olmasaydı' (bir durum başka bir şeye ya da birine bağlıysa); geçmiş için If it hadn't been for (bazen yine If it wasn't/weren't for). Resmî: Were it not for … / Had it not been for … ve But for + isim. if so / if not = öyleyse / değilse. if any = varsa bile çok az; if ever = olsa olsa çok nadiren, belki hiç; if anything = bir fark varsa, tam tersine / hatta. if necessary / if possible gibi eksiltili (fiilsiz) kalıplar da var.",
         "patterns": [
           "If it wasn't / weren't for X, …",
           "If it hadn't been for X, …",
@@ -1017,7 +1021,7 @@
       },
       {
         "title": "as if / as though",
-        "text": "Gerçek ya da öyle görünen ama olmayan bir durumla karşılaştırma. Ardından tam cümle gelebileceği gibi isim öbeği, -ing, V3 ya da to-infinitive de gelebilir. as though aynı anlam; konuşmada bazıları like kullanır. Gerçek olmayan durumda were: as if it were yesterday.",
+        "text": "Ana cümledeki durumu bir şeye benzetir: bir açıklama verir ya da bir şeyin öyle göründüğünü ama aslında öyle olmadığını söyler. Ardından tam cümle gelebileceği gibi isim öbeği, -ing, V3 ya da to-infinitive de gelebilir. as though aynı anlam; konuşmada bazıları like kullanır. Gerçek olmayan durumda were: as if it were yesterday.",
         "patterns": [
           "as if + cümle / isim / -ing / V3 / to V1",
           "as though = as if",
@@ -1029,12 +1033,16 @@
             "tr": "Magnus hiçbir şey olmamış gibi içeri girdi."
           },
           {
+            "en": "His hands made a circular motion, as if steering a bus through a sharp bend.",
+            "tr": "Elleri, keskin bir virajda otobüs sürüyormuş gibi daire çizdi."
+          },
+          {
             "en": "When he caught the ball, Lee fell to the floor as if hit by a bullet.",
             "tr": "Topu yakalayınca Lee kurşun yemiş gibi yere düştü."
           },
           {
             "en": "As if to convince herself that Luis was really there, she gently touched his cheek.",
-            "tr": "Luis'in gerçekten orada olduğuna kendini inandırmak ister gibi yanağına dokundu."
+            "tr": "Luis'in gerçekten orada olduğuna kendini inandırmak ister gibi yanağına hafifçe dokundu."
           },
           {
             "en": "I remember stepping off the boat in New York as if it were yesterday.",
@@ -1062,8 +1070,8 @@
             "tr": "Mümkünse daha erken olsa tercih ederim."
           },
           {
-            "en": "Suppose I were to lower the price by £100. Would you buy the car then?",
-            "tr": "Diyelim ki fiyatı 100 sterlin düşürdüm. O zaman alır mıydın?"
+            "en": "Suppose I were to lower the price by £100. Would you consider buying the car then?",
+            "tr": "Diyelim ki fiyatı 100 sterlin düşürsem. O zaman almayı düşünür müydün?"
           },
           {
             "en": "It's too late to start the work this year even if it were possible to find the money.",

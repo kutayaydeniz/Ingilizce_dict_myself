@@ -1348,7 +1348,7 @@
       {
         "title": "if … will: doğru mu?",
         "source": "Advanced 84.2",
-        "instruction": "Gerekiyorsa düzelt. İkisi de doğruysa ikisi de kabul.",
+        "instruction": "Gerekiyorsa düzelt. İkisi de doğruysa ikisi de kabul. (anahtar: disease için goes untreated da olur)",
         "items": [
           {
             "prompt": "___ this button, will it start to record?",
@@ -1467,7 +1467,7 @@
             ]
           },
           {
-            "prompt": "A: How much will the laptop cost? B: That depends on ___ I get one with a 15 or 17-inch screen.",
+            "prompt": "There was considerable debate as to ___ chess was a game or a sport.",
             "options": [
               "whether",
               "if / whether"
@@ -1489,6 +1489,6 @@
         ]
       }
     ],
-    "sourceNote": "Konu anlatımı Advanced Grammar in Use 3. baskı (Unit 83–86), Murphy English Grammar in Use 5. baskı (Unit 25, 38–41, 115) ve senin conditionals özet sayfan esas alınarak Türkçe özetlendi. Murphy alıştırmaları cevap anahtarıyla kontrol edildi; Advanced alıştırmalarının cevapları kitabın kurallarına göre çözüldü (cevap anahtarı sayfası henüz yok)."
+    "sourceNote": "Konu anlatımı Advanced Grammar in Use 3. baskı (Unit 83–86), Murphy English Grammar in Use 5. baskı (Unit 25, 38–41, 115) ve senin conditionals özet sayfan esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar iki kitaptan, cevap anahtarlarıyla kontrol edildi."
   }
 ]

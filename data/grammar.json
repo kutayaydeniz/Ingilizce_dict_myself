@@ -1490,5 +1490,1589 @@
       }
     ],
     "sourceNote": "Konu anlatımı Advanced Grammar in Use 3. baskı (Unit 83–86), Murphy English Grammar in Use 5. baskı (Unit 25, 38–41, 115) ve senin conditionals özet sayfan esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar iki kitaptan, cevap anahtarlarıyla kontrol edildi."
+  },
+  {
+    "id": "conjunctions-1",
+    "title": "Bağlaçlar 1: and/but/so, connectors, both…and",
+    "source": "Advanced 87 · Murphy 89C · Conjunctions rehberi",
+    "summary": "Üç tür bağlayıcı var. (1) and, but, or, so, yet, for, nor iki ana cümleyi tek cümlede bağlar. (2) although, because, when gibi bağlaçlar bir yan cümle açar, o da tek cümlede kalır. (3) however, therefore, moreover gibi cümle bağlayıcılar (sentence connectors) bir önceki cümleye bağlanır; virgülle iki cümleyi tek cümle yapamaz.",
+    "compareHeads": [
+      "Tür",
+      "Örnek",
+      "Ne bağlar",
+      "Noktalama"
+    ],
+    "compare": [
+      {
+        "form": "Coordinating",
+        "after": "and, but, or, so, yet, for, nor",
+        "link": "iki ana cümle",
+        "use": "önüne genelde virgül"
+      },
+      {
+        "form": "Conjunction",
+        "after": "although, because, while, so that",
+        "link": "ana + yan cümle",
+        "use": "yan cümle başta → virgül"
+      },
+      {
+        "form": "Connector",
+        "after": "however, therefore, moreover",
+        "link": "iki ayrı cümle",
+        "use": "nokta ya da ; sonra, arkasına virgül"
+      },
+      {
+        "form": "Paired",
+        "after": "both…and, either…or, neither…nor",
+        "link": "iki eş öğe",
+        "use": "iki taraf aynı türde"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1 · and, but, or, so, yet, for, nor",
+        "text": "İki ana cümleyi bağlar; her iki taraf tek başına cümle olabilir. yet = but, ama sonuç şaşırtıcı. for = because, resmî ve edebî; cümle başına gelmez. nor olumsuz bir cümleye olumsuz ekler ve ardından devrik gelir.",
+        "patterns": [
+          "…, and …",
+          "…, but / yet …",
+          "…, or …",
+          "…, so …",
+          "…, for … (resmî)",
+          "…, nor did we …"
+        ],
+        "examples": [
+          {
+            "en": "It began to rain, so we abandoned the climb.",
+            "tr": "Yağmur başladı, o yüzden tırmanışı bıraktık."
+          },
+          {
+            "en": "Clouds covered the sky, yet we could see the valley below.",
+            "tr": "Gökyüzü bulutluydu, yine de aşağıdaki vadiyi görebiliyorduk."
+          },
+          {
+            "en": "We wore boots, for the mountain was steep.",
+            "tr": "Bot giydik, çünkü dağ dikti."
+          },
+          {
+            "en": "We didn't see any water, nor did we find any shade.",
+            "tr": "Su görmedik, gölge de bulamadık."
+          }
+        ]
+      },
+      {
+        "title": "2 · Connector mı, conjunction mı?",
+        "text": "Bir cümle bağlayıcı (connector) önceki cümleyle bağ kurar, genelde cümle başına gelir. Conjunction ise aynı cümlenin içindeki iki yarıyı bağlar. Connector tek başına virgülle iki cümleyi birleştiremez. Birleştirmek istersen ; : – kullan ya da and / but / or / so ile birlikte kullan. after, before ve so hem connector hem conjunction olabilir. as well ve too cümle başına gelmez.",
+        "patterns": [
+          "Sentence. However, …",
+          "…; however, …",
+          "… and, as a result, …",
+          "…, however … ✗"
+        ],
+        "examples": [
+          {
+            "en": "There was no heating in the building. As a result, the workers had to be sent home.",
+            "tr": "Binada ısıtma yoktu. Bu yüzden işçiler eve gönderildi."
+          },
+          {
+            "en": "You could fly via Singapore; however, this isn't the only way.",
+            "tr": "Singapur üzerinden uçabilirsin; ama tek yol bu değil."
+          },
+          {
+            "en": "The building was extremely well constructed and, as a result, difficult to demolish.",
+            "tr": "Bina çok sağlam yapılmıştı ve bu yüzden yıkması zordu."
+          },
+          {
+            "en": "I expect to be promoted. If not, I'll leave.",
+            "tr": "Terfi almayı bekliyorum. Alamazsam ayrılırım."
+          }
+        ]
+      },
+      {
+        "title": "3 · Anlama göre connector'lar",
+        "text": "Ekleme: also, besides, furthermore, in addition, moreover, what's more; aynı yönde: likewise, similarly, by the same token, equally. Pekiştirme: indeed, in fact, above all. Sonuç: so, as a result, as a consequence, consequently, therefore; resmî: hence, thus, accordingly, in consequence. Zıtlık: however, nevertheless, nonetheless, even so, all the same, still, by contrast, in contrast, on the other hand, conversely, on the contrary, instead, rather. Koşul: if so, if not, otherwise. Alternatif: alternatively. Örnek: for example, for instance, namely, specifically. Açıklama: in other words, that is (to say), in essence. Zaman: then, afterwards, meanwhile, previously, earlier, subsequently, eventually, finally. Özet: in short, in brief, overall, all in all, on the whole, in conclusion, to sum up.",
+        "patterns": [
+          "Moreover, … / What's more, …",
+          "Therefore, … / Hence …",
+          "Nevertheless, … / Even so, …",
+          "On the other hand, …",
+          "Alternatively, …",
+          "In other words, …"
+        ],
+        "examples": [
+          {
+            "en": "Your productivity has declined. Moreover, your attitude disrupts the team.",
+            "tr": "Verimin düştü. Üstelik tavrın ekibi bozuyor."
+          },
+          {
+            "en": "She didn't study for long. Nevertheless, she got outstanding results.",
+            "tr": "Uzun çalışmadı. Yine de mükemmel sonuç aldı."
+          },
+          {
+            "en": "She didn't follow the study plan. Instead, she created her own.",
+            "tr": "Çalışma planına uymadı. Onun yerine kendi planını yaptı."
+          },
+          {
+            "en": "One way of getting rid of weeds is to dig them out. Alternatively, you could poison them.",
+            "tr": "Yabani otlardan kurtulmanın bir yolu sökmek. Ya da ilaçlayabilirsin."
+          },
+          {
+            "en": "Some animals are very fast. Cheetahs, for example, can reach 100 km/h.",
+            "tr": "Bazı hayvanlar çok hızlıdır. Örneğin çitalar saatte 100 km'ye ulaşabilir."
+          }
+        ]
+      },
+      {
+        "title": "İnce farklar",
+        "text": "on the other hand = madalyonun öbür yüzü (iki tarafı tartmak); on the contrary = 'hayır, tam tersine' (söyleneni reddeder). in contrast / by contrast = iki şeyi karşılaştırır. besides = 'hem zaten' (ek bir sebep, konuşma dili). after all = 'ne de olsa' (unutulan bir gerekçeyi hatırlatır). anyway / in any case = 'her neyse, nasılsa'. even though cümle içinde bağlaç; even so ise yeni cümlede connector.",
+        "patterns": [
+          "on the other hand ↔ on the contrary",
+          "after all = ne de olsa",
+          "even though … ↔ . Even so, …"
+        ],
+        "examples": [
+          {
+            "en": "'Was the film boring?' 'On the contrary, I loved it.'",
+            "tr": "'Film sıkıcı mıydı?' 'Tam tersine, bayıldım.'"
+          },
+          {
+            "en": "Don't be so hard on him. After all, he's only five.",
+            "tr": "Ona bu kadar yüklenme. Ne de olsa daha beş yaşında."
+          },
+          {
+            "en": "Even though it was midday, I put on the light.",
+            "tr": "Öğle vakti olduğu hâlde ışığı yaktım."
+          },
+          {
+            "en": "It was midday. Even so, I put on the light.",
+            "tr": "Öğle vaktiydi. Yine de ışığı yaktım."
+          }
+        ]
+      },
+      {
+        "title": "however'ın üç kullanımı",
+        "text": "Connector olarak 'ancak'. + sıfat / zarf / much / many ile 'ne kadar … olursa olsun'. Bağlaç olarak 'nasıl … olursa olsun' (= in whatever way).",
+        "patterns": [
+          "However, … (connector)",
+          "however + adj / adv / much / many",
+          "however + cümle (= in whatever way)"
+        ],
+        "examples": [
+          {
+            "en": "We just don't have the money, however necessary you think it is.",
+            "tr": "Ne kadar gerekli olduğunu düşünürsen düşün, paramız yok."
+          },
+          {
+            "en": "However much we enjoy being together, it is important to spend some time apart.",
+            "tr": "Birlikte olmaktan ne kadar keyif alırsak alalım, biraz ayrı vakit geçirmek önemli."
+          },
+          {
+            "en": "However she held the mirror, she couldn't see the back of her neck.",
+            "tr": "Aynayı nasıl tutarsa tutsun ensesini göremiyordu."
+          }
+        ]
+      },
+      {
+        "title": "4 · Çift bağlaçlar",
+        "text": "both … and = hem … hem; neither … nor = ne … ne (fiil olumlu); either … or = ya … ya; not only … but (also) = sadece … değil, … da; whether … or = ister … ister. İki taraf aynı türde olmalı (iki sıfat, iki fiil, iki isim). both … and ile çoğul fiil. neither … nor / either … or ile fiil yakın olana uyar; resmî dilde iki tekil isimde tekil fiil (Neither Joe nor Sam has a car). not only cümle başına gelirse devrik olur.",
+        "patterns": [
+          "both A and B + çoğul fiil",
+          "neither A nor B",
+          "either A or B",
+          "not only A but (also) B",
+          "Not only did …, but … also …",
+          "whether A or B"
+        ],
+        "examples": [
+          {
+            "en": "I was both tired and hungry when I arrived home.",
+            "tr": "Eve vardığımda hem yorgun hem açtım."
+          },
+          {
+            "en": "We neither saw nor heard anything.",
+            "tr": "Ne bir şey gördük ne de duyduk."
+          },
+          {
+            "en": "Either you apologise, or I'll never speak to you again.",
+            "tr": "Ya özür dilersin ya da seninle bir daha konuşmam."
+          },
+          {
+            "en": "Not only did she win the race, but she also broke the record.",
+            "tr": "Yarışı kazanmakla kalmadı, rekoru da kırdı."
+          },
+          {
+            "en": "Whether it's sunny or raining, the twins always find a way to play.",
+            "tr": "Güneşli de olsa yağmurlu da olsa ikizler oynamanın bir yolunu bulur."
+          }
+        ]
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "I expect to be promoted, if not I'll leave.",
+        "right": "I expect to be promoted; if not, I'll leave.",
+        "note": "Connector virgülle iki cümleyi bağlamaz."
+      },
+      {
+        "wrong": "It was late, however we kept working.",
+        "right": "It was late. However, we kept working.",
+        "note": "however connector: nokta ya da ;"
+      },
+      {
+        "wrong": "Although it was late, but we kept working.",
+        "right": "Although it was late, we kept working.",
+        "note": "although + but birlikte olmaz."
+      },
+      {
+        "wrong": "Not only she is clever, but …",
+        "right": "Not only is she clever, but …",
+        "note": "Başta not only → devrik."
+      },
+      {
+        "wrong": "She is both clever and she works hard.",
+        "right": "She is both clever and hard-working.",
+        "note": "Çift bağlaçta iki taraf aynı türde."
+      },
+      {
+        "wrong": "Too, it's expensive.",
+        "right": "It's expensive, too. / Also, it's expensive.",
+        "note": "too / as well cümle başına gelmez."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Connector mı, conjunction mı?",
+        "source": "Advanced 87.2",
+        "instruction": "Doğru olanı seç. Cümle içi mi, yeni cümle mi, ona bak.",
+        "items": [
+          {
+            "prompt": "Your essay is badly organised and full of spelling mistakes. ___, it contains some very interesting ideas.",
+            "options": [
+              "Though",
+              "Nevertheless"
+            ],
+            "answers": [
+              "Nevertheless"
+            ]
+          },
+          {
+            "prompt": "I felt guilty about leaving the company ___ I knew it was the right decision.",
+            "options": [
+              "even so",
+              "even though"
+            ],
+            "answers": [
+              "even though"
+            ]
+          },
+          {
+            "prompt": "The course taught me a lot about astronomy. ___, there is still a lot to learn.",
+            "options": [
+              "Even though",
+              "Even so"
+            ],
+            "answers": [
+              "Even so"
+            ]
+          },
+          {
+            "prompt": "I expected my mother to be happy with the news. ___ she started to cry.",
+            "options": [
+              "Instead",
+              "Although"
+            ],
+            "answers": [
+              "Instead"
+            ]
+          },
+          {
+            "prompt": "Herbs are usually grown in temperate climates, ___ spices are mainly from tropical areas.",
+            "options": [
+              "whereas",
+              "on the other hand"
+            ],
+            "answers": [
+              "whereas"
+            ]
+          },
+          {
+            "prompt": "I'll have to buy some ladders ___ I can borrow a pair from Harry.",
+            "options": [
+              "unless",
+              "if not"
+            ],
+            "answers": [
+              "unless"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "both / neither / either",
+        "source": "Murphy 89.4",
+        "instruction": "Boşluğa both, neither ya da either yaz. Örnek: Both Chris and Pat were late.",
+        "items": [
+          {
+            "prompt": "It was a boring movie. It was long too. → The movie was ___ boring and long.",
+            "answers": [
+              "both"
+            ]
+          },
+          {
+            "prompt": "Joe doesn't have a car. Sam doesn't have one either. → ___ Joe nor Sam has a car.",
+            "answers": [
+              "Neither"
+            ]
+          },
+          {
+            "prompt": "Ben doesn't watch TV and he doesn't read newspapers. → Ben ___ watches TV nor reads newspapers.",
+            "answers": [
+              "neither"
+            ]
+          },
+          {
+            "prompt": "Is that man's name Richard? Or is it Robert? → That man's name is ___ Richard or Robert.",
+            "answers": [
+              "either"
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Konu anlatımı Advanced Grammar in Use 3. baskı Unit 87, Murphy English Grammar in Use 5. baskı Unit 89C ve paylaştığın 'A Complete Guide to English Conjunctions' esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar kitaplardan, cevap anahtarlarıyla kontrol edildi."
+  },
+  {
+    "id": "conjunctions-2",
+    "title": "Bağlaçlar 2: although, despite, even, whereas",
+    "source": "Murphy 112–113 · Advanced 82 · Conjunctions rehberi",
+    "summary": "Beklenmedik zıtlık için: although / though / even though + cümle; in spite of / despite + isim, zamir ya da -ing. even if = olsa da olmasa da (belirsiz), even though = olduğu hâlde (gerçek). Sadece iki şeyi karşılaştırmak için: while / whereas. Ayrı cümlede: however, nevertheless, even so.",
+    "compareHeads": [
+      "Kalıp",
+      "Sonrası",
+      "Örnek",
+      "Anlam"
+    ],
+    "compare": [
+      {
+        "form": "although / though",
+        "after": "özne + fiil",
+        "link": "Although it rained, …",
+        "use": "-mesine rağmen"
+      },
+      {
+        "form": "even though",
+        "after": "özne + fiil",
+        "link": "Even though I was tired, …",
+        "use": "-diği hâlde (daha güçlü)"
+      },
+      {
+        "form": "in spite of / despite",
+        "after": "isim / zamir / -ing",
+        "link": "despite the rain / being tired",
+        "use": "-e rağmen"
+      },
+      {
+        "form": "… the fact that",
+        "after": "özne + fiil",
+        "link": "despite the fact that it rained",
+        "use": "-mesine rağmen"
+      },
+      {
+        "form": "even if",
+        "after": "özne + fiil",
+        "link": "even if you run",
+        "use": "-se bile (belirsiz)"
+      },
+      {
+        "form": "while / whereas",
+        "after": "özne + fiil",
+        "link": "…, whereas Mia gets very little",
+        "use": "oysa, -ken (karşılaştırma)"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1 · although, though, even though",
+        "text": "Ana cümle, yan cümleye göre şaşırtıcı. although'dan sonra özne + fiil gelir. though aynı anlamda, daha gündelik; cümle sonunda 'ama, yine de' anlamıyla da kullanılır (although orada olmaz). even though daha vurgulu; tek başına even cümle açmaz (even she can't drive ✗). although ile but birlikte kullanılmaz.",
+        "patterns": [
+          "Although + cümle, …",
+          "… though. (cümle sonunda)",
+          "Even though + cümle, …"
+        ],
+        "examples": [
+          {
+            "en": "Although it rained a lot, they had a good time.",
+            "tr": "Çok yağmur yağmasına rağmen iyi vakit geçirdiler."
+          },
+          {
+            "en": "The house isn't so nice. I like the garden though.",
+            "tr": "Ev pek güzel değil. Bahçesini seviyorum ama."
+          },
+          {
+            "en": "Even though Tina can't drive, she has a car.",
+            "tr": "Tina araba kullanamadığı hâlde arabası var."
+          },
+          {
+            "en": "We went out although it was raining. ↔ We didn't go out because it was raining.",
+            "tr": "Yağmur yağmasına rağmen çıktık. ↔ Yağmur yağdığı için çıkmadık."
+          }
+        ]
+      },
+      {
+        "title": "2 · in spite of, despite",
+        "text": "Arkasından cümle değil isim, zamir (this, what…) ya da -ing gelir. despite of yok; in spite of ya da despite. Cümle eklemek istersen the fact that ekle. Advanced: his / her + isim de olur.",
+        "patterns": [
+          "in spite of / despite + isim",
+          "despite + -ing",
+          "despite this / what I said",
+          "despite the fact (that) + cümle",
+          "in spite of his failure to …"
+        ],
+        "examples": [
+          {
+            "en": "In spite of the rain, we had a good time.",
+            "tr": "Yağmura rağmen iyi vakit geçirdik."
+          },
+          {
+            "en": "I couldn't sleep despite being very tired.",
+            "tr": "Çok yorgun olmama rağmen uyuyamadım."
+          },
+          {
+            "en": "She wasn't well, but despite this she continued working.",
+            "tr": "İyi değildi ama buna rağmen çalışmaya devam etti."
+          },
+          {
+            "en": "I didn't apply for the job despite the fact that I had the qualifications.",
+            "tr": "Gerekli niteliklere sahip olmama rağmen işe başvurmadım."
+          },
+          {
+            "en": "In spite of his fear, he allowed the huge spider to be placed in his hands.",
+            "tr": "Korkmasına rağmen dev örümceğin eline konmasına izin verdi."
+          }
+        ]
+      },
+      {
+        "title": "3 · Sıfat + though / as (vurgu)",
+        "text": "Sıfatı öne alıp vurgulamak için: sıfat + though / as + özne + fiil (genelde be, seem, look, become, prove). Burada although olmaz.",
+        "patterns": [
+          "Hot though / as the air was, …",
+          "Amazing though it may seem, …"
+        ],
+        "examples": [
+          {
+            "en": "Hot though the night air was, they slept soundly.",
+            "tr": "Gece havası ne kadar sıcak olsa da deliksiz uyudular."
+          },
+          {
+            "en": "Amazing as it may seem, my brother has just won the lottery.",
+            "tr": "İnanılmaz gelebilir ama kardeşim piyangoyu kazandı."
+          },
+          {
+            "en": "Disgusting though it looked, it was actually quite tasty.",
+            "tr": "İğrenç görünse de aslında epey lezzetliydi."
+          }
+        ]
+      },
+      {
+        "title": "4 · even, even if, even though",
+        "text": "even tek başına 'bile': even + isim / even in … / fiille (She's even been to the Antarctic) / olumsuzla (didn't even say hello) / karşılaştırmayla (even earlier). Cümle bağlamak için even if / even when / even though gerekir. even though = olduğu biliniyor; even if = olsa da olmasa da, emin değilim ya da önemsiz. even if ile if farkı: even if = yine de olur; if = koşula bağlı.",
+        "patterns": [
+          "even + isim / -ile",
+          "not even, didn't even",
+          "even + comparative",
+          "even though = olduğu hâlde",
+          "even if = olsa bile"
+        ],
+        "examples": [
+          {
+            "en": "He always wears a coat, even in hot weather.",
+            "tr": "Sıcak havada bile palto giyer."
+          },
+          {
+            "en": "They weren't very friendly. They didn't even say hello.",
+            "tr": "Pek samimi değillerdi. Merhaba bile demediler."
+          },
+          {
+            "en": "Even though Matt doesn't speak Spanish, he should still visit Madrid.",
+            "tr": "Matt İspanyolca bilmiyor ama yine de Madrid'e gitmeli. (biliyorum ki bilmiyor)"
+          },
+          {
+            "en": "Even if Matt doesn't speak Spanish, he should still visit Madrid.",
+            "tr": "Matt İspanyolca bilmese bile Madrid'e gitmeli. (bilip bilmediğini bilmiyorum)"
+          },
+          {
+            "en": "We're going even if the weather is bad. ↔ We won't go if the weather is bad.",
+            "tr": "Hava kötü olsa bile gideceğiz. ↔ Hava kötü olursa gitmeyiz."
+          }
+        ]
+      },
+      {
+        "title": "5 · while, whilst, whereas",
+        "text": "while / whereas iki şeyi karşılaştırır ('oysa, -iken'); yan cümle başta ya da sonda olabilir. Resmî dilde while / whilst 'although' anlamına da gelir; o zaman yan cümle sona gelmez. Bir şey diğerini beklenmedik yapıyorsa whereas olmaz, although / while kullanılır. whilst edebî, bazıları kullanmaz.",
+        "patterns": [
+          "A, while / whereas B (karşılaştırma)",
+          "While + cümle, … (= although, başta)",
+          "whereas → beklenmedik sonuçta ✗"
+        ],
+        "examples": [
+          {
+            "en": "Juan gets lots of homework, while / whereas Mia gets very little.",
+            "tr": "Juan çok ödev alıyor, oysa Mia çok az."
+          },
+          {
+            "en": "While there is no evidence that Rob cheated, we were astonished that he passed.",
+            "tr": "Rob'un kopya çektiğine dair kanıt yok ama geçmesine hepimiz şaşırdık."
+          },
+          {
+            "en": "Although / While Sophie's father is from Spain, she doesn't speak Spanish.",
+            "tr": "Sophie'nin babası İspanyol olduğu hâlde İspanyolca bilmiyor. (Whereas ✗)"
+          },
+          {
+            "en": "The diesel model, while more expensive, is better value for money.",
+            "tr": "Dizel model daha pahalı olsa da parasının karşılığını daha iyi veriyor."
+          }
+        ]
+      },
+      {
+        "title": "6 · Ayrı cümlede zıtlık ve resmî kalıplar",
+        "text": "Yeni bir cümlede: However, Nevertheless / Nonetheless (yine de), Even so, All the same, Still. Karşılaştırma: By contrast / In contrast, On the other hand, Conversely. Resmî bağlaçlar: notwithstanding (the fact that), regardless of (the fact that), granted (that) (= kabul ki).",
+        "patterns": [
+          "However, …",
+          "Nevertheless, … / Even so, …",
+          "By contrast, …",
+          "notwithstanding the fact that",
+          "regardless of (the fact that)",
+          "granted (that) …"
+        ],
+        "examples": [
+          {
+            "en": "My results were disappointing. By contrast, my sister's were excellent.",
+            "tr": "Benim sonuçlarım hayal kırıklığıydı. Buna karşılık ablamınki mükemmeldi."
+          },
+          {
+            "en": "She didn't study for long. Nonetheless, she got outstanding results.",
+            "tr": "Uzun çalışmadı. Yine de mükemmel sonuç aldı."
+          },
+          {
+            "en": "Granted that we forgot our list, we still bought everything we needed.",
+            "tr": "Listeyi unuttuk, kabul; yine de gereken her şeyi aldık."
+          },
+          {
+            "en": "Regardless of the fact that it was closing time, we finished shopping.",
+            "tr": "Kapanış saati olmasına aldırmadan alışverişi bitirdik."
+          }
+        ]
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "Although it was late, but we kept working.",
+        "right": "Although it was late, we kept working.",
+        "note": "although + but olmaz."
+      },
+      {
+        "wrong": "In spite of the traffic was bad, …",
+        "right": "Although the traffic was bad, … / In spite of the traffic, …",
+        "note": "in spite of + cümle olmaz."
+      },
+      {
+        "wrong": "despite of the rain",
+        "right": "despite the rain / in spite of the rain",
+        "note": "despite'tan sonra of yok."
+      },
+      {
+        "wrong": "Even she can't drive, she has a car.",
+        "right": "Even though she can't drive, she has a car.",
+        "note": "even tek başına cümle bağlamaz."
+      },
+      {
+        "wrong": "I'm not keen on yogurt, although.",
+        "right": "I'm not keen on yogurt, though.",
+        "note": "Sonda sadece though."
+      },
+      {
+        "wrong": "Whereas Sophie's father is Spanish, she doesn't speak Spanish.",
+        "right": "Although Sophie's father is Spanish, …",
+        "note": "Beklenmedik sonuçta whereas olmaz."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "although / in spite of / because (of)",
+        "source": "Murphy 113.2",
+        "instruction": "Doğru olanı seç. Örnek: Although it rained a lot, we had a good time.",
+        "items": [
+          {
+            "prompt": "___ all our careful plans, a lot of things went wrong.",
+            "options": [
+              "Although",
+              "In spite of",
+              "Because",
+              "Because of"
+            ],
+            "answers": [
+              "In spite of"
+            ]
+          },
+          {
+            "prompt": "I went to work the next day ___ I was still feeling unwell.",
+            "options": [
+              "although",
+              "in spite of",
+              "because",
+              "because of"
+            ],
+            "answers": [
+              "although"
+            ]
+          },
+          {
+            "prompt": "Chris only accepted the job ___ the salary, which was very high.",
+            "options": [
+              "although",
+              "in spite of",
+              "because",
+              "because of"
+            ],
+            "answers": [
+              "because of"
+            ]
+          },
+          {
+            "prompt": "I couldn't get to sleep ___ the noise.",
+            "options": [
+              "although",
+              "in spite of",
+              "because",
+              "because of"
+            ],
+            "answers": [
+              "because of"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "if / even / even if / even though",
+        "source": "Murphy 112.4",
+        "instruction": "Boşluğa if, even, even if ya da even though yaz.",
+        "items": [
+          {
+            "prompt": "The bus leaves in five minutes, but we can still catch it ___ we run.",
+            "answers": [
+              "if"
+            ]
+          },
+          {
+            "prompt": "The bus leaves in two minutes. We won't catch it now ___ we run.",
+            "answers": [
+              "even if"
+            ]
+          },
+          {
+            "prompt": "___ with the heating on, it was cold in the house.",
+            "answers": [
+              "Even"
+            ]
+          },
+          {
+            "prompt": "I won't forgive them for what they did, ___ they apologise.",
+            "answers": [
+              "even if"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "even though mu, even if mi?",
+        "source": "Advanced 82.3",
+        "instruction": "Gerçek mi (even though), belirsiz/varsayım mı (even if)?",
+        "items": [
+          {
+            "prompt": "The driver stopped to let on more passengers ___ the bus was already full.",
+            "options": [
+              "even though",
+              "even if"
+            ],
+            "answers": [
+              "even though"
+            ]
+          },
+          {
+            "prompt": "I wouldn't tell you where Mariam lives ___ I knew.",
+            "options": [
+              "even though",
+              "even if"
+            ],
+            "answers": [
+              "even if"
+            ]
+          },
+          {
+            "prompt": "___ I only play one match for my country, I'll be happy.",
+            "options": [
+              "Even though",
+              "Even if"
+            ],
+            "answers": [
+              "Even if"
+            ]
+          },
+          {
+            "prompt": "___ he had just had lunch, Thomas bought a hamburger.",
+            "options": [
+              "Even though",
+              "Even if"
+            ],
+            "answers": [
+              "Even though"
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Konu anlatımı Murphy English Grammar in Use 5. baskı Unit 112–113, Advanced Grammar in Use 3. baskı Unit 82 ve paylaştığın conjunctions rehberi esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar kitaplardan, cevap anahtarlarıyla kontrol edildi."
+  },
+  {
+    "id": "conjunctions-3",
+    "title": "Bağlaçlar 3: because, so that, in order to, therefore",
+    "source": "Murphy 64 · Advanced 80–81 · Conjunctions rehberi",
+    "summary": "Neden: because / as / since + cümle; because of / due to / owing to + isim. Amaç: to / in order to / so as to + fiil; so that / in order that + cümle (genelde can / could / will / would ile). Olumsuz amaç: so as not to / in order not to. Sonuç: so (cümle içinde), therefore / as a result / consequently (yeni cümlede), such … that.",
+    "compareHeads": [
+      "Kalıp",
+      "Sonrası",
+      "Anlam",
+      "Not"
+    ],
+    "compare": [
+      {
+        "form": "because / as / since",
+        "after": "özne + fiil",
+        "link": "neden",
+        "use": "since resmî; as cümle başında sık"
+      },
+      {
+        "form": "because of / due to / owing to",
+        "after": "isim",
+        "link": "neden",
+        "use": "be'den sonra due to"
+      },
+      {
+        "form": "to / in order to / so as to",
+        "after": "V1",
+        "link": "amaç",
+        "use": "olumsuz: so as not to"
+      },
+      {
+        "form": "so that / in order that",
+        "after": "özne + fiil",
+        "link": "amaç",
+        "use": "can / could / will / would"
+      },
+      {
+        "form": "so / therefore / as a result",
+        "after": "cümle",
+        "link": "sonuç",
+        "use": "therefore yeni cümlede"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1 · Neden: because, as, since, seeing that",
+        "text": "because en yaygını, konuşmada da yazıda da; cümle başına da gelebilir. as ve since sebebi bilinen/arka plan bilgi gibi verir; since 'çünkü' anlamında resmî, akademik yazıda sık. seeing that / seeing as gündelik. so ise sebebi değil sonucu verir.",
+        "patterns": [
+          "because / as / since + cümle",
+          "seeing that / seeing as (informal)",
+          "Because …, … ↔ …, so …"
+        ],
+        "examples": [
+          {
+            "en": "As it was getting late, I decided I should go home.",
+            "tr": "Geç olduğu için eve gitmem gerektiğine karar verdim."
+          },
+          {
+            "en": "We must be near the beach, because I can hear the waves.",
+            "tr": "Plaja yakın olmalıyız, çünkü dalgaları duyuyorum."
+          },
+          {
+            "en": "Because my mother's ill, I won't be able to come. ↔ My mother's ill, so I won't be able to come.",
+            "tr": "Annem hasta olduğu için gelemeyeceğim. ↔ Annem hasta, o yüzden gelemeyeceğim."
+          },
+          {
+            "en": "We could visit Natalia, seeing that we have to drive past her house anyway.",
+            "tr": "Nasılsa evinin önünden geçeceğiz, Natalia'ya uğrayabiliriz."
+          }
+        ]
+      },
+      {
+        "title": "Resmî neden: for, in that, inasmuch as",
+        "text": "for = because, resmî/edebî; cümle başına gelmez. in that ve inasmuch as söyleneni detaylandırır: 'şu bakımdan ki'. insofar as = 'o ölçüde ki'.",
+        "patterns": [
+          "…, for …",
+          "… in that …",
+          "inasmuch as / insofar as"
+        ],
+        "examples": [
+          {
+            "en": "We must begin planning now, for the future may bring unexpected changes.",
+            "tr": "Planlamaya hemen başlamalıyız, çünkü gelecek beklenmedik değişiklikler getirebilir."
+          },
+          {
+            "en": "The film is unusual in that it features only four actors.",
+            "tr": "Film, sadece dört oyuncusu olması bakımından sıra dışı."
+          }
+        ]
+      },
+      {
+        "title": "2 · Neden + isim: because of, due to, owing to",
+        "text": "Bunlardan sonra isim gelir; because tek başına isim almaz. be'den hemen sonra due to kullanılır, owing to değil; ama be + entirely / largely / mainly / partly'den sonra ikisi de olur. on account of + isim de 'yüzünden' (resmî). for ve with + isim de sebep verebilir: With so many people ill, …",
+        "patterns": [
+          "because of + isim",
+          "due to / owing to + isim",
+          "is due to (is owing to ✗)",
+          "is largely due to / owing to",
+          "With + isim (+ -ing), …"
+        ],
+        "examples": [
+          {
+            "en": "We were delayed because of an accident. / … because there was an accident.",
+            "tr": "Bir kaza yüzünden geciktik."
+          },
+          {
+            "en": "She was unable to run owing to / due to a leg injury.",
+            "tr": "Bacağındaki sakatlık yüzünden koşamadı."
+          },
+          {
+            "en": "The company's success is due to the new director.",
+            "tr": "Şirketin başarısı yeni müdür sayesinde."
+          },
+          {
+            "en": "With so many people ill, the meeting was cancelled.",
+            "tr": "Bu kadar çok kişi hasta olunca toplantı iptal edildi."
+          }
+        ]
+      },
+      {
+        "title": "3 · Amaç: to, in order to, so as to",
+        "text": "Amaç için en doğalı yalın to + V1. in order to ve so as to daha resmî. Olumsuzda sadece not to çoğunlukla olmaz: so as not to / in order not to. 'Şunun için değil, şunun için' karşılaştırmasında not to … but to … olur. for + isim (We stopped for petrol), for + -ing ise bir şeyin ne işe yaradığını anlatır; birinin neden bir şey yaptığını değil.",
+        "patterns": [
+          "to / in order to / so as to + V1",
+          "so as not to / in order not to",
+          "for + isim ↔ to + fiil",
+          "This brush is for washing …",
+          "a place to park / something to eat"
+        ],
+        "examples": [
+          {
+            "en": "He took the course (in order) to get a better job.",
+            "tr": "Daha iyi bir iş bulmak için kursa gitti."
+          },
+          {
+            "en": "I wrote down her name so as not to forget it.",
+            "tr": "Unutmamak için adını yazdım."
+          },
+          {
+            "en": "We stopped for petrol. / We stopped to get petrol.",
+            "tr": "Benzin için durduk."
+          },
+          {
+            "en": "I went into the kitchen to wash the dishes. (for washing ✗)",
+            "tr": "Bulaşıkları yıkamak için mutfağa girdim."
+          },
+          {
+            "en": "I came to see you not to complain, but to apologise.",
+            "tr": "Seni şikâyet etmeye değil, özür dilemeye geldim."
+          }
+        ]
+      },
+      {
+        "title": "4 · Amaç: so that, in order that",
+        "text": "Arkasından cümle gelir, genelde modal ile: ana cümle şimdi ise can / will, geçmiş ise could / would. so that daha yaygın; gündelikte that düşebilir, in order that'te düşmez. so that'ten sonra to-infinitive olmaz. Resmî alternatifler: for fear that (korkusuyla), lest (eski, edebî).",
+        "patterns": [
+          "so (that) + can / will",
+          "so (that) + could / would",
+          "in order that + cümle (resmî)",
+          "for fear that …"
+        ],
+        "examples": [
+          {
+            "en": "She's learning English so that she can study in Canada.",
+            "tr": "Kanada'da okuyabilmek için İngilizce öğreniyor."
+          },
+          {
+            "en": "I hurried so (that) I wouldn't be late.",
+            "tr": "Geç kalmamak için acele ettim."
+          },
+          {
+            "en": "I hid the presents so that Marianna wouldn't find them.",
+            "tr": "Marianna bulmasın diye hediyeleri sakladım."
+          },
+          {
+            "en": "Advice is given in order that students can choose the best course.",
+            "tr": "Öğrenciler en iyi dersi seçebilsin diye danışmanlık veriliyor."
+          }
+        ]
+      },
+      {
+        "title": "5 · Sonuç: so, such … that, therefore",
+        "text": "Cümle içinde: …, so … (o yüzden). so + sıfat/zarf + that ve such (a) + isim öbeği + that = 'o kadar … ki'. Resmî: such that / in such a way that / in such a way as to = 'öyle bir şekilde ki'. Yeni cümlede: Therefore, As a result, Consequently, As a consequence; resmî: Hence, Thus, Accordingly. with the result that ve which (in turn) cümle içinde sonucu bağlar.",
+        "patterns": [
+          "…, so …",
+          "so + adj + that / such a + noun + that",
+          "in such a way that / as to …",
+          "Therefore, … / As a result, …",
+          "…, with the result that …"
+        ],
+        "examples": [
+          {
+            "en": "It is such a popular play that all the performances were sold out.",
+            "tr": "O kadar popüler bir oyun ki bütün gösteriler tükendi."
+          },
+          {
+            "en": "Our business is managed in such a way as to minimise its environmental impact.",
+            "tr": "İşimiz çevreye etkisini en aza indirecek şekilde yönetiliyor."
+          },
+          {
+            "en": "There was no heating. As a result, the workers were sent home.",
+            "tr": "Isıtma yoktu. Bu yüzden işçiler eve gönderildi."
+          },
+          {
+            "en": "The wind changed direction, with the result that it got cold.",
+            "tr": "Rüzgâr yön değiştirdi, sonuç olarak hava soğudu."
+          }
+        ]
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "We were delayed because an accident.",
+        "right": "We were delayed because of an accident.",
+        "note": "İsimden önce because of."
+      },
+      {
+        "wrong": "The success is owing to the new director.",
+        "right": "The success is due to the new director.",
+        "note": "be'den hemen sonra due to."
+      },
+      {
+        "wrong": "I wrote it down not to forget it.",
+        "right": "I wrote it down so as not to forget it.",
+        "note": "Olumsuz amaç: so as not to / in order not to."
+      },
+      {
+        "wrong": "I went to the kitchen for washing the dishes.",
+        "right": "I went to the kitchen to wash the dishes.",
+        "note": "Neden yapıldığını for -ing anlatmaz."
+      },
+      {
+        "wrong": "She stayed late so that to finish the report.",
+        "right": "She stayed late so that she could finish the report. / … (in order) to finish …",
+        "note": "so that + cümle."
+      },
+      {
+        "wrong": "For the future is uncertain, we must plan.",
+        "right": "We must plan, for the future is uncertain.",
+        "note": "Bu anlamda for cümle başına gelmez."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "to mu, for mu?",
+        "source": "Murphy 64.3",
+        "instruction": "Boşluğa to ya da for yaz. Örnek: We stopped for petrol.",
+        "items": [
+          {
+            "prompt": "We'll need time ___ make a decision.",
+            "answers": [
+              "to"
+            ]
+          },
+          {
+            "prompt": "I went to the dentist ___ a check-up.",
+            "answers": [
+              "for"
+            ]
+          },
+          {
+            "prompt": "Do you wear glasses ___ reading?",
+            "answers": [
+              "for"
+            ]
+          },
+          {
+            "prompt": "I put on my glasses ___ read the letter.",
+            "answers": [
+              "to"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "due to / owing to, because / because of",
+        "source": "Advanced 80.2",
+        "instruction": "İkisi de olabiliyorsa ikisini de seç.",
+        "items": [
+          {
+            "prompt": "The cancellation of the competition is ___ lack of interest.",
+            "options": [
+              "due to",
+              "owing to"
+            ],
+            "answers": [
+              "due to"
+            ]
+          },
+          {
+            "prompt": "The popularity of the restaurant is largely ___ its central location.",
+            "options": [
+              "due to",
+              "owing to"
+            ],
+            "answers": [
+              "due to",
+              "owing to"
+            ]
+          },
+          {
+            "prompt": "I couldn't speak to Jacob ___ his mobile was switched off.",
+            "options": [
+              "because",
+              "because of"
+            ],
+            "answers": [
+              "because"
+            ]
+          },
+          {
+            "prompt": "My grandfather couldn't do a sponsored parachute jump ___ his age.",
+            "options": [
+              "because",
+              "because of"
+            ],
+            "answers": [
+              "because of"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "so that + doğru zaman",
+        "source": "Advanced 81.3",
+        "instruction": "Ana cümle şimdi mi geçmiş mi? Ona göre seç.",
+        "items": [
+          {
+            "prompt": "I put a rug over the stain on the carpet so that nobody ___ it was there.",
+            "options": [
+              "will know",
+              "would know"
+            ],
+            "answers": [
+              "would know"
+            ]
+          },
+          {
+            "prompt": "There were screens on all the windows so that mosquitoes ___ get in.",
+            "options": [
+              "can't",
+              "couldn't"
+            ],
+            "answers": [
+              "couldn't"
+            ]
+          },
+          {
+            "prompt": "The software is designed so that it ___ take up a lot of computer memory.",
+            "options": [
+              "won't",
+              "wouldn't"
+            ],
+            "answers": [
+              "won't"
+            ]
+          },
+          {
+            "prompt": "The TV needs to be retuned so that it ___ the new channels.",
+            "options": [
+              "will receive",
+              "would receive"
+            ],
+            "answers": [
+              "will receive"
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Konu anlatımı Murphy English Grammar in Use 5. baskı Unit 64, Advanced Grammar in Use 3. baskı Unit 80–81 ve paylaştığın conjunctions rehberi esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar kitaplardan, cevap anahtarlarıyla kontrol edildi."
+  },
+  {
+    "id": "conjunctions-4",
+    "title": "Bağlaçlar 4: when, as, while, until, by the time",
+    "source": "Murphy 116, 119, 120 · Advanced 79 · Conjunctions rehberi",
+    "summary": "when: bir an, ardışık olaylar, 'her seferinde', hayatın bir dönemi. as: aynı anda olan ya da birlikte değişen şeyler (ama 'because' anlamı da var). while: aynı anda süren iki eylem. during + isim, while + cümle, for + süre. until = o zamana kadar sürer; by = en geç o zamana kadar olur. Gelecekten bahsederken zaman bağlacından sonra will gelmez.",
+    "compareHeads": [
+      "Kalıp",
+      "Sonrası",
+      "Anlam",
+      "Örnek"
+    ],
+    "compare": [
+      {
+        "form": "when",
+        "after": "cümle",
+        "link": "an, ardışık, her seferinde",
+        "use": "When the lights went out, I lit candles."
+      },
+      {
+        "form": "as",
+        "after": "cümle",
+        "link": "aynı anda / birlikte değişim",
+        "use": "As the day went on, it got worse."
+      },
+      {
+        "form": "while",
+        "after": "cümle (-ing)",
+        "link": "aynı anda süren",
+        "use": "I read while Amy watched TV."
+      },
+      {
+        "form": "during",
+        "after": "isim",
+        "link": "ne zaman",
+        "use": "during the movie"
+      },
+      {
+        "form": "for",
+        "after": "süre",
+        "link": "ne kadar",
+        "use": "for two hours"
+      },
+      {
+        "form": "until / till",
+        "after": "zaman / cümle",
+        "link": "o ana kadar sürer",
+        "use": "wait until it stops"
+      },
+      {
+        "form": "by",
+        "after": "zaman",
+        "link": "en geç",
+        "use": "by Monday"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1 · when, as, while",
+        "text": "Üçü de 'sırasında' anlamına gelebilir. Sadece when: uzun bir olayın ortasında olan kısa bir olay; durumu/koşulu anlatırken; 'her seferinde'; hayatın geçmişteki bir dönemi (when I was a child); biri hemen diğerinin ardından ya da sonucu olarak olunca. as: bir şey değiştikçe öteki de değişiyorsa; aynı anda olan iki olay. while (ya da as): aynı anda süren iki uzun eylem; konuşmada while daha yaygın. as 'because' anlamına da geldiği için belirsizlik olursa while ya da when kullan. just as = tam o anda.",
+        "patterns": [
+          "They were playing when they heard a scream.",
+          "When I was a child, … (as ✗)",
+          "As the cheese matures, … (birlikte değişim)",
+          "A while B (ikisi de sürüyor)",
+          "Just as I sat down, …"
+        ],
+        "examples": [
+          {
+            "en": "They were playing in the garden when they heard a scream.",
+            "tr": "Bahçede oynarlarken bir çığlık duydular."
+          },
+          {
+            "en": "When the lights went out, I lit some candles.",
+            "tr": "Işıklar sönünce mum yaktım."
+          },
+          {
+            "en": "As the day went on, the weather got worse.",
+            "tr": "Gün ilerledikçe hava kötüleşti."
+          },
+          {
+            "en": "I went shopping while Liam cleaned the house.",
+            "tr": "Liam evi temizlerken ben alışverişe gittim."
+          },
+          {
+            "en": "While you were playing golf, I went to the cinema. (As you were playing … = because)",
+            "tr": "Sen golf oynarken ben sinemaya gittim."
+          }
+        ]
+      },
+      {
+        "title": "2 · as = because",
+        "text": "as cümle başında çoğu zaman 'çünkü, -diği için' demektir; since de aynı. when ise 'o zaman, -iken'. Aynı cümlede anlam değişir.",
+        "patterns": [
+          "As + sebep, …",
+          "as ↔ when"
+        ],
+        "examples": [
+          {
+            "en": "As I was hungry, I decided to find somewhere to eat.",
+            "tr": "Acıktığım için yemek yiyecek bir yer aramaya karar verdim."
+          },
+          {
+            "en": "As they lived near us, we used to see them often. ↔ When they lived near us, …",
+            "tr": "Yakınımızda oturdukları için sık görüşürdük. ↔ Yakınımızda oturdukları zamanlar sık görüşürdük."
+          }
+        ]
+      },
+      {
+        "title": "3 · Gelecekte zaman bağlacı + present",
+        "text": "when, while, before, after, as soon as, once, until, by the time, the moment, now that'ten sonra gelecek anlamında will kullanılmaz; present (önce bitecekse present perfect) gelir. Ana cümlede will ya da emir.",
+        "patterns": [
+          "when / as soon as / once + present",
+          "until / before + present perfect",
+          "the moment (that) / the instant …"
+        ],
+        "examples": [
+          {
+            "en": "I hope the weather will be good while I'm there. (while I will be ✗)",
+            "tr": "Ben oradayken havanın güzel olmasını umarım."
+          },
+          {
+            "en": "Once the rocket lifts off, the ground will disappear below.",
+            "tr": "Roket havalanır havalanmaz yer aşağıda kaybolacak."
+          },
+          {
+            "en": "Wait here until I've finished.",
+            "tr": "Ben bitirene kadar burada bekle."
+          }
+        ]
+      },
+      {
+        "title": "4 · during, for, while",
+        "text": "during + isim: ne zaman olduğunu söyler (during the night). for + süre: ne kadar sürdüğünü söyler (for three days; during three days ✗). while + özne + fiil (ya da while + -ing). the morning, the summer gibi zaman sözcüklerinde in de olur.",
+        "patterns": [
+          "during + isim (ne zaman?)",
+          "for + süre (ne kadar?)",
+          "while + cümle"
+        ],
+        "examples": [
+          {
+            "en": "I fell asleep during the movie.",
+            "tr": "Film sırasında uyuyakaldım."
+          },
+          {
+            "en": "It rained for three days without stopping.",
+            "tr": "Üç gün durmadan yağdı."
+          },
+          {
+            "en": "I fell asleep while I was watching TV.",
+            "tr": "Televizyon izlerken uyuyakaldım."
+          },
+          {
+            "en": "'When did you fall asleep?' 'During the movie.' 'How long?' 'For half an hour.'",
+            "tr": "'Ne zaman uyudun?' 'Film sırasında.' 'Ne kadar?' 'Yarım saat.'"
+          }
+        ]
+      },
+      {
+        "title": "5 · until, by, by the time",
+        "text": "until / till: bir durum o zamana kadar sürer, sonra biter (olumsuzda: didn't get up until 10.30 = ancak 10.30'da kalktım). by: en geç o zaman, belki daha önce (by Monday, by now). by the time + cümle: o olana kadar öteki çoktan olmuş/olacak; ana cümlede genelde will have V3 ya da had V3. by then / by that time de olur.",
+        "patterns": [
+          "until + zaman / cümle",
+          "by + zaman",
+          "By the time we get there, it will be closed.",
+          "By the time she arrived, they had left."
+        ],
+        "examples": [
+          {
+            "en": "Joe will be away until Monday. ↔ Joe will be back by Monday.",
+            "tr": "Joe pazartesiye kadar yok. ↔ Joe en geç pazartesi dönmüş olur."
+          },
+          {
+            "en": "I didn't get up until half past ten.",
+            "tr": "On buçuğa kadar kalkmadım."
+          },
+          {
+            "en": "By the time we get to the cinema, the film will already have started.",
+            "tr": "Sinemaya varana kadar film çoktan başlamış olacak."
+          },
+          {
+            "en": "By the time she arrived, most of the other guests had left.",
+            "tr": "O varana kadar misafirlerin çoğu gitmişti."
+          }
+        ]
+      },
+      {
+        "title": "6 · before, after, until",
+        "text": "before / after: biri diğerinden önce / sonra. Bir durum o ana kadar sürüyorsa çoğu zaman until de before da olur (wait six weeks until / before…). Ama eylem belli bir ana kadar sürüp duruyorsa ya da yan cümle eylemin sonucunu anlatıyorsa sadece until.",
+        "patterns": [
+          "before / after + cümle",
+          "until (o ana kadar sürüp durur)",
+          "until (sonucu: cleaned them until they shone)"
+        ],
+        "examples": [
+          {
+            "en": "I had to wait six weeks until / before the parcel arrived.",
+            "tr": "Paket gelene kadar altı hafta beklemek zorunda kaldım."
+          },
+          {
+            "en": "They sat on the beach until the sun sank below the horizon.",
+            "tr": "Güneş ufkun altına inene kadar sahilde oturdular."
+          },
+          {
+            "en": "He cleaned his shoes until they shone.",
+            "tr": "Ayakkabılarını parlayana kadar sildi."
+          }
+        ]
+      },
+      {
+        "title": "7 · hardly / scarcely / no sooner",
+        "text": "Bir olay diğerinin hemen ardından oldu. hardly / scarcely … when / before; no sooner … than / when. Genelde bu kısımda past perfect, öbüründe past simple. Başa gelirse devrik olur (Unit 100).",
+        "patterns": [
+          "had hardly V3 … when / before",
+          "had no sooner V3 … than",
+          "Hardly had I … when …"
+        ],
+        "examples": [
+          {
+            "en": "The concert had hardly begun before all the lights went out.",
+            "tr": "Konser daha yeni başlamıştı ki bütün ışıklar söndü."
+          },
+          {
+            "en": "I had no sooner lit the barbecue than it started to rain.",
+            "tr": "Mangalı yakar yakmaz yağmur başladı."
+          },
+          {
+            "en": "No sooner had I lit the barbecue than it started to rain.",
+            "tr": "Mangalı yakar yakmaz yağmur başladı. (devrik, resmî)"
+          }
+        ]
+      },
+      {
+        "title": "8 · Diğer zaman bağlaçları ve connector'lar",
+        "text": "as soon as / once / the moment (that) / the instant (that) = -ir -mez. every time / whenever = her … -diğinde. now that = madem artık. since = -den beri. until such time as = resmî 'until'. Yeni cümlede: then, afterwards, after that, meanwhile (bu arada), at the same time, previously / earlier (daha önce), subsequently (resmî: sonra), eventually (sonunda, uzun süreden sonra), finally (en sonunda / son olarak).",
+        "patterns": [
+          "as soon as / once / the moment",
+          "whenever / every time",
+          "now that …",
+          "Meanwhile, … / Afterwards, …",
+          "Eventually, … ↔ Finally, …"
+        ],
+        "examples": [
+          {
+            "en": "The moment they left the atmosphere, everything went black.",
+            "tr": "Atmosferden çıktıkları an her yer karardı."
+          },
+          {
+            "en": "Now that everything was ready, there was no turning back.",
+            "tr": "Artık her şey hazır olduğuna göre geri dönüş yoktu."
+          },
+          {
+            "en": "A mass evacuation is taking place. Meanwhile, the volcano continues to erupt.",
+            "tr": "Toplu tahliye yapılıyor. Bu arada yanardağ püskürmeye devam ediyor."
+          },
+          {
+            "en": "We waited for hours. Eventually, the bus arrived.",
+            "tr": "Saatlerce bekledik. Sonunda otobüs geldi."
+          }
+        ]
+      }
+    ],
+    "pitfalls": [
+      {
+        "wrong": "Julia got married as she was 22.",
+        "right": "Julia got married when she was 22.",
+        "note": "Hayatın bir dönemi → when."
+      },
+      {
+        "wrong": "It rained during three days.",
+        "right": "It rained for three days.",
+        "note": "Süre → for."
+      },
+      {
+        "wrong": "I fell asleep during I was watching TV.",
+        "right": "I fell asleep while I was watching TV.",
+        "note": "Cümle → while."
+      },
+      {
+        "wrong": "I have to finish this until Friday.",
+        "right": "I have to finish this by Friday.",
+        "note": "En geç → by."
+      },
+      {
+        "wrong": "Wait here until I will come back.",
+        "right": "Wait here until I come back.",
+        "note": "Zaman bağlacından sonra will yok."
+      },
+      {
+        "wrong": "I had no sooner arrived when / then it rained.",
+        "right": "I had no sooner arrived than it rained.",
+        "note": "no sooner … than (ya da when); hardly … when / before."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "during / for / while",
+        "source": "Murphy 119.3",
+        "instruction": "Boşluğa during, for ya da while yaz.",
+        "items": [
+          {
+            "prompt": "I used to live in Berlin. I lived there ___ five years.",
+            "answers": [
+              "for"
+            ]
+          },
+          {
+            "prompt": "One of the runners fell ___ the race but managed to get up and continue.",
+            "answers": [
+              "during"
+            ]
+          },
+          {
+            "prompt": "Nobody came to see me ___ I was in hospital.",
+            "answers": [
+              "while"
+            ]
+          },
+          {
+            "prompt": "Nobody knows how many people were killed ___ the war.",
+            "answers": [
+              "during"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "by mı, until mi?",
+        "source": "Murphy 120.2",
+        "instruction": "Örnek: He'll be away until Monday.",
+        "items": [
+          {
+            "prompt": "According to the forecast, the bad weather will continue ___ the weekend.",
+            "options": [
+              "by",
+              "until"
+            ],
+            "answers": [
+              "until"
+            ]
+          },
+          {
+            "prompt": "I don't know whether to apply for the job or not. I have to decide ___ Friday.",
+            "options": [
+              "by",
+              "until"
+            ],
+            "answers": [
+              "by"
+            ]
+          },
+          {
+            "prompt": "'Will you still be in the office at 6.30?' 'No, I'll have gone home ___ then.'",
+            "options": [
+              "by",
+              "until"
+            ],
+            "answers": [
+              "by"
+            ]
+          },
+          {
+            "prompt": "We have plenty of time. The film doesn't start ___ 8.30.",
+            "options": [
+              "by",
+              "until"
+            ],
+            "answers": [
+              "until"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "as mi, when mi?",
+        "source": "Murphy 116.4",
+        "instruction": "as yanlışsa when'i seç; doğruysa as kalsın.",
+        "items": [
+          {
+            "prompt": "He dropped the glass ___ he was taking it out of the cupboard.",
+            "options": [
+              "as",
+              "when"
+            ],
+            "answers": [
+              "as",
+              "when"
+            ]
+          },
+          {
+            "prompt": "I lost my phone ___ I was in London.",
+            "options": [
+              "as",
+              "when"
+            ],
+            "answers": [
+              "when"
+            ]
+          },
+          {
+            "prompt": "___ I left school, I didn't know what to do.",
+            "options": [
+              "As",
+              "When"
+            ],
+            "answers": [
+              "When"
+            ]
+          },
+          {
+            "prompt": "I used to live near the sea ___ I was a child.",
+            "options": [
+              "as",
+              "when"
+            ],
+            "answers": [
+              "when"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "before mı, until mi?",
+        "source": "Advanced 79.3",
+        "instruction": "İkisi de olabiliyorsa ikisini de seç.",
+        "items": [
+          {
+            "prompt": "He continued to work at London University ___ he retired in 2007.",
+            "options": [
+              "before",
+              "until"
+            ],
+            "answers": [
+              "until"
+            ]
+          },
+          {
+            "prompt": "He married Martha ___ he moved to England in 1960.",
+            "options": [
+              "before",
+              "until"
+            ],
+            "answers": [
+              "before"
+            ]
+          },
+          {
+            "prompt": "He was almost unknown outside his field ___ he was awarded the Nobel Prize.",
+            "options": [
+              "before",
+              "until"
+            ],
+            "answers": [
+              "before",
+              "until"
+            ]
+          },
+          {
+            "prompt": "He would work in his lab for days at a time ___ he had completed an experiment.",
+            "options": [
+              "before",
+              "until"
+            ],
+            "answers": [
+              "until"
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Konu anlatımı Murphy English Grammar in Use 5. baskı Unit 116, 119, 120 (25'e atıfla), Advanced Grammar in Use 3. baskı Unit 79 ve paylaştığın conjunctions rehberi esas alınarak Türkçe özetlendi. Alıştırmalar ve cevaplar kitaplardan, cevap anahtarlarıyla kontrol edildi."
   }
 ]

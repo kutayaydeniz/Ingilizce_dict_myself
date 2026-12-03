@@ -1589,7 +1589,7 @@
       },
       {
         "title": "3 · Anlama göre connector'lar",
-        "text": "Ekleme: also, besides, furthermore, in addition, moreover, what's more; aynı yönde: likewise, similarly, by the same token, equally. Pekiştirme: indeed, in fact, above all. Sonuç: so, as a result, as a consequence, consequently, therefore; resmî: hence, thus, accordingly, in consequence. Zıtlık: however, nevertheless, nonetheless, even so, all the same, still, by contrast, in contrast, on the other hand, conversely, on the contrary, instead, rather. Koşul: if so, if not, otherwise. Alternatif: alternatively. Örnek: for example, for instance, namely, specifically. Açıklama: in other words, that is (to say), in essence. Zaman: then, afterwards, meanwhile, previously, earlier, subsequently, eventually, finally. Özet: in short, in brief, overall, all in all, on the whole, in conclusion, to sum up.",
+        "text": "Ekleme: also, besides, furthermore, in addition, moreover, what's more; aynı yönde: likewise, similarly, by the same token, equally. Pekiştirme: indeed, in fact, above all. Sonuç: so, for one thing (bir kere), as a result, as a consequence, consequently, therefore; resmî: hence, thus, accordingly, in consequence. Zıtlık: however, nevertheless, nonetheless, even so, all the same, still, by contrast, in contrast, on the other hand, conversely, on the contrary, instead, rather. Koşul: if so, if not, otherwise (connector); cümle içinde ise bağlaç: unless, as long as, provided (that), assuming (that), supposing (that), on condition that (I'll buy ladders unless I can borrow some ✓; …, if not I can borrow ✗). Alternatif: alternatively. Örnek: for example, for instance, namely, specifically. Açıklama: in other words, that is (to say), in essence. Zaman: then, after that, before that, later, soon, at that time, at the same time, afterwards, meanwhile, previously, earlier, subsequently, eventually, finally. Özet: in short, in brief, overall, all in all, on the whole, in conclusion, to sum up.",
         "patterns": [
           "Moreover, … / What's more, …",
           "Therefore, … / Hence …",
@@ -1700,7 +1700,7 @@
             "tr": "Yarışı kazanmakla kalmadı, rekoru da kırdı."
           },
           {
-            "en": "Whether it's sunny or raining, the twins always find a way to play.",
+            "en": "Whether it's sunny or rainy, the twins always find a way to play.",
             "tr": "Güneşli de olsa yağmurlu da olsa ikizler oynamanın bir yolunu bulur."
           }
         ]
@@ -1830,7 +1830,7 @@
             ]
           },
           {
-            "prompt": "Is that man's name Richard? Or is it Robert? → That man's name is ___ Richard or Robert.",
+            "prompt": "Is that man's name Richard? Or is it Robert? It's one of the two. → That man's name is ___ Richard or Robert.",
             "answers": [
               "either"
             ]
@@ -1892,7 +1892,7 @@
     "sections": [
       {
         "title": "1 · although, though, even though",
-        "text": "Ana cümle, yan cümleye göre şaşırtıcı. although'dan sonra özne + fiil gelir. though aynı anlamda, daha gündelik; cümle sonunda 'ama, yine de' anlamıyla da kullanılır (although orada olmaz). even though daha vurgulu; tek başına even cümle açmaz (even she can't drive ✗). although ile but birlikte kullanılmaz.",
+        "text": "Ana cümle, yan cümleye göre şaşırtıcı. although'dan sonra özne + fiil gelir. though aynı anlamda, daha gündelik; cümle sonunda 'ama, yine de' anlamıyla da kullanılır (although orada olmaz). even though daha vurgulu; tek başına even cümle açmaz (even she can't drive ✗); even although diye bir kalıp yok. although ile but birlikte kullanılmaz.",
         "patterns": [
           "Although + cümle, …",
           "… though. (cümle sonunda)",
@@ -1964,7 +1964,7 @@
           },
           {
             "en": "Amazing as it may seem, my brother has just won the lottery.",
-            "tr": "İnanılmaz gelebilir ama kardeşim piyangoyu kazandı."
+            "tr": "İnanılmaz gelebilir ama kardeşim az önce piyangoyu kazandı."
           },
           {
             "en": "Disgusting though it looked, it was actually quite tasty.",
@@ -2007,7 +2007,7 @@
       },
       {
         "title": "5 · while, whilst, whereas",
-        "text": "while / whereas iki şeyi karşılaştırır ('oysa, -iken'); yan cümle başta ya da sonda olabilir. Resmî dilde while / whilst 'although' anlamına da gelir; o zaman yan cümle sona gelmez. Bir şey diğerini beklenmedik yapıyorsa whereas olmaz, although / while kullanılır. whilst edebî, bazıları kullanmaz.",
+        "text": "while / whereas iki şeyi karşılaştırır ('oysa, -iken'); yan cümle başta ya da sonda olabilir. Resmî dilde while / whilst 'although' anlamına da gelir; o zaman yan cümle sona gelmez. Bir şey diğerini beklenmedik yapıyorsa whereas olmaz, although / while kullanılır. whilst edebî, bazıları kullanmaz. although / though / while / whilst'ten sonra -ing, V3 ya da fiilsiz yapı da gelebilir (while more expensive, although tired).",
         "patterns": [
           "A, while / whereas B (karşılaştırma)",
           "While + cümle, … (= although, başta)",
@@ -2057,7 +2057,7 @@
             "tr": "Listeyi unuttuk, kabul; yine de gereken her şeyi aldık."
           },
           {
-            "en": "Regardless of the fact that it was closing time, we finished shopping.",
+            "en": "Regardless of the fact that it was closing time, we finished our shopping.",
             "tr": "Kapanış saati olmasına aldırmadan alışverişi bitirdik."
           }
         ]
@@ -2106,11 +2106,13 @@
             "options": [
               "Although",
               "In spite of",
+              "Despite",
               "Because",
               "Because of"
             ],
             "answers": [
-              "In spite of"
+              "In spite of",
+              "Despite"
             ]
           },
           {
@@ -2305,7 +2307,7 @@
       },
       {
         "title": "Resmî neden: for, in that, inasmuch as",
-        "text": "for = because, resmî/edebî; cümle başına gelmez. in that ve inasmuch as söyleneni detaylandırır: 'şu bakımdan ki'. insofar as = 'o ölçüde ki'.",
+        "text": "for = because, resmî/edebî; cümle başına gelmez. in that ve inasmuch as söyleneni detaylandırır: 'şu bakımdan ki'. insofar as = 'o ölçüde ki'. in that ve inasmuch as cümle başına da gelebilir.",
         "patterns": [
           "…, for …",
           "… in that …",
@@ -2324,7 +2326,7 @@
       },
       {
         "title": "2 · Neden + isim: because of, due to, owing to",
-        "text": "Bunlardan sonra isim gelir; because tek başına isim almaz. be'den hemen sonra due to kullanılır, owing to değil; ama be + entirely / largely / mainly / partly'den sonra ikisi de olur. on account of + isim de 'yüzünden' (resmî). for ve with + isim de sebep verebilir: With so many people ill, …",
+        "text": "Bunlardan sonra isim gelir; because tek başına isim almaz. be'den hemen sonra due to kullanılır, owing to değil; ama be + entirely / largely / mainly / partly'den sonra ikisi de olur. on account of + isim de 'yüzünden' (resmî). Vurgu için: It was due to / owing to … that …. for ve with + isim de sebep verebilir: With so many people ill, …",
         "patterns": [
           "because of + isim",
           "due to / owing to + isim",
@@ -2353,7 +2355,7 @@
       },
       {
         "title": "3 · Amaç: to, in order to, so as to",
-        "text": "Amaç için en doğalı yalın to + V1. in order to ve so as to daha resmî. Olumsuzda sadece not to çoğunlukla olmaz: so as not to / in order not to. 'Şunun için değil, şunun için' karşılaştırmasında not to … but to … olur. for + isim (We stopped for petrol), for + -ing ise bir şeyin ne işe yaradığını anlatır; birinin neden bir şey yaptığını değil.",
+        "text": "Amaç için en doğalı yalın to + V1. in order to ve so as to daha resmî. Olumsuzda sadece not to çoğunlukla olmaz: so as not to / in order not to. 'Şunun için değil, şunun için' karşılaştırmasında not to … but to … olur. for + isim (We stopped for petrol), for + -ing ise bir şeyin ne işe yaradığını anlatır; birinin neden bir şey yaptığını değil. for + kişi + to V1: chairs for us to sit on. Amaç sormak: What is this for? / What did you do that for?",
         "patterns": [
           "to / in order to / so as to + V1",
           "so as not to / in order not to",
@@ -2386,7 +2388,7 @@
       },
       {
         "title": "4 · Amaç: so that, in order that",
-        "text": "Arkasından cümle gelir, genelde modal ile: ana cümle şimdi ise can / will, geçmiş ise could / would. so that daha yaygın; gündelikte that düşebilir, in order that'te düşmez. so that'ten sonra to-infinitive olmaz. Resmî alternatifler: for fear that (korkusuyla), lest (eski, edebî).",
+        "text": "Arkasından cümle gelir, çoğu zaman modal ile (düz present de olur: in order that safety standards are maintained): ana cümle şimdi ise can / will, geçmiş ise could / would. so that daha yaygın; gündelikte that düşebilir, in order that'te düşmez. so that'ten sonra to-infinitive olmaz. Resmî alternatifler: for fear that (korkusuyla), lest (eski, edebî).",
         "patterns": [
           "so (that) + can / will",
           "so (that) + could / would",
@@ -2414,7 +2416,7 @@
       },
       {
         "title": "5 · Sonuç: so, such … that, therefore",
-        "text": "Cümle içinde: …, so … (o yüzden). so + sıfat/zarf + that ve such (a) + isim öbeği + that = 'o kadar … ki'. Resmî: such that / in such a way that / in such a way as to = 'öyle bir şekilde ki'. Yeni cümlede: Therefore, As a result, Consequently, As a consequence; resmî: Hence, Thus, Accordingly. with the result that ve which (in turn) cümle içinde sonucu bağlar.",
+        "text": "Cümle içinde: …, so … (o yüzden). so + sıfat/zarf + that ve such (a) + isim öbeği + that = 'o kadar … ki'. Resmî (akademik): such that; daha az resmî: in such a way that + cümle / in such a way as to + V1 = 'öyle bir şekilde ki'. Yeni cümlede: Therefore, As a result, Consequently, As a consequence; resmî: Hence, Thus, Accordingly. with the result that ve which (in turn) cümle içinde sonucu bağlar.",
         "patterns": [
           "…, so …",
           "so + adj + that / such a + noun + that",
@@ -2662,7 +2664,7 @@
     "sections": [
       {
         "title": "1 · when, as, while",
-        "text": "Üçü de 'sırasında' anlamına gelebilir. Sadece when: uzun bir olayın ortasında olan kısa bir olay; durumu/koşulu anlatırken; 'her seferinde'; hayatın geçmişteki bir dönemi (when I was a child); biri hemen diğerinin ardından ya da sonucu olarak olunca. as: bir şey değiştikçe öteki de değişiyorsa; aynı anda olan iki olay. while (ya da as): aynı anda süren iki uzun eylem; konuşmada while daha yaygın. as 'because' anlamına da geldiği için belirsizlik olursa while ya da when kullan. just as = tam o anda.",
+        "text": "Üçü de 'sırasında' anlamına gelebilir. when (as / while değil): kısa olay when'li yan cümledeyse (They were playing … when they heard a scream) ve durumu/koşulu anlatırken. Tercihen when: 'her seferinde', hayatın geçmişteki bir dönemi (when I was a child), biri hemen diğerinin ardından ya da sonucu olarak olunca. Uzun eylem yan cümledeyse as / while da olur (Kate slipped as she was getting off the bus). as: bir şey değiştikçe öteki de değişiyorsa; aynı anda olan iki olay. while (ya da as): aynı anda süren iki uzun eylem; konuşmada while daha yaygın. as 'because' anlamına da geldiği için belirsizlik olursa while ya da when kullan. just as = tam o anda.",
         "patterns": [
           "They were playing when they heard a scream.",
           "When I was a child, … (as ✗)",
@@ -2713,7 +2715,7 @@
       },
       {
         "title": "3 · Gelecekte zaman bağlacı + present",
-        "text": "when, while, before, after, as soon as, once, until, by the time, the moment, now that'ten sonra gelecek anlamında will kullanılmaz; present (önce bitecekse present perfect) gelir. Ana cümlede will ya da emir.",
+        "text": "when, while, before, after, as soon as, once, until, by the time, the moment'tan sonra gelecek anlamında will kullanılmaz; present (önce bitecekse present perfect) gelir. Ana cümlede will ya da emir.",
         "patterns": [
           "when / as soon as / once + present",
           "until / before + present perfect",
@@ -2763,7 +2765,7 @@
       },
       {
         "title": "5 · until, by, by the time",
-        "text": "until / till: bir durum o zamana kadar sürer, sonra biter (olumsuzda: didn't get up until 10.30 = ancak 10.30'da kalktım). by: en geç o zaman, belki daha önce (by Monday, by now). by the time + cümle: o olana kadar öteki çoktan olmuş/olacak; ana cümlede genelde will have V3 ya da had V3. by then / by that time de olur.",
+        "text": "until / till: bir durum o zamana kadar sürer, sonra biter (olumsuzda: didn't get up until 10.30 = ancak 10.30'da kalktım). by: en geç o zaman, belki daha önce (by Monday, by now). by the time + cümle: o olana kadar öteki çoktan olmuş/olacak; ana cümlede çoğu zaman will have V3 / had V3; will be … / was … da olur. by then / by that time de olur.",
         "patterns": [
           "until + zaman / cümle",
           "by + zaman",
@@ -2777,7 +2779,7 @@
           },
           {
             "en": "I didn't get up until half past ten.",
-            "tr": "On buçuğa kadar kalkmadım."
+            "tr": "Ancak on buçukta kalktım. (On buçuğa kadar kalkmadım.)"
           },
           {
             "en": "By the time we get to the cinema, the film will already have started.",
@@ -2892,9 +2894,9 @@
         "note": "Zaman bağlacından sonra will yok."
       },
       {
-        "wrong": "I had no sooner arrived when / then it rained.",
+        "wrong": "I had no sooner arrived then it rained.",
         "right": "I had no sooner arrived than it rained.",
-        "note": "no sooner … than (ya da when); hardly … when / before."
+        "note": "no sooner … than / when; hardly / scarcely … when / before (then ✗)."
       }
     ],
     "exercises": [
@@ -2988,8 +2990,7 @@
               "when"
             ],
             "answers": [
-              "as",
-              "when"
+              "as"
             ]
           },
           {

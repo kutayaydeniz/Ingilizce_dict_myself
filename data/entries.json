@@ -889,5 +889,642 @@
       }
     ],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg bakımdayken doğrulanamadığı için henüz eklenmedi."
+  },
+  "contempt": {
+    "kind": "noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/kənˈtempt/",
+    "translation": "küçümseme, hor görme, aşağılama",
+    "definition": "1. A feeling that someone or something is not worthy of any respect or approval. 2. A lack of respect for, or fear of, something that is usually respected or feared. 3. (law) Behaviour that does not show proper respect to a court or judge.",
+    "grammar": "isim · genelde sayılamaz · contempt for someone/something",
+    "forms": [
+      {
+        "word": "contemptuous",
+        "kind": "sıfat",
+        "ipa": "/kənˈtemptʃuəs/",
+        "translation": "küçümseyen, hor gören (hisseden taraf)",
+        "example": {
+          "quote": "a contemptuous smile",
+          "translation": "küçümseyici bir gülümseme",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "contemptible",
+        "kind": "sıfat",
+        "ipa": "/kənˈtemptəbl/",
+        "translation": "aşağılık, hor görülmeyi hak eden (hak eden taraf)",
+        "example": {
+          "quote": "I've never met a more selfish, contemptible person.",
+          "translation": "Bundan daha bencil, daha aşağılık birini hiç görmedim.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "contemptuously",
+        "kind": "zarf",
+        "translation": "küçümseyerek, hor görerek"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Küçümseme",
+        "words": [
+          "disdain",
+          "scorn",
+          "derision",
+          "disrespect"
+        ],
+        "note": "disdain ve scorn contempt'e en yakın kelimelerdir. disdain biraz daha soğuk ve kibirli bir küçümsemedir, scorn daha açık ve alaycıdır. derision ise alay ederek küçümsemektir."
+      },
+      {
+        "label": "Nefret ve tiksinti (ilgili)",
+        "words": [
+          "hatred",
+          "loathing",
+          "disgust",
+          "revulsion"
+        ],
+        "note": "Webster bunları 'ilgili' olarak verir. contempt'te karşındakini kendinden aşağı görürsün; hatred ve loathing'de bu üstünlük hissi şart değildir, disgust ve revulsion ise fiziksel bir tiksintidir."
+      }
+    ],
+    "antonyms": [
+      "respect",
+      "admiration",
+      "esteem"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Saygı ve hayranlık",
+        "words": [
+          "respect",
+          "admiration",
+          "esteem",
+          "regard"
+        ],
+        "note": "respect contempt'in en doğrudan zıttıdır. esteem ve regard daha resmîdir: hold someone in high esteem."
+      },
+      {
+        "label": "Hoşgörü ve sevgi (yakın zıt)",
+        "words": [
+          "tolerance",
+          "acceptance",
+          "affection",
+          "reverence"
+        ],
+        "note": "reverence derin saygı ve hürmet anlamına gelir; contempt'in tam karşı ucudur."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "contempt for someone/something",
+        "translation": "birine/bir şeye karşı duyulan küçümseme"
+      },
+      {
+        "phrase": "with contempt",
+        "translation": "küçümseyerek, hor görerek"
+      },
+      {
+        "phrase": "hold someone in contempt",
+        "translation": "birini hor görmek"
+      },
+      {
+        "phrase": "utter / open / undisguised contempt",
+        "translation": "tam / açık / saklanmayan bir küçümseme"
+      },
+      {
+        "phrase": "beneath contempt",
+        "translation": "küçümsenmeye bile değmeyecek kadar kötü"
+      },
+      {
+        "phrase": "contempt of court",
+        "translation": "mahkemeye saygısızlık (hukuk suçu)"
+      },
+      {
+        "phrase": "be held in contempt (of court)",
+        "translation": "mahkemeye saygısızlıktan suçlu bulunmak"
+      },
+      {
+        "phrase": "Familiarity breeds contempt.",
+        "translation": "Fazla yakınlık saygıyı azaltır (atasözü)."
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He spoke with contempt in his voice.",
+        "translation": "Sesinde küçümseme vardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She has contempt for them. = She holds them in contempt.",
+        "translation": "Onları hor görüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They have acted with contempt for public safety.",
+        "translation": "Kamu güvenliğini hiçe sayarak davrandılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She was arrested for contempt of court.",
+        "translation": "Mahkemeye saygısızlıktan tutuklandı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She's a liar who is beneath contempt.",
+        "translation": "Küçümsenmeye bile değmeyecek bir yalancı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "lyrics": [
+      {
+        "quote": "You've expressed explicitly your contempt for matrimony",
+        "translation": "Evliliği ne kadar küçümsediğini açıkça belli ettin.",
+        "source": "Alvvays · Archie, Marry Me · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "But I bear no contempt for the ones who just want to belong",
+        "translation": "Ama sadece bir yere ait olmak isteyenleri hor görmüyorum.",
+        "source": "Gang of Youths · Atlas Drowned · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "I've been held in contempt for an incident",
+        "translation": "Bir olay yüzünden mahkemeye saygısızlıktan suçlu bulundum.",
+        "source": "CeeLo Green · Bodies · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ]
+  },
+  "contemplation": {
+    "kind": "noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˌkɒntəmˈpleɪʃn/ · ABD /ˌkɑːntəmˈpleɪʃən/",
+    "translation": "derin düşünme, tefekkür; uzun uzun seyretme",
+    "definition": "1. The act of thinking deeply about something. 2. The act of looking carefully at something.",
+    "grammar": "isim · sayılamaz · contemplation of something",
+    "forms": [
+      {
+        "word": "contemplate",
+        "kind": "fiil",
+        "ipa": "/ˈkɒntəmpleɪt/ · ABD /ˈkɑːntəmˌpleɪt/",
+        "translation": "derin derin düşünmek; (yapmayı) düşünmek; seyretmek",
+        "example": {
+          "quote": "She's contemplating moving to the city.",
+          "translation": "Şehre taşınmayı düşünüyor.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "contemplative",
+        "kind": "sıfat",
+        "ipa": "/kənˈtemplətɪv/",
+        "translation": "dalgın, düşünceli; tefekküre dayalı",
+        "example": {
+          "quote": "She's in a contemplative mood today.",
+          "translation": "Bugün düşünceli bir havada.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Derin düşünme",
+        "words": [
+          "meditation",
+          "reflection",
+          "deliberation",
+          "rumination",
+          "pondering"
+        ],
+        "note": "meditation dinî ya da ruhsal bir çağrışım taşıyabilir. reflection geçmişi ya da bir konuyu sakin sakin düşünmek, deliberation karar vermeden önce tartıp düşünmektir. rumination aynı şeyi tekrar tekrar evirip çevirmektir, bazen takıntılı bir düşünmeyi anlatır."
+      },
+      {
+        "label": "Dalgınlık, kendi içine dönme",
+        "words": [
+          "introspection",
+          "reverie",
+          "daydreaming",
+          "navel-gazing"
+        ],
+        "note": "introspection kendi duygu ve düşüncelerini incelemek, reverie hoş bir dalgınlık hâlidir. navel-gazing ise 'göbeğine bakmak', yani işe yaramaz bir kendi içine kapanmadır; olumsuz ve gündelik bir kelimedir."
+      },
+      {
+        "label": "Beklenti (2. thesaurus anlamı)",
+        "words": [
+          "anticipation",
+          "expectation",
+          "prospect"
+        ],
+        "note": "Resmî kullanımda in contemplation of something 'bir şeyi öngörerek, beklentisiyle' anlamına gelir."
+      }
+    ],
+    "antonyms": [
+      "thoughtlessness",
+      "impulse"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Düşünmeden davranma",
+        "words": [
+          "thoughtlessness",
+          "impulsiveness",
+          "haste"
+        ],
+        "note": "Webster'da doğrudan zıt anlamlı yok. Anlamca karşıt olanlar: düşünmeden, ani davranmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "deep / quiet / silent contemplation",
+        "translation": "derin / sakin / sessiz bir düşünme"
+      },
+      {
+        "phrase": "lost in contemplation",
+        "translation": "düşüncelere dalmış"
+      },
+      {
+        "phrase": "contemplation of something",
+        "translation": "bir şeyi düşünme ya da seyretme"
+      },
+      {
+        "phrase": "prayer and contemplation",
+        "translation": "dua ve tefekkür"
+      },
+      {
+        "phrase": "spiritual / religious contemplation",
+        "translation": "ruhani / dinî tefekkür"
+      },
+      {
+        "phrase": "in contemplation",
+        "translation": "düşünülmekte, tasarı hâlinde"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He made his decision after many hours of contemplation.",
+        "translation": "Kararını saatlerce düşündükten sonra verdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He goes to the forest to spend time in contemplation of nature.",
+        "translation": "Doğayı seyrederek vakit geçirmek için ormana gider.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She was lost in quiet contemplation of the scene.",
+        "translation": "Manzarayı sessizce seyrederken kendinden geçmişti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A lawsuit against the company is in contemplation.",
+        "translation": "Şirkete dava açılması düşünülüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "In contemplation of their children's college expenses, they started saving early.",
+        "translation": "Çocuklarının üniversite masraflarını öngörerek erkenden birikim yapmaya başladılar.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "lyrics": [
+      {
+        "quote": "Your eyebrows down in contemplation",
+        "translation": "Düşüncelere dalmış, kaşların çatık.",
+        "source": "Justin Bieber · LOVE SONG · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "And we sat down in contemplation",
+        "translation": "Ve oturup derin düşüncelere daldık.",
+        "source": "Van Morrison · Tir Na Nog · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "We spent our days in contemplation",
+        "translation": "Günlerimizi düşünerek geçirdik.",
+        "source": "Alanis Morissette · Comfort · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ]
+  },
+  "pretentious": {
+    "kind": "adjective",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/prɪˈtenʃəs/",
+    "translation": "gösterişçi, iddialı, havalı (olduğundan önemli görünmeye çalışan)",
+    "definition": "Having or showing the unpleasant quality of people who want to be regarded as more impressive, successful, or important than they really are.",
+    "grammar": "more pretentious / most pretentious · olumsuz (eleştiren) bir kelime",
+    "forms": [
+      {
+        "word": "pretentiously",
+        "kind": "zarf",
+        "translation": "gösterişli bir şekilde, iddialıca",
+        "example": {
+          "quote": "a pretentiously decorated hotel",
+          "translation": "gösterişli (abartılı) dekore edilmiş bir otel",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "pretentiousness",
+        "kind": "isim · sayılamaz",
+        "translation": "gösteriş merakı, iddialılık"
+      },
+      {
+        "word": "unpretentious",
+        "kind": "sıfat",
+        "translation": "gösterişsiz, sade, alçakgönüllü (olumlu)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Gösterişçi, yapmacık",
+        "words": [
+          "affected",
+          "pompous",
+          "ostentatious",
+          "showy",
+          "grandiose"
+        ],
+        "note": "affected yapmacık davranışlı, pompous kendini önemli sanan ve ağır konuşan birini anlatır. ostentatious ve showy göz önünde olmak için yapılan gösterişi, grandiose ise aşırı büyük ve iddialı planları ya da yapıları anlatır."
+      },
+      {
+        "label": "Kendini beğenmiş, burnu havada",
+        "words": [
+          "snobbish",
+          "stuck-up",
+          "conceited",
+          "self-important",
+          "haughty"
+        ],
+        "note": "snobbish ve stuck-up (gündelik) başkalarını küçük görmeyi, conceited ve self-important kendini fazla önemsemeyi vurgular. haughty soğuk ve kibirli bir tavırdır."
+      },
+      {
+        "label": "Süslü, ağdalı (dil ve üslup)",
+        "words": [
+          "highfalutin",
+          "high-flown",
+          "grandiloquent",
+          "la-di-da"
+        ],
+        "note": "Bunlar özellikle dil için kullanılır: pretentious language = ağdalı, gereksiz süslü bir dil. highfalutin ve la-di-da gündelik ve alaycıdır."
+      }
+    ],
+    "antonyms": [
+      "modest",
+      "unpretentious",
+      "humble",
+      "down-to-earth"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Sade, alçakgönüllü",
+        "words": [
+          "modest",
+          "unpretentious",
+          "humble",
+          "down-to-earth",
+          "unassuming"
+        ],
+        "note": "Webster'ın doğrudan zıtları modest ve unpretentious'tır. down-to-earth gündelik dilde 'ayakları yere basan, samimi' demektir."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a pretentious snob",
+        "translation": "gösteriş meraklısı bir züppe"
+      },
+      {
+        "phrase": "pretentious language / words",
+        "translation": "ağdalı, iddialı bir dil"
+      },
+      {
+        "phrase": "a pretentious restaurant / film",
+        "translation": "gösterişçi, iddialı bir restoran / film"
+      },
+      {
+        "phrase": "pretentious nonsense",
+        "translation": "iddialı ama boş laf"
+      },
+      {
+        "phrase": "a pretentious name / title",
+        "translation": "şatafatlı bir isim / unvan"
+      },
+      {
+        "phrase": "without being pretentious",
+        "translation": "gösterişe kaçmadan"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He's a pretentious snob.",
+        "translation": "Gösteriş meraklısı bir züppe.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The houses in the neighborhood are large and pretentious.",
+        "translation": "Mahalledeki evler büyük ve gösterişli.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He uses pretentious language.",
+        "translation": "Ağdalı, iddialı bir dil kullanıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "That pretentious couple always serves caviar at their parties, even though they themselves dislike it.",
+        "translation": "O gösterişçi çift, kendileri sevmediği hâlde partilerinde hep havyar ikram eder.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "lyrics": [
+      {
+        "quote": "Tell me, love is endless, don't be so pretentious",
+        "translation": "Söyle bana, aşk sonsuz; bu kadar iddialı olma.",
+        "source": "Billie Eilish · listen before i go · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "It sounds pretentious but it's true",
+        "translation": "Kulağa iddialı geliyor ama doğru.",
+        "source": "Placebo · Blue American · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "You're so pretentious",
+        "translation": "Çok gösterişçisin.",
+        "source": "Beach Bunny · Nice Guys · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ]
+  },
+  "obscene": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/əbˈsiːn/ · ABD /ɑbˈsiːn/",
+    "translation": "müstehcen, açık saçık; (miktar) utanç verici derecede fazla",
+    "definition": "1. Relating to sex in an indecent or offensive way; very offensive in a shocking way. 2. So large in amount or size as to be very shocking or unfair. 3. Morally disturbing or upsetting.",
+    "grammar": "more obscene / most obscene",
+    "forms": [
+      {
+        "word": "obscenity",
+        "kind": "isim",
+        "ipa": "/əbˈsenəti/",
+        "translation": "müstehcenlik; küfür, ağza alınmayacak söz",
+        "example": {
+          "quote": "People were shouting obscenities at one another.",
+          "translation": "İnsanlar birbirlerine küfürler savuruyordu.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "obscenely",
+        "kind": "zarf",
+        "translation": "müstehcen bir şekilde; (zenginlik vb.) utanç verici derecede",
+        "example": {
+          "quote": "obscenely wealthy",
+          "translation": "utanç verici derecede zengin",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Müstehcen, açık saçık (1. anlam)",
+        "words": [
+          "indecent",
+          "vulgar",
+          "crude",
+          "dirty",
+          "lewd",
+          "explicit"
+        ],
+        "note": "indecent ve vulgar en tarafsız olanlardır. dirty gündelik dilde 'açık saçık' anlamındadır (dirty joke). crude kaba, lewd ise şehvet içeren bir müstehcenliği anlatır. explicit, cinsel içeriğin açıkça gösterildiğini söyleyen nötr bir kelimedir."
+      },
+      {
+        "label": "Ahlaken rahatsız edici (2–3. anlam)",
+        "words": [
+          "outrageous",
+          "shocking",
+          "disgusting",
+          "offensive",
+          "scandalous"
+        ],
+        "note": "obscene bu anlamda bir miktarın ya da durumun ahlaken kabul edilemez olduğunu söyler: obscene salaries. outrageous ve scandalous da aynı öfkeyi taşır."
+      },
+      {
+        "label": "Hafif açık saçık (ilgili)",
+        "words": [
+          "risqué",
+          "racy",
+          "suggestive",
+          "off-color"
+        ],
+        "note": "Bunlar obscene kadar ağır değildir: biraz cüretkâr, imalı. risqué Fransızcadan gelir ve espri ya da kıyafet için kullanılır."
+      }
+    ],
+    "antonyms": [
+      "decent",
+      "clean",
+      "wholesome",
+      "inoffensive"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Edepli, temiz",
+        "words": [
+          "decent",
+          "clean",
+          "wholesome",
+          "proper"
+        ],
+        "note": "Webster'ın doğrudan zıtları clean, decent ve wholesome'dır. clean joke, müstehcenlik içermeyen bir fıkradır."
+      },
+      {
+        "label": "Zararsız",
+        "words": [
+          "inoffensive",
+          "innocuous",
+          "acceptable"
+        ],
+        "note": "Kimseyi rahatsız etmeyen, zararsız anlamında."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "obscene language / words",
+        "translation": "müstehcen, küfürlü dil"
+      },
+      {
+        "phrase": "an obscene gesture",
+        "translation": "müstehcen el hareketi"
+      },
+      {
+        "phrase": "obscene phone calls",
+        "translation": "müstehcen telefon tacizleri"
+      },
+      {
+        "phrase": "obscene material / publications",
+        "translation": "müstehcen içerik / yayınlar"
+      },
+      {
+        "phrase": "obscene salaries / profits",
+        "translation": "utanç verici derecede yüksek maaşlar / kârlar"
+      },
+      {
+        "phrase": "an obscene amount of money",
+        "translation": "akıl almaz miktarda para"
+      },
+      {
+        "phrase": "an obscene waste of money",
+        "translation": "utanç verici bir para israfı"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He made an obscene gesture at the driver who cut him off.",
+        "translation": "Önünü kesen sürücüye müstehcen bir el hareketi yaptı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The company's executives earn obscene salaries.",
+        "translation": "Şirket yöneticileri utanç verici derecede yüksek maaşlar alıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He spends an obscene amount of money on clothes.",
+        "translation": "Kıyafete akıl almaz miktarda para harcıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "What an obscene waste of money!",
+        "translation": "Ne utanç verici bir para israfı!",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Obscene gestures are totally inappropriate in the workplace.",
+        "translation": "Müstehcen el hareketleri iş yerinde kesinlikle uygunsuzdur.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "lyrics": [
+      {
+        "quote": "And spend obscene amounts",
+        "translation": "Ve akıl almaz paralar harca.",
+        "source": "The 1975 · Give Yourself a Try · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "We are going to be spending an obscene amount of money in here",
+        "translation": "Burada akıl almaz miktarda para harcayacağız.",
+        "source": "Andy Karl · You're Beautiful (Pretty Woman: The Musical) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "I've never seen anything so obscene",
+        "translation": "Bu kadar açık saçık bir şey hiç görmedim.",
+        "source": "Wet Leg · Wet Dream · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Life seems so obscene until it's over",
+        "translation": "Hayat bitene kadar öyle çirkin görünüyor ki.",
+        "source": "The Verve · On Your Own · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ]
   }
 }

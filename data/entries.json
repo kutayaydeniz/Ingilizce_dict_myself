@@ -888,7 +888,21 @@
         "source": "Black Pumas · Confines · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg bakımdayken doğrulanamadığı için henüz eklenmedi."
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg bakımdayken doğrulanamadığı için henüz eklenmedi.",
+    "literature": [
+      {
+        "quote": "We have had such incessant rains almost since October began, that we have been nearly confined to the house for days together.",
+        "translation": "Ekim başından beri öyle aralıksız yağmur yağdı ki günlerce neredeyse eve kapandık.",
+        "source": "Jane Austen · Mansfield Park",
+        "url": "https://www.gutenberg.org/ebooks/141"
+      },
+      {
+        "quote": "You must confine yourself to your room, on pretence of a headache, when your stepfather comes back.",
+        "translation": "Üvey baban dönünce baş ağrısı bahanesiyle odana kapanmalısın.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes (The Speckled Band)",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      }
+    ]
   },
   "contempt": {
     "kind": "noun",
@@ -1053,6 +1067,20 @@
         "translation": "Bir olay yüzünden mahkemeye saygısızlıktan suçlu bulundum.",
         "source": "CeeLo Green · Bodies · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
       }
+    ],
+    "literature": [
+      {
+        "quote": "Her contempt for me was so strong, that it became infectious, and I caught it.",
+        "translation": "Bana duyduğu küçümseme o kadar güçlüydü ki bulaşıcı oldu ve bana da geçti.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      {
+        "quote": "The expression of his face changed gradually from indignant contempt to a composed and steady gravity.",
+        "translation": "Yüzündeki ifade öfkeli bir küçümsemeden yavaş yavaş sakin ve ağırbaşlı bir ciddiyete dönüştü.",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      }
     ]
   },
   "contemplation": {
@@ -1203,6 +1231,20 @@
         "translation": "Günlerimizi düşünerek geçirdik.",
         "source": "Alanis Morissette · Comfort · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
       }
+    ],
+    "literature": [
+      {
+        "quote": "She stood several minutes before the picture, in earnest contemplation, and returned to it again before they quitted the gallery.",
+        "translation": "Tablonun önünde dakikalarca derin bir seyre dalarak durdu ve galeriden çıkmadan önce yine ona döndü.",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      {
+        "quote": "The old man, whom I soon perceived to be blind, employed his leisure hours on his instrument or in contemplation.",
+        "translation": "Kısa sürede kör olduğunu anladığım yaşlı adam boş saatlerini çalgısıyla ya da düşünceye dalarak geçiriyordu.",
+        "source": "Mary Shelley · Frankenstein",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      }
     ]
   },
   "pretentious": {
@@ -1351,6 +1393,20 @@
         "quote": "You're so pretentious",
         "translation": "Çok gösterişçisin.",
         "source": "Beach Bunny · Nice Guys · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A self-deceived little woman whispering in corners with a pretentious little man.",
+        "translation": "Köşelerde gösterişçi, ukala bir adamcıkla fısıldaşan, kendini kandırmış bir kadıncık.",
+        "source": "Sinclair Lewis · Main Street",
+        "url": "https://www.gutenberg.org/ebooks/543"
+      },
+      {
+        "quote": "They implied that he was insolent, pretentious, and given to that reckless innovation for the sake of noise and show which was the essence of the charlatan.",
+        "translation": "Onun küstah, kendini beğenmiş ve sırf gürültü ve gösteriş için pervasızca yenilik yapmaya meyilli olduğunu, ki bu şarlatanlığın ta kendisiydi, ima ediyorlardı.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
       }
     ]
   },
@@ -1524,6 +1580,20 @@
         "quote": "Life seems so obscene until it's over",
         "translation": "Hayat bitene kadar öyle çirkin görünüyor ki.",
         "source": "The Verve · On Your Own · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "She thought of smoking a cigarette, to shock them, and dismissed the obscene thought before it was quite formed.",
+        "translation": "Onları şoke etmek için sigara içmeyi düşündü ve bu ayıp düşünceyi daha tam oluşmadan kafasından attı.",
+        "source": "Sinclair Lewis · Main Street",
+        "url": "https://www.gutenberg.org/ebooks/543"
+      },
+      {
+        "quote": "She crouched in her chair as she imagined men talking of her, thick-voiced, obscene, in barber shops and the tobacco-stinking pool parlor.",
+        "translation": "Berber dükkânlarında ve tütün kokan bilardo salonunda erkeklerin kalın sesle, müstehcen bir dille kendisinden bahsettiğini düşündükçe koltuğunda büzüldü.",
+        "source": "Sinclair Lewis · Main Street",
+        "url": "https://www.gutenberg.org/ebooks/543"
       }
     ]
   }

@@ -3097,5 +3097,2630 @@
       }
     ],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı. Not: Bob Marley'deki \"treated with impunity\" alışılmadık bir kullanımdır; normalde suçu işleyen kişi with impunity davranır (they treated him badly with impunity)."
+  },
+  "smear": {
+    "kind": "verb · noun",
+    "unit": "Hukuk ve suç",
+    "ipa": "/smɪə/ · ABD /smɪr/",
+    "translation": "(fiil) bulaştırmak, sürmek, lekelemek; birinin itibarını karalamak · (isim) leke, iz; karalama, iftira",
+    "definition": "Verb: 1. To make (something) dirty by rubbing it with something else. 2. To spread (something) over a surface. 3. To spread or drip in an untidy way. 4. To make untrue statements about someone in order to hurt that person's reputation. Noun: 1. A dirty mark, spot, or streak. 2. A very small sample of something (skin, blood) examined under a microscope. 3. An untrue story meant to hurt someone's reputation.",
+    "grammar": "smears, smeared, smearing · smear A with B / smear B on A · smear + kişi = karalamak · isim olarak sayılabilir: a smear · smear campaign (isimden önce sıfat gibi: karalama kampanyası)",
+    "forms": [
+      {
+        "word": "smear campaign",
+        "kind": "isim kalıbı",
+        "translation": "karalama kampanyası (siyaset ve haber dili)",
+        "example": {
+          "quote": "a deliberate smear",
+          "translation": "kasıtlı bir karalama",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Sürmek, bulaştırmak",
+        "words": [
+          "anoint",
+          "bedaub",
+          "besmear",
+          "daub"
+        ],
+        "note": "Yağlı ya da yapışkan bir şeyi bir yüzeye sürmek. smear günlük dilde bunların hepsinin yerini tutar."
+      },
+      {
+        "label": "İtibar karalamak",
+        "words": [
+          "asperse",
+          "blacken",
+          "calumniate",
+          "defame",
+          "libel",
+          "malign",
+          "slander",
+          "traduce",
+          "vilify"
+        ],
+        "note": "Birini yalan ve zarar verici sözlerle kötülemek. slander sözlü, libel yazılı iftiradır; defame ve malign genel ve daha yaygındır, calumniate/traduce eski ve ağır sözcüklerdir."
+      },
+      {
+        "label": "Kirletmek (ilgili)",
+        "words": [
+          "smudge",
+          "smirch",
+          "soil",
+          "stain",
+          "muddy",
+          "besmirch"
+        ],
+        "note": "Fiziksel kirletme; besmirch ve smirch daha çok mecazen 'itibarı lekelemek' anlamında kullanılır."
+      },
+      {
+        "label": "Küçültmek (ilgili)",
+        "words": [
+          "belittle",
+          "denigrate",
+          "disparage",
+          "discredit",
+          "disgrace"
+        ],
+        "note": "Birinin değerini düşürmek; smear bunların kasıtlı ve yalana dayanan biçimidir."
+      }
+    ],
+    "antonyms": [
+      "exalt",
+      "glorify",
+      "honor",
+      "praise"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yüceltmek",
+        "words": [
+          "exalt",
+          "glorify",
+          "honor",
+          "acclaim",
+          "praise",
+          "commend"
+        ],
+        "note": "Webster'ın 'karalamak' anlamı için yakın zıtları: birinin itibarını yükseltmek."
+      },
+      {
+        "label": "Saygı duymak",
+        "words": [
+          "esteem",
+          "respect",
+          "admire",
+          "revere",
+          "venerate"
+        ],
+        "note": "Birine olumlu bir gözle bakmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "smear campaign",
+        "translation": "karalama kampanyası"
+      },
+      {
+        "phrase": "smear tactics",
+        "translation": "çamur atma taktikleri"
+      },
+      {
+        "phrase": "a smear job",
+        "translation": "(biri hakkında) planlı karalama"
+      },
+      {
+        "phrase": "smear someone's reputation",
+        "translation": "birinin itibarını lekelemek"
+      },
+      {
+        "phrase": "smear jam / butter on toast",
+        "translation": "ekmeğe reçel / tereyağı sürmek"
+      },
+      {
+        "phrase": "smeared with grease / paint / blood",
+        "translation": "yağa / boyaya / kana bulanmış"
+      },
+      {
+        "phrase": "a blood smear",
+        "translation": "kan yayması (tıbbi test)"
+      },
+      {
+        "phrase": "a smear of …",
+        "translation": "(bir şeyden) ince bir iz, leke"
+      },
+      {
+        "phrase": "smear the ink",
+        "translation": "mürekkebi bulaştırmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "There was a smear [=smudge] on the mirror.",
+        "translation": "Aynada bir leke vardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She smeared jam on her toast.",
+        "translation": "Ekmeğine reçel sürdü.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her mascara smeared when she cried.",
+        "translation": "Ağlayınca rimeli aktı, her yere bulaştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They deliberately tried to smear him by telling lies about his war record.",
+        "translation": "Savaş geçmişi hakkında yalanlar söyleyerek onu kasten karalamaya çalıştılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "political opponents smearing each other",
+        "translation": "birbirine çamur atan siyasi rakipler",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The blood smear revealed malaria.",
+        "translation": "Kan yayması sıtmayı ortaya çıkardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "His opponent did a smear job on him.",
+        "translation": "Rakibi onun hakkında planlı bir karalama yaptı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "The body shook and quivered and twisted in wild contortions; the sharp white teeth champed together till the lips were cut, and the mouth was smeared with a crimson foam.",
+        "translation": "Beden sarsılıyor, titriyor, çılgınca kıvranıyordu; keskin beyaz dişler dudaklar kesilene kadar birbirine vuruyordu ve ağız kıpkırmızı bir köpükle sıvanmıştı.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "When she had entered two or three laborious items in the account-book, Jip would walk over the page, wagging his tail, and smear them all out.",
+        "translation": "Hesap defterine zahmetle iki üç kalem yazdığında Jip kuyruğunu sallaya sallaya sayfanın üstünden yürür ve hepsini silip bulaştırırdı.",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I'll hide my make-up smeared eyes to show that I'm fine",
+        "translation": "İyi olduğumu göstermek için makyajı akmış gözlerimi saklayacağım.",
+        "source": "Automatic Loveletter · Make-Up Smeared Eyes (acoustic) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "A smear campaign",
+        "translation": "Bir karalama kampanyası.",
+        "source": "Annihilator · Smear Campaign · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "dread": {
+    "kind": "verb · noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/dred/",
+    "translation": "(fiil) -den çok korkmak, içi daralarak beklemek · (isim) korku, ürperti; kaygı dolu beklenti · (sıfat) korkulan, ürküten",
+    "definition": "Verb: to fear something that will or might happen. Noun: 1. A strong feeling of fear about something that will or might happen. 2. A person or thing that causes fear. Adjective (formal, before a noun): causing great fear.",
+    "grammar": "dreads, dreaded, dreading · dread + isim / -ing: dread going, dread the day · dread to think: aklıma bile getirmek istemiyorum · isim: dread of failure, filled with dread · dread (sıfat) yalnızca isimden önce, resmî ve edebî · dreaded: korkulan (sıfat)",
+    "forms": [
+      {
+        "word": "dreaded",
+        "kind": "sıfat",
+        "translation": "korkulan, ürkütücü, tekinsiz",
+        "example": {
+          "quote": "The dreaded moment had arrived.",
+          "translation": "Korkulan an gelip çatmıştı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "dreadful",
+        "kind": "sıfat",
+        "ipa": "/ˈdredfəl/",
+        "translation": "korkunç, berbat (günlük dilde: çok kötü)"
+      },
+      {
+        "word": "dreadfully",
+        "kind": "zarf",
+        "translation": "korkunç derecede, aşırı (günlük dilde: çok)"
+      },
+      {
+        "word": "dreadlocks",
+        "kind": "isim",
+        "translation": "rasta saçı, uzun örgülü bukleler (informal: dreads)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Kaygı dolu beklenti",
+        "words": [
+          "alarm",
+          "apprehension",
+          "apprehensiveness",
+          "foreboding",
+          "misgiving"
+        ],
+        "note": "Kötü bir şeyin olacağı hissi. foreboding ve misgiving daha içinden gelen bir kötü sezgidir, apprehension daha ölçülü bir kaygıdır."
+      },
+      {
+        "label": "Korku",
+        "words": [
+          "anxiety",
+          "fear",
+          "fright",
+          "horror",
+          "panic",
+          "terror",
+          "trepidation"
+        ],
+        "note": "dread bunlardan farklı olarak henüz yaşanmamış ama beklenen şeye duyulan, uzayıp giden korkudur. terror ve horror çok daha şiddetli ve ani, trepidation ise titrek bir endişedir."
+      },
+      {
+        "label": "Korku nesnesi",
+        "words": [
+          "bête noire",
+          "bogey",
+          "bugaboo",
+          "bugbear",
+          "hobgoblin",
+          "ogre"
+        ],
+        "note": "Sebepsiz ya da abartılı biçimde korkulan şey: kişi, konu ya da durum. Sınav, dişçi gibi."
+      },
+      {
+        "label": "Ürkütücü (sıfat)",
+        "words": [
+          "dire",
+          "fearsome",
+          "formidable",
+          "frightening",
+          "horrifying",
+          "terrifying"
+        ],
+        "note": "dread (sıfat) = dreaded; fearsome ve formidable karşısında ürkülen güçlü şeyler için kullanılır."
+      }
+    ],
+    "antonyms": [
+      "confidence",
+      "courage",
+      "anticipation",
+      "hope"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Cesaret",
+        "words": [
+          "boldness",
+          "bravery",
+          "courage",
+          "daring",
+          "fearlessness",
+          "valor",
+          "nerve",
+          "guts"
+        ],
+        "note": "Webster'ın 'korku' anlamı için yakın zıtları: korkunun tam tersi duruş."
+      },
+      {
+        "label": "Güven",
+        "words": [
+          "aplomb",
+          "assurance",
+          "confidence",
+          "self-confidence"
+        ],
+        "note": "Soğukkanlı, kendinden emin hal."
+      },
+      {
+        "label": "Umutlu bekleyiş",
+        "words": [
+          "anticipation",
+          "excitement",
+          "hope",
+          "hopefulness",
+          "optimism"
+        ],
+        "note": "Aynı gelecek beklentisi, ama iyi yönde: dread'in olumlu karşılığı."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dread the thought of …",
+        "translation": "…-i düşünmekten ürkmek"
+      },
+      {
+        "phrase": "dread to think",
+        "translation": "aklıma bile getirmek istemiyorum"
+      },
+      {
+        "phrase": "fill someone with dread",
+        "translation": "birini korkuyla doldurmak"
+      },
+      {
+        "phrase": "with dread",
+        "translation": "içi korkuyla dolu, korka korka"
+      },
+      {
+        "phrase": "a dread of failure / rejection",
+        "translation": "başarısızlık / reddedilme korkusu"
+      },
+      {
+        "phrase": "constant / vague / nameless dread",
+        "translation": "sürekli / belirsiz / adı konmamış korku"
+      },
+      {
+        "phrase": "a sense of dread",
+        "translation": "kötü bir şey olacak hissi"
+      },
+      {
+        "phrase": "great / mortal / secret dread",
+        "translation": "büyük / ölümcül / gizli korku"
+      },
+      {
+        "phrase": "dread disease / punishment",
+        "translation": "korkulan hastalık / ceza"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He can't swim and dreads going in the water.",
+        "translation": "Yüzme bilmiyor ve suya girmekten ödü kopuyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She dreaded making speeches in front of large audiences.",
+        "translation": "Kalabalık önünde konuşma yapmaktan çok korkuyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I dread the day I will have to leave my friends.",
+        "translation": "Arkadaşlarımdan ayrılmak zorunda kalacağım günden korkuyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I dread to think about what they might do next.",
+        "translation": "Bundan sonra ne yapacaklarını düşünmek bile istemiyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She has a dread of failure.",
+        "translation": "Başarısızlık korkusu var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The news about the war fills me with dread.",
+        "translation": "Savaşla ilgili haberler beni korkuyla dolduruyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a dread [=dreaded] disease",
+        "translation": "korkulan bir hastalık",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the dreaded word cancer",
+        "translation": "korkulan sözcük: kanser",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the dread felt by people awaiting bad news",
+        "translation": "kötü haber bekleyen insanların duyduğu içe sıkışan korku",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A dread possessed me that when I least expected it, the file would reappear.",
+        "translation": "İçime, en beklemediğim anda o eğenin yeniden ortaya çıkacağına dair bir korku çöktü.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      {
+        "quote": "She dreaded seeing Wickham again, and was resolved to avoid it as long as possible.",
+        "translation": "Wickham'ı yeniden görmekten çekiniyordu ve bunu mümkün olduğunca uzun süre önlemeye kararlıydı.",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; bu kelime için uygun şarkı satırı bulunamadı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "clamour": {
+    "kind": "noun · verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈklæmə/ · ABD clamor /ˈklæmɚ/",
+    "translation": "(isim) gürültü, bağırış çağırış; toplu ve gürültülü talep · (fiil) bağırıp çağırmak; yüksek sesle talep etmek (clamour for)",
+    "definition": "Noun: 1. A loud continuous noise (such as when many people are talking or shouting). 2. A loud or strong demand for something by many people. Verb: 1. To be loud and noisy. 2. To ask for or demand something in a loud way.",
+    "grammar": "clamour (İngiliz) = clamor (Amerikan) · clamours, clamoured, clamouring · clamour for something (bir şeyi hararetle istemek) · clamour to do something · clamour against (karşı çıkmak) · isim: a clamour of voices / bells, public clamour for reform",
+    "forms": [
+      {
+        "word": "clamorous",
+        "kind": "sıfat",
+        "ipa": "/ˈklæmrəs/",
+        "translation": "gürültülü, bağırış çağırış dolu; hararetle talep eden",
+        "example": {
+          "quote": "a clamorous [=noisy] restaurant",
+          "translation": "gürültülü bir restoran",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "clamor (US)",
+        "kind": "yazım",
+        "translation": "clamour'un Amerikan yazımı; Merriam-Webster bu yazımı kullanır"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Gürültü",
+        "words": [
+          "din",
+          "racket",
+          "uproar",
+          "hubbub",
+          "commotion",
+          "noise"
+        ],
+        "note": "Çok sesin karışması. din sürekli ve zorlayıcı, racket sinir bozucu, hubbub kalabalık uğultusu, uproar ise öfke ve karışıklıklı gürültüdür."
+      },
+      {
+        "label": "Talep / protesto",
+        "words": [
+          "outcry",
+          "demand",
+          "protest",
+          "furor"
+        ],
+        "note": "Kalabalığın yüksek sesle istemesi. outcry kamuoyunun tepkisi; clamour ise daha çok bir şeyin yapılmasını isteyen sestir."
+      },
+      {
+        "label": "Hararetle istemek (fiil)",
+        "words": [
+          "demand",
+          "cry out for",
+          "call for",
+          "beg for"
+        ],
+        "note": "clamour for = bir şeyi yüksek sesle ve ısrarla istemek."
+      }
+    ],
+    "antonyms": [
+      "silence",
+      "quiet",
+      "hush",
+      "calm"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Sessizlik",
+        "words": [
+          "silence",
+          "quiet",
+          "hush",
+          "stillness",
+          "calm"
+        ],
+        "note": "Gürültünün tersi: ses yokluğu."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "clamour for something",
+        "translation": "bir şeyi hararetle talep etmek"
+      },
+      {
+        "phrase": "a growing / public clamour",
+        "translation": "artan / kamuoyu baskısı"
+      },
+      {
+        "phrase": "clamour for reform / change",
+        "translation": "reform / değişim talebi"
+      },
+      {
+        "phrase": "a clamour of voices / bells",
+        "translation": "bir ses / çan uğultusu"
+      },
+      {
+        "phrase": "clamour to know",
+        "translation": "öğrenmek için can atmak"
+      },
+      {
+        "phrase": "clamour against",
+        "translation": "karşı yaygara koparmak"
+      },
+      {
+        "phrase": "the clamour of the city",
+        "translation": "şehrin gürültüsü"
+      },
+      {
+        "phrase": "deafening / incessant clamour",
+        "translation": "sağır edici / dinmeyen gürültü"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "A clamor outside woke them in the night.",
+        "translation": "Dışarıdaki bağırış çağırış onları gece uyandırdı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a clamor of voices",
+        "translation": "bir ses uğultusu",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "There is growing clamor for reform.",
+        "translation": "Reform talebi giderek yükseliyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a public clamor for an arrest in the case",
+        "translation": "davada bir tutuklama için kamuoyunun gürültülü talebi",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The children clamored around them, singing songs and laughing.",
+        "translation": "Çocuklar şarkı söyleyip gülerek onların etrafında yaygara kopardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Fans clamored for autographs outside the stadium.",
+        "translation": "Hayranlar stadyumun önünde imza için birbirini yedi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "People were clamoring for news about the trial.",
+        "translation": "İnsanlar dava hakkında haber almak için can atıyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A complaining clamour, modulated in savage discords, filled our ears.",
+        "translation": "Vahşi ahenksizliklerle dalgalanan sızlanan bir gürültü kulaklarımızı doldurdu.",
+        "source": "Joseph Conrad · Heart of Darkness",
+        "url": "https://www.gutenberg.org/ebooks/219"
+      },
+      {
+        "quote": "Seeing their mother put on her bonnet, the younger children clamoured to go with her.",
+        "translation": "Annelerinin şapkasını taktığını gören küçük çocuklar onunla gitmek için yaygara kopardı.",
+        "source": "Thomas Hardy · Tess of the d'Urbervilles: A Pure Woman",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "The clamour in the frames will remind me that I desire",
+        "translation": "Çerçevelerdeki gürültü bana arzu duyduğumu hatırlatacak.",
+        "source": "Glasser · Clamour · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "awe": {
+    "kind": "noun · verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ɔː/ · ABD /ɑː/",
+    "translation": "(isim) hayranlık karışık korku, ürpertili saygı, şaşkınlık · (fiil) hayranlık ve ürküntü uyandırmak",
+    "definition": "Noun: a strong feeling of fear or respect and also wonder. Verb: to fill (someone) with awe.",
+    "grammar": "awes, awed, awing · çoğunlukla in awe (of someone/something), stand in awe of, be awed by, fill someone with awe · sayılamaz isim; 'tekil' kullanımı yaygın: a sense of awe · fiilde çoğunlukla edilgen: be awed by",
+    "forms": [
+      {
+        "word": "awed",
+        "kind": "sıfat",
+        "translation": "hayran ve ürpermiş",
+        "example": {
+          "quote": "a moment of awed surprise",
+          "translation": "hayranlık dolu bir şaşkınlık anı",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "awesome",
+        "kind": "sıfat",
+        "ipa": "/ˈɔːsəm/",
+        "translation": "çok etkileyici, müthiş (günlük dilde: harika)"
+      },
+      {
+        "word": "awe-inspiring",
+        "kind": "sıfat",
+        "translation": "hayranlık uyandıran, ürkütücü derecede muhteşem",
+        "example": {
+          "quote": "an awe-inspiring sight",
+          "translation": "hayranlık uyandıran bir manzara",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "awestruck",
+        "kind": "sıfat",
+        "translation": "hayranlıktan dili tutulmuş"
+      },
+      {
+        "word": "awful",
+        "kind": "sıfat",
+        "ipa": "/ˈɔːfəl/",
+        "translation": "berbat (eski anlamı: korku uyandıran)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Hayranlık",
+        "words": [
+          "admiration",
+          "amazement",
+          "astonishment",
+          "wonder",
+          "wonderment"
+        ],
+        "note": "Harika bir şey karşısında duyulan şaşkınlık. awe bunlardan farklı olarak içinde bir parça korku ya da büyük saygı taşır."
+      },
+      {
+        "label": "Saygı ve korku",
+        "words": [
+          "dread",
+          "fear",
+          "respect",
+          "reverence",
+          "veneration"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: awe'nin iki yönünü gösterir; reverence dinî ya da derin saygı, veneration ise tapınırcasına saygıdır."
+      },
+      {
+        "label": "Büyülenme",
+        "words": [
+          "beguilement",
+          "captivation",
+          "enchantment",
+          "fascination"
+        ],
+        "note": "Bir şeyin seni içine çekmesi."
+      }
+    ],
+    "antonyms": [
+      "apathy",
+      "indifference",
+      "boredom",
+      "contempt"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kayıtsızlık",
+        "words": [
+          "apathy",
+          "disinterest",
+          "indifference",
+          "unconcern",
+          "incuriosity"
+        ],
+        "note": "Webster'ın yakın zıtları: hiçbir şey hissetmemek."
+      },
+      {
+        "label": "Sıkılmışlık",
+        "words": [
+          "boredom",
+          "ennui",
+          "tedium",
+          "weariness",
+          "listlessness"
+        ],
+        "note": "Hayranlığın tam tersi: heyecansız bir bıkkınlık."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "in awe (of)",
+        "translation": "(…) karşısında hayranlık içinde"
+      },
+      {
+        "phrase": "stand in awe of",
+        "translation": "…-den çekinerek hayran olmak"
+      },
+      {
+        "phrase": "be filled with awe",
+        "translation": "hayranlıkla dolmak"
+      },
+      {
+        "phrase": "fill someone with awe",
+        "translation": "birinde hayranlık uyandırmak"
+      },
+      {
+        "phrase": "hold someone in awe",
+        "translation": "birine hayranlıkla bakmak, ondan çekinmek"
+      },
+      {
+        "phrase": "watch / stare in awe",
+        "translation": "hayranlıkla izlemek / bakakalmak"
+      },
+      {
+        "phrase": "a sense of awe",
+        "translation": "ürpertili bir hayranlık hissi"
+      },
+      {
+        "phrase": "be awed by …",
+        "translation": "…-den çok etkilenmek"
+      },
+      {
+        "phrase": "awe and wonder",
+        "translation": "hayranlık ve şaşkınlık"
+      },
+      {
+        "phrase": "religious / reverential awe",
+        "translation": "dinî / saygıyla karışık korku"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "It was a sight that filled me with awe and reverence.",
+        "translation": "Beni hayranlık ve saygıyla dolduran bir manzaraydı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We watched in awe as the building collapsed.",
+        "translation": "Bina çökerken donakalıp izledik.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They stared in awe at their hero.",
+        "translation": "Kahramanlarına hayran hayran baktılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She is still in awe of her teacher.",
+        "translation": "Hâlâ öğretmeninden çekiniyor ve ona hayran.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I stand in awe of their courage.",
+        "translation": "Cesaretleri karşısında saygıyla eğiliyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was awed [=awestruck] by the natural beauty of the place.",
+        "translation": "Yerin doğal güzelliği karşısında büyülendi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her style both awes and perplexes me.",
+        "translation": "Tarzı beni hem hayran bırakıyor hem şaşırtıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "was in awe of the sinewy Olympic runners",
+        "translation": "adaleli olimpiyat koşucularına hayran kalmıştı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A great awe came on all as they realised that the ship, as if by a miracle, had found the harbour, unsteered save by the hand of a dead man!",
+        "translation": "Geminin, sanki bir mucizeyle, ölü bir adamın eli dışında dümensiz olarak limana ulaştığını fark eden herkesi büyük bir ürperti sardı!",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "Since they could remember, there had been a mixture of criticism and awe in the attitude of Celia’s mind towards her elder sister.",
+        "translation": "Hatırlayabildikleri günden beri Celia'nın ablasına karşı tutumunda bir eleştiri ve çekinme karışımı vardı.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "We stand in awe of your Holy name",
+        "translation": "Kutsal adının karşısında hayranlıkla duruyoruz.",
+        "source": "Sinach · Awesome God · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "probe": {
+    "kind": "verb · noun",
+    "unit": "Hukuk ve suç",
+    "ipa": "/prəʊb/ · ABD /proʊb/",
+    "translation": "(fiil) derinlemesine araştırmak, kurcalamak, soru sorarak yoklamak; sonda ile yoklamak · (isim) soruşturma; sonda, prob; uzay aracı",
+    "definition": "Verb: 1. To ask a lot of questions to find secret or hidden information about someone or something. 2a. To touch or reach into something with a finger, long tool, etc., to see or find something. 2b. To look into or examine something carefully. Noun: 1. A careful examination or investigation. 2. A thin, long instrument used especially for examining parts of the body. 3. A space probe.",
+    "grammar": "probes, probed, probing · probe into / for · probe someone about something · probe + nesne (ayrıntıları kurcalamak) · isim: a probe into the incident, an FBI probe · probing (sıfat): sorgulayıcı, derin",
+    "forms": [
+      {
+        "word": "probing",
+        "kind": "sıfat",
+        "translation": "sorgulayıcı, derinine inen",
+        "example": {
+          "quote": "The reporter asked a lot of probing questions.",
+          "translation": "Muhabir çok sayıda sorgulayıcı soru sordu.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "probe into",
+        "kind": "kalıp",
+        "translation": "…-i derinlemesine araştırmak",
+        "example": {
+          "quote": "He didn't like the police probing into his past.",
+          "translation": "Polisin geçmişini kurcalamasından hoşlanmadı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Soruşturma (isim)",
+        "words": [
+          "inquiry",
+          "investigation",
+          "inquest",
+          "examination",
+          "exploration",
+          "inquisition",
+          "study",
+          "research"
+        ],
+        "note": "Gerçeği aramak için yapılan sistematik inceleme. probe haber dilinde en kısa ve çarpıcı olandır; inquest ölüm sebebi için resmî incelemedir."
+      },
+      {
+        "label": "Araştırmak (fiil)",
+        "words": [
+          "delve into",
+          "dig into",
+          "examine",
+          "explore",
+          "inquire into",
+          "investigate",
+          "look into"
+        ],
+        "note": "Bir konuyu derinlemesine incelemek; probe bunlara bir miktar 'kurcalama, rahatsız etme' tonu da katar."
+      },
+      {
+        "label": "Keşfetmek",
+        "words": [
+          "explore",
+          "hunt",
+          "prospect",
+          "search",
+          "scout",
+          "fathom",
+          "plumb"
+        ],
+        "note": "Bilinmeyen bir yere girip ne olduğunu çıkarmak: probe the depths = derinliğini yoklamak."
+      }
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook",
+      "neglect"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Göz yummak",
+        "words": [
+          "ignore",
+          "overlook",
+          "neglect",
+          "disregard",
+          "skip"
+        ],
+        "note": "Webster zıt anlamlı vermemiş; anlam bakımından probe'un tersi, bir şeyi araştırmadan geçmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "probe into something",
+        "translation": "bir konuyu derinlemesine araştırmak"
+      },
+      {
+        "phrase": "probe for information / the cause",
+        "translation": "bilgi / sebep aramak"
+      },
+      {
+        "phrase": "a federal / FBI / congressional probe",
+        "translation": "federal / FBI / Kongre soruşturması"
+      },
+      {
+        "phrase": "launch / open a probe",
+        "translation": "soruşturma başlatmak"
+      },
+      {
+        "phrase": "probe the wound",
+        "translation": "yarayı yoklamak / (mecazen) acı noktayı deşmek"
+      },
+      {
+        "phrase": "probing questions",
+        "translation": "derin, sorgulayıcı sorular"
+      },
+      {
+        "phrase": "a probing look",
+        "translation": "delici bakış"
+      },
+      {
+        "phrase": "a space probe",
+        "translation": "uzay sondası"
+      },
+      {
+        "phrase": "probe the depths",
+        "translation": "derinlikleri yoklamak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "His questions made it clear he was probing for information.",
+        "translation": "Sorularından bilgi yokladığı belliydi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Firefighters are still probing [=looking] for the cause of the fire.",
+        "translation": "İtfaiyeciler yangının sebebini hâlâ araştırıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The doctor probed the wound with his finger.",
+        "translation": "Doktor yarayı parmağıyla yokladı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Searchers probed the mud with long poles.",
+        "translation": "Arama ekibi çamuru uzun sırıklarla yokladı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She probed the files for evidence that would help the investigation.",
+        "translation": "Soruşturmaya yardımcı olacak kanıt için dosyaları didikledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The FBI probe did not produce any new evidence.",
+        "translation": "FBI soruşturması yeni bir kanıt ortaya çıkarmadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a congressional probe into the accusations",
+        "translation": "suçlamalara ilişkin bir Kongre soruşturması",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "From Estella she looked at me, with a searching glance that seemed to pry into my heart and probe its wounds.",
+        "translation": "Estella'dan bana döndü; kalbimin içine bakıp yaralarını yoklayacakmış gibi bir bakışı vardı.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      {
+        "quote": "Where it is ill, we probe; and the sickness once diagnosed, the study of the cause leads to the discovery of the remedy.",
+        "translation": "Hasta olan yeri yoklarız; hastalık teşhis edilince, sebebin incelenmesi çareyi bulmaya götürür.",
+        "source": "Victor Hugo · Les Misérables",
+        "url": "https://www.gutenberg.org/ebooks/135"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; bu kelime için uygun şarkı satırı bulunamadı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "incite": {
+    "kind": "verb",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ɪnˈsaɪt/",
+    "translation": "kışkırtmak, tahrik etmek, (bir olaya) yol açmak",
+    "definition": "1. To cause (someone) to act in an angry, harmful, or violent way. 2. To cause (an angry, harmful, or violent action or feeling).",
+    "grammar": "incites, incited, inciting · incite someone to something / to do something · incite + olay (a riot, violence, hatred) · hep olumsuz anlamlı: kötü ya da şiddetli bir eylem için kışkırtmak",
+    "forms": [
+      {
+        "word": "incitement",
+        "kind": "isim",
+        "ipa": "/ɪnˈsaɪtmənt/",
+        "translation": "kışkırtma, tahrik; hukukta: suça teşvik",
+        "example": {
+          "quote": "They were charged with incitement to violence.",
+          "translation": "Şiddete tahrik suçlamasıyla yargılandılar.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "inciter",
+        "kind": "isim",
+        "translation": "kışkırtıcı kişi"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Kışkırtmak",
+        "words": [
+          "abet",
+          "foment",
+          "instigate",
+          "provoke",
+          "stir up",
+          "whip up",
+          "ferment"
+        ],
+        "note": "Bir olayı ya da duyguyu başlatmak ve büyütmek. instigate başlatan kişiyi, foment sürekli körükleyenleri, abet yardım edip cesaretlendirmeyi vurgular."
+      },
+      {
+        "label": "Heyecanlandırmak",
+        "words": [
+          "arouse",
+          "excite",
+          "fire up",
+          "impassion",
+          "move",
+          "spark",
+          "stimulate",
+          "stir"
+        ],
+        "note": "Birinde güçlü duygu ya da hareket uyandırmak. incite bunların kötü ve şiddet yönlü olanıdır."
+      },
+      {
+        "label": "Ateşlemek (ilgili)",
+        "words": [
+          "fan",
+          "inflame",
+          "kindle",
+          "trigger",
+          "set off",
+          "galvanize"
+        ],
+        "note": "Duygunun alevini körüklemek; inflame ve fan mecazi ateş benzetmesidir."
+      }
+    ],
+    "antonyms": [
+      "calm",
+      "soothe",
+      "restrain",
+      "discourage"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yatıştırmak",
+        "words": [
+          "calm",
+          "soothe",
+          "subdue",
+          "tranquilize",
+          "appease",
+          "mollify",
+          "pacify",
+          "placate"
+        ],
+        "note": "Webster'ın yakın zıtları: öfkeyi ve kışkırtmayı bastırmak."
+      },
+      {
+        "label": "Dizginlemek",
+        "words": [
+          "check",
+          "constrain",
+          "curb",
+          "discourage",
+          "inhibit",
+          "restrain",
+          "tame"
+        ],
+        "note": "Bir eylemin önüne geçmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "incite violence / hatred",
+        "translation": "şiddeti / nefreti körüklemek"
+      },
+      {
+        "phrase": "incite a riot",
+        "translation": "isyan çıkarmak, ayaklanmayı tahrik etmek"
+      },
+      {
+        "phrase": "incite someone to violence",
+        "translation": "birini şiddete kışkırtmak"
+      },
+      {
+        "phrase": "incite the crowd",
+        "translation": "kalabalığı kışkırtmak"
+      },
+      {
+        "phrase": "incitement to violence / hatred",
+        "translation": "şiddete / nefrete tahrik"
+      },
+      {
+        "phrase": "incite fear / paranoia",
+        "translation": "korku / paranoya yaratmak"
+      },
+      {
+        "phrase": "accused of inciting …",
+        "translation": "…-i kışkırtmakla suçlanan"
+      },
+      {
+        "phrase": "incite others to rebel",
+        "translation": "başkalarını isyana sürüklemek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The victim had done nothing to incite [=provoke] the attackers.",
+        "translation": "Mağdur saldırganları tahrik edecek hiçbir şey yapmamıştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They were clearly trying to incite the crowd to violence.",
+        "translation": "Kalabalığı şiddete kışkırtmaya çalıştıkları belliydi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He incited the students to riot.",
+        "translation": "Öğrencileri ayaklanmaya kışkırttı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They were arrested and charged with inciting [=provoking] a riot.",
+        "translation": "Tutuklandılar ve isyanı kışkırtmakla suçlandılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The news incited widespread fear and paranoia.",
+        "translation": "Haber yaygın bir korku ve paranoya yarattı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "His words were an incitement to riot.",
+        "translation": "Sözleri bir ayaklanma çağrısıydı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the demagogue's fiery rant incited the crowd to riot",
+        "translation": "demagogun ateşli nutku kalabalığı isyana kışkırttı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Popes, kings, and knights incited the peoples to free the Holy Land; but the people did not go, for the unknown cause which had previously impelled them to go no longer existed.",
+        "translation": "Papalar, krallar ve şövalyeler halkları Kutsal Toprakları kurtarmaya kışkırttı; ama halk gitmedi, çünkü onları önceden harekete geçiren bilinmeyen sebep artık yoktu.",
+        "source": "Leo Tolstoy · War and Peace",
+        "url": "https://www.gutenberg.org/ebooks/2600"
+      },
+      {
+        "quote": "They put in the advertisement, one rogue has the temporary office, the other rogue incites the man to apply for it, and together they manage to secure his absence every morning in the week.",
+        "translation": "İlanı veriyorlar, bir serseri geçici ofisi tutuyor, öbürü adamı başvurmaya teşvik ediyor ve birlikte haftanın her sabahı onun evde olmamasını sağlıyorlar.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "We do, we incite a riot in here",
+        "translation": "Biz yapıyoruz, burada bir isyan çıkarıyoruz.",
+        "source": "Snowgoons, Adlib & King Magnetic · Incite A Riot · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "agitate": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈædʒɪteɪt/",
+    "translation": "(birini) huzursuz etmek, telaşlandırmak; (bir amaç için) kampanya yürütmek, ses yükseltmek; (sıvıyı) çalkalamak; (konuyu) tartışmaya açmak",
+    "definition": "1. To disturb, excite, or anger (someone). 2. To try to get people to support or oppose something. 3. (technical) To move or stir up a liquid.",
+    "grammar": "agitates, agitated, agitating · agitate someone (+ obj) · agitate for / against something (no obj): bir şey için / bir şeye karşı kampanya yürütmek · agitated (sıfat): huzursuz, telaşlı",
+    "forms": [
+      {
+        "word": "agitated",
+        "kind": "sıfat",
+        "translation": "huzursuz, telaşlı, sinirli",
+        "example": {
+          "quote": "I've never seen her so agitated before.",
+          "translation": "Onu daha önce hiç bu kadar huzursuz görmemiştim.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "agitatedly",
+        "kind": "zarf",
+        "translation": "huzursuzca, telaşla",
+        "example": {
+          "quote": "pacing back and forth agitatedly",
+          "translation": "huzursuzca bir ileri bir geri yürümek",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "agitation",
+        "kind": "isim",
+        "ipa": "/ˌædʒɪˈteɪʃən/",
+        "translation": "huzursuzluk, telaş; kampanya, propaganda; karıştırma",
+        "example": {
+          "quote": "agitation for civil rights",
+          "translation": "sivil haklar için yürütülen kampanya",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "agitator",
+        "kind": "isim",
+        "translation": "(siyasi) kışkırtıcı, kampanya yürüten kişi; çamaşır makinesinin karıştırıcı kolu"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Huzursuz etmek",
+        "words": [
+          "disturb",
+          "upset",
+          "perturb",
+          "unsettle",
+          "alarm",
+          "disquiet",
+          "distress",
+          "unhinge",
+          "fluster"
+        ],
+        "note": "Birinin zihnini karıştırmak, tedirgin etmek. agitate bunların içinde dışarıdan belli olan telaşı da kapsar."
+      },
+      {
+        "label": "Kızdırmak (ilgili)",
+        "words": [
+          "anger",
+          "annoy",
+          "irk",
+          "irritate",
+          "rile",
+          "vex",
+          "nettle",
+          "exasperate"
+        ],
+        "note": "Daha çok öfke ve sinir yönü: rile ve irk günlük dilde yaygındır."
+      },
+      {
+        "label": "Çalkalamak",
+        "words": [
+          "churn",
+          "stir",
+          "swirl",
+          "whisk",
+          "whip",
+          "shake"
+        ],
+        "note": "Sıvıyı hareket ettirmek; agitate teknik dilde (çamaşır makinesi, laboratuvar) kullanılır."
+      },
+      {
+        "label": "Tartışmaya açmak",
+        "words": [
+          "argue",
+          "debate",
+          "discuss",
+          "dispute",
+          "moot",
+          "canvass",
+          "talk over"
+        ],
+        "note": "Eski ve resmî kullanım: bir konuyu çeşitli yönlerden ele almak (an agitated question = uzun süredir tartışılan soru)."
+      },
+      {
+        "label": "Sarsılmak",
+        "words": [
+          "jerk",
+          "jolt",
+          "quiver",
+          "shake",
+          "shudder",
+          "vibrate",
+          "wobble"
+        ],
+        "note": "Küçük, düzensiz hareketler yapmak."
+      }
+    ],
+    "antonyms": [
+      "calm",
+      "compose",
+      "soothe",
+      "settle"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yatıştırmak",
+        "words": [
+          "calm",
+          "compose",
+          "quiet",
+          "settle",
+          "soothe",
+          "tranquilize"
+        ],
+        "note": "Webster'ın zıtları: huzursuzluğu dindirmek."
+      },
+      {
+        "label": "Barıştırmak",
+        "words": [
+          "allay",
+          "alleviate",
+          "assuage",
+          "appease",
+          "conciliate",
+          "mollify",
+          "pacify",
+          "placate",
+          "propitiate"
+        ],
+        "note": "Webster'ın yakın zıtları: öfke ve tedirginliği hafifletmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "agitate for / against something",
+        "translation": "bir şey için / bir şeye karşı kampanya yürütmek"
+      },
+      {
+        "phrase": "agitate for equal rights",
+        "translation": "eşit haklar için mücadele etmek"
+      },
+      {
+        "phrase": "agitate for change / reform",
+        "translation": "değişim / reform için ses yükseltmek"
+      },
+      {
+        "phrase": "agitate the water / mixture",
+        "translation": "suyu / karışımı çalkalamak"
+      },
+      {
+        "phrase": "become / grow agitated",
+        "translation": "huzursuzlanmak"
+      },
+      {
+        "phrase": "visibly / highly agitated",
+        "translation": "gözle görülür biçimde / çok huzursuz"
+      },
+      {
+        "phrase": "agitated state / voice",
+        "translation": "huzursuz hal / titrek ses"
+      },
+      {
+        "phrase": "agitate against a policy",
+        "translation": "bir politikaya karşı kampanya yürütmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "If I talk about the problem with him it just agitates him even more.",
+        "translation": "Sorunu onunla konuşursam onu daha da huzursuz ediyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Some members of the union have been agitating for a strike.",
+        "translation": "Sendika üyelerinden bazıları grev için kampanya yürütüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A few local residents have been agitating against a military presence.",
+        "translation": "Birkaç yerel sakin askerî varlığa karşı kampanya yürütüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "water agitated by wind",
+        "translation": "rüzgârla çalkalanan su",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The dog became very agitated during the storm.",
+        "translation": "Köpek fırtına sırasında çok huzursuzlandı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He spoke with increasing agitation about the situation.",
+        "translation": "Durumdan giderek artan bir telaşla söz etti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "there's no need to agitate the patient about little things",
+        "translation": "hastayı küçük şeyler için huzursuz etmeye gerek yok",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "As the minutes went by he became horribly agitated.",
+        "translation": "Dakikalar geçtikçe korkunç derecede huzursuzlaştı.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "But still another inquiry remains; one often agitated by the more recondite Nantucketers.",
+        "translation": "Ama bir soru daha kalıyor; Nantucketlıların daha derin meraklıları arasında sık sık tartışılan bir soru.",
+        "source": "Herman Melville · Moby Dick; Or, The Whale",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Agitated body in distress",
+        "translation": "Sıkıntı içinde huzursuz bir beden.",
+        "source": "Muse · Agitated · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "But I'm agitated, agitated",
+        "translation": "Ama ben huzursuzum, huzursuzum.",
+        "source": "Devo · Agitated · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "abide": {
+    "kind": "verb",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/əˈbaɪd/",
+    "translation": "(olumsuzda) katlanmak, dayanmak, çekememek; (abide by) uymak, bağlı kalmak; (eski) kalmak, oturmak, sürmek",
+    "definition": "1. To accept or bear (someone or something bad, unpleasant, etc.); usually used in negative constructions. 2. (old-fashioned, literary) a. To stay or live somewhere. b. To remain or continue. Phrase: abide by = to accept and be guided by (something); obey.",
+    "grammar": "abides, abided (nadiren abode), abiding · can't/couldn't abide + isim / -ing: tahammül edememek · abide by + kural / karar: uymak · abide in: bir yerde kalmak (edebî) · abiding (sıfat): kalıcı, süregelen",
+    "forms": [
+      {
+        "word": "abiding",
+        "kind": "sıfat",
+        "ipa": "/əˈbaɪdɪŋ/",
+        "translation": "kalıcı, süregelen"
+      },
+      {
+        "word": "law-abiding",
+        "kind": "sıfat",
+        "translation": "yasalara uyan"
+      },
+      {
+        "word": "abode",
+        "kind": "isim",
+        "ipa": "/əˈbəʊd/",
+        "translation": "(resmî, eski) ikametgâh, konut"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Katlanmak",
+        "words": [
+          "bear",
+          "endure",
+          "stand",
+          "stomach",
+          "tolerate",
+          "brook",
+          "countenance",
+          "take",
+          "put up with"
+        ],
+        "note": "Hoş olmayan bir şeye dayanmak. abide bunların içinde olumsuz kalıpla (can't abide) kullanılır ve güçlü bir tiksinti taşır; brook ve countenance edebîdir."
+      },
+      {
+        "label": "Uymak (abide by)",
+        "words": [
+          "comply with",
+          "obey",
+          "follow",
+          "observe",
+          "respect",
+          "submit to",
+          "yield to"
+        ],
+        "note": "Kural ya da karar karşısında boyun eğmek: abide by the rules = kurallara uymak."
+      },
+      {
+        "label": "Kalmak, oturmak",
+        "words": [
+          "dwell",
+          "remain",
+          "stay",
+          "live",
+          "reside",
+          "tarry",
+          "linger"
+        ],
+        "note": "Bir yerde yaşamak. Bu kullanım artık eski ve dinî dildedir: abide with me."
+      },
+      {
+        "label": "Sürmek",
+        "words": [
+          "endure",
+          "last",
+          "persist",
+          "continue",
+          "remain",
+          "bide",
+          "perdure"
+        ],
+        "note": "Zaman içinde varlığını korumak."
+      }
+    ],
+    "antonyms": [
+      "flee",
+      "depart",
+      "leave",
+      "cease"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Ayrılmak",
+        "words": [
+          "depart",
+          "exit",
+          "go",
+          "leave",
+          "move",
+          "quit",
+          "clear out",
+          "take off"
+        ],
+        "note": "Webster'ın 'kalmak' anlamı için zıtları: bir yeri terk etmek."
+      },
+      {
+        "label": "Reddetmek, kaçınmak",
+        "words": [
+          "reject",
+          "refuse",
+          "spurn",
+          "decline",
+          "resist",
+          "oppose",
+          "evade",
+          "avoid"
+        ],
+        "note": "Webster'ın 'katlanmak' anlamı için yakın zıtları: bir şeyi kabul etmemek."
+      },
+      {
+        "label": "Sona ermek",
+        "words": [
+          "cease",
+          "end",
+          "expire",
+          "finish",
+          "stop",
+          "terminate",
+          "lapse"
+        ],
+        "note": "'Sürmek' anlamı için zıtlar."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "can't abide something / someone",
+        "translation": "bir şeye / birine tahammül edememek"
+      },
+      {
+        "phrase": "abide by the rules",
+        "translation": "kurallara uymak"
+      },
+      {
+        "phrase": "abide by a decision",
+        "translation": "bir karara uymak"
+      },
+      {
+        "phrase": "abide by the law",
+        "translation": "yasaya uymak"
+      },
+      {
+        "phrase": "abide by the terms (of …)",
+        "translation": "(…) şartlarına uymak"
+      },
+      {
+        "phrase": "abide with me",
+        "translation": "benimle kal (ilahi)"
+      },
+      {
+        "phrase": "abide in the Lord",
+        "translation": "Rab'de kalmak (dinî)"
+      },
+      {
+        "phrase": "an abiding memory / interest",
+        "translation": "kalıcı bir anı / süregelen ilgi"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I can't abide his bad moods. [=(more commonly) I can't stand his bad moods; I hate his bad moods]",
+        "translation": "Onun huysuzluklarına dayanamıyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We have to abide by the rules.",
+        "translation": "Kurallara uymak zorundayız.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They promise to abide by our decision.",
+        "translation": "Kararımıza uyacaklarına söz veriyorlar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a love that abided till the end of their lives",
+        "translation": "hayatlarının sonuna kadar süren bir aşk",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "abide in the house of the Lord",
+        "translation": "Rab'bin evinde kalmak",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "cannot abide being in huge crowds",
+        "translation": "büyük kalabalıklar içinde bulunmaya dayanamıyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "I can’t abide to see her reading to herself.",
+        "translation": "Onun kendi kendine okuduğunu görmeye dayanamıyorum.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      {
+        "quote": "‘You are all kindness, madam; but I believe we must abide by our original plan.’",
+        "translation": "‘Çok naziksiniz hanımefendi; ama sanırım asıl planımıza bağlı kalmamız gerekiyor.’",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Abide with me, fast falls the eventide",
+        "translation": "Benimle kal, akşam hızla çöküyor.",
+        "source": "Audrey Assad · Abide with Me · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Draw me close and teach me to abide",
+        "translation": "Beni yakına çek ve bana kalmayı öğret.",
+        "source": "Dwell Songs · Abide · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "rankle": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈræŋkl/ · ABD /ˈræŋkəl/",
+    "translation": "içine dert olmak, uzun süre kızgınlık ve acı bırakmak, içten içe kemirmek",
+    "definition": "To cause (someone) to feel angry or irritated especially for a long time.",
+    "grammar": "rankles, rankled, rankling · rankle (with someone): hem nesneli (it rankles her) hem nesnesiz (it still rankles) kullanılır · özne genellikle bir söz, haksızlık ya da olay; kişi değil · nesnesiz kullanımda 'in someone's mind/heart/memory' sık gelir",
+    "forms": [
+      {
+        "word": "rankling",
+        "kind": "sıfat",
+        "ipa": "/ˈræŋklɪŋ/",
+        "translation": "içe işleyen, uzun süre rahatsız eden"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Öfkelendirmek",
+        "words": [
+          "anger",
+          "enrage",
+          "incense",
+          "infuriate",
+          "madden",
+          "outrage",
+          "rile",
+          "tick off"
+        ],
+        "note": "Birini kızdırmak. rankle bunlardan farklı olarak ani değil, uzun süre içte kalan bir kızgınlığı anlatır."
+      },
+      {
+        "label": "Kaynamak (içten içe)",
+        "words": [
+          "boil",
+          "burn",
+          "fume",
+          "seethe",
+          "simmer",
+          "smolder",
+          "stew",
+          "steam"
+        ],
+        "note": "Öfkeyi dışa vurmadan içinde taşımak; seethe ve smolder rankle'a en yakın olanlardır."
+      },
+      {
+        "label": "Rahatsız etmek (ilgili)",
+        "words": [
+          "annoy",
+          "irritate",
+          "nettle",
+          "peeve",
+          "pique",
+          "vex",
+          "gall",
+          "chafe"
+        ],
+        "note": "Daha hafif bir sinir. gall ve chafe 'sürtüp yaralamak' benzetmesine dayanır."
+      }
+    ],
+    "antonyms": [
+      "delight",
+      "gratify",
+      "please",
+      "soothe"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Memnun etmek",
+        "words": [
+          "delight",
+          "gratify",
+          "please"
+        ],
+        "note": "Webster'ın zıtları: rankle'ın tersi, birini sevindirmek."
+      },
+      {
+        "label": "Yatıştırmak",
+        "words": [
+          "allay",
+          "assuage",
+          "soothe",
+          "appease",
+          "mollify",
+          "pacify",
+          "placate",
+          "console",
+          "comfort"
+        ],
+        "note": "Webster'ın yakın zıtları: içteki öfkeyi dindirmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "still rankle(s)",
+        "translation": "hâlâ içinde dert olmak"
+      },
+      {
+        "phrase": "rankle with someone",
+        "translation": "birinin içine oturmak"
+      },
+      {
+        "phrase": "it rankles (that …)",
+        "translation": "(…-in olması) can sıkıyor, aklımdan çıkmıyor"
+      },
+      {
+        "phrase": "rankle in someone's memory / heart",
+        "translation": "birinin hafızasında / kalbinde kemirmek"
+      },
+      {
+        "phrase": "a rankling sense of injustice",
+        "translation": "içte kemiren haksızlık hissi"
+      },
+      {
+        "phrase": "rankle for years",
+        "translation": "yıllarca içte kalmak"
+      },
+      {
+        "phrase": "the insult / remark rankled",
+        "translation": "hakaret / söz içine işledi"
+      },
+      {
+        "phrase": "sore (wound) that rankles",
+        "translation": "kanayan yara gibi dert"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The joke about her family rankled her.",
+        "translation": "Ailesiyle ilgili şaka onu kızdırdı, aklından çıkmadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The fact that he never repaid the money still rankles (with her) years later.",
+        "translation": "Parayı hiç geri ödememiş olması yıllar sonra bile onun içine dert oluyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "it rankles me when some schools can't even afford paper and pencils for the students",
+        "translation": "bazı okulların öğrencilere kâğıt kalem bile alamıyor olması beni derinden rahatsız ediyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Some slighting phrases she had used still rankled in his memory; she had once spoken of Gretta as being country cute and that was not true of Gretta at all.",
+        "translation": "Kadının kullandığı bazı küçümseyici sözler hâlâ hafızasında kemiriyordu; bir keresinde Gretta için 'taşralı sevimli' demişti ve bu Gretta için hiç doğru değildi.",
+        "source": "James Joyce · Dubliners",
+        "url": "https://www.gutenberg.org/ebooks/2814"
+      },
+      {
+        "quote": "Blasted as thou wert, my agony was still superior to thine, for the bitter sting of remorse will not cease to rankle in my wounds until death shall close them for ever.",
+        "translation": "Sen yıkıma uğramış olsan da benim acım seninkinden büyüktü, çünkü pişmanlığın acı iğnesi, ölüm yaralarımı sonsuza dek kapatana kadar içimde kemirmekten vazgeçmeyecek.",
+        "source": "Mary Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; bu kelime için uygun şarkı satırı bulunamadı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "scrape": {
+    "kind": "verb · noun",
+    "unit": "Para ve ekonomi",
+    "ipa": "/skreɪp/",
+    "translation": "(fiil) kazımak, sıyırmak, sürtmek; cızırdamak; zar zor toplamak (scrape together/up); (scrape by) idare etmek · (isim) sıyrık, çizik; cızırtı; (informal) başı derde girdiği durum",
+    "definition": "Verb: 1. To damage (a surface) or hurt (a part of the body) by rubbing something rough or sharp against it. 2. To rub against a hard surface and make a harsh sound. 3a. To remove something from a surface by rubbing; 3b. to clean something by rubbing. 4. To barely succeed in collecting something needed (+ together or up). Noun: 1. A mark or injury caused by rubbing. 2. (informal) A bad, dangerous, or unpleasant situation. 3. A harsh sound made by rubbing.",
+    "grammar": "scrapes, scraped, scraping · scrape + nesne (off, away, out, together, up) · scrape against / along · scrape by (on …): idare etmek, zar zor geçinmek / geçmek · scrape together/up: zar zor toplamak · isim: sayılabilir (a scrape on my knee)",
+    "forms": [
+      {
+        "word": "scraper",
+        "kind": "isim",
+        "ipa": "/ˈskreɪpə/",
+        "translation": "kazıyıcı alet, spatula"
+      },
+      {
+        "word": "scraping",
+        "kind": "isim",
+        "translation": "kazıntı; kazıma sesi"
+      },
+      {
+        "word": "scrape by",
+        "kind": "deyim fiil",
+        "translation": "idare etmek, zar zor geçinmek; sınavı zor geçmek",
+        "example": {
+          "quote": "Money was tight, but we somehow managed to scrape by. [=survive]",
+          "translation": "Para sıkıntısı vardı ama bir şekilde idare ettik.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "scrape together/up",
+        "kind": "deyim fiil",
+        "translation": "(para, kişi) güç bela toplamak",
+        "example": {
+          "quote": "He managed to scrape up enough money for lunch.",
+          "translation": "Öğle yemeği için zar zor yeterli parayı denk getirdi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "bow and scrape",
+        "kind": "deyim",
+        "translation": "dalkavukça eğilip bükülmek, yaltaklanmak"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Sıyırmak, çizmek",
+        "words": [
+          "abrade",
+          "graze",
+          "scratch",
+          "scuff",
+          "skin",
+          "bark"
+        ],
+        "note": "Yüzeyi sürtünmeyle zedelemek. graze ve abrade cilt için, scuff ayakkabı ve zemin için daha çok kullanılır."
+      },
+      {
+        "label": "Cızırdamak",
+        "words": [
+          "grate",
+          "grind",
+          "rasp",
+          "scratch",
+          "creak",
+          "jar"
+        ],
+        "note": "Sert bir yüzeyde sürtünen şeyin çıkardığı kulak tırmalayan ses."
+      },
+      {
+        "label": "Başı derde girmek (isim)",
+        "words": [
+          "brush",
+          "encounter",
+          "hassle",
+          "run-in",
+          "skirmish",
+          "scrape with the law"
+        ],
+        "note": "Biriyle kısa süreli bir çatışma ya da sorun: a scrape with the law = kanunla başının derde girmesi."
+      },
+      {
+        "label": "Sıyrık (isim)",
+        "words": [
+          "abrasion",
+          "bruise",
+          "graze",
+          "scratch"
+        ],
+        "note": "Derinin sürtünmeyle yıpranmış bölgesi."
+      }
+    ],
+    "antonyms": [
+      "smooth",
+      "polish",
+      "wax"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Pürüzsüzleştirmek",
+        "words": [
+          "polish",
+          "smooth",
+          "soften",
+          "wax",
+          "glide",
+          "slide"
+        ],
+        "note": "Webster'ın yakın zıtları: sürtünmesiz, düzgün bir yüzey ya da hareket."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "scrape by",
+        "translation": "idare etmek, zar zor geçinmek"
+      },
+      {
+        "phrase": "scrape together / up (money)",
+        "translation": "(parayı) zar zor toplamak"
+      },
+      {
+        "phrase": "scrape something off",
+        "translation": "bir şeyi kazıyarak çıkarmak"
+      },
+      {
+        "phrase": "scrape your knee",
+        "translation": "dizini sıyırmak"
+      },
+      {
+        "phrase": "scrape the plate / bowl / pot",
+        "translation": "tabağı / kâseyi / tencereyi kazımak"
+      },
+      {
+        "phrase": "a close scrape",
+        "translation": "kıl payı kurtulduğu durum"
+      },
+      {
+        "phrase": "a scrape with the law",
+        "translation": "kanunla başı derde girmek"
+      },
+      {
+        "phrase": "the scrape of chairs / fingernails",
+        "translation": "sandalye / tırnak cızırtısı"
+      },
+      {
+        "phrase": "scrape the bottom of the barrel",
+        "translation": "eldeki en kötüyle yetinmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I scraped my knee when I fell.",
+        "translation": "Düşünce dizimi sıyırdım.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "fingernails scraping against a blackboard",
+        "translation": "tahtaya sürtünüp cızırdayan tırnaklar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Scrape the paint from the wood.",
+        "translation": "Boyayı tahtadan kazıyın.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He managed to scrape up enough money for lunch.",
+        "translation": "Öğle yemeği için zar zor yeterli parayı denk getirdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Money was tight, but we somehow managed to scrape by. [=survive]",
+        "translation": "Para sıkıntısı vardı ama bir şekilde idare ettik.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She got into a few scrapes with the police/law when she was younger.",
+        "translation": "Gençliğinde polisle birkaç kez başı derde girdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "There's a scrape on the fender that wasn't there yesterday.",
+        "translation": "Çamurlukta dün olmayan bir çizik var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "he's had his share of scrapes with the law in the past",
+        "translation": "geçmişte kanunla başı yeterince derde girmişti",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "It was the scrape which he had drawn her into on Harriet’s account, that gave the deepest hue to his offence.",
+        "translation": "Onu Harriet yüzünden içine çektiği bu başı derde girme durumu, suçunun rengini en koyu hâle getiriyordu.",
+        "source": "Jane Austen · Emma",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      },
+      {
+        "quote": "What would they say, who made so light of money, if they could know how I had scraped my halfpence together, for the purchase of my daily saveloy and beer, or my slices of pudding?",
+        "translation": "Parayı hafife alan o insanlar, günlük sosisli ve biramı ya da pudingimi almak için yarım peniler nasıl zar zor biriktirdiğimi bilseler ne derlerdi?",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Come on baby, scrape my data",
+        "translation": "Hadi bebeğim, verilerimi kazı.",
+        "source": "Machine Girl · Come On Baby, Scrape My Data · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "resent": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/rɪˈzent/",
+    "translation": "(haksız bulduğu bir şeye) içerlemek, alınmak, kızgın olmak; kıskanıp bozulmak",
+    "definition": "To be angry or upset about (someone or something that you think is unfair).",
+    "grammar": "resents, resented, resenting · resent + isim / -ing: resent being told what to do · resent someone for (doing) something · resent sb's doing sth · çoğunlukla duyguyu içte tutmaktır, ani patlama değildir",
+    "forms": [
+      {
+        "word": "resentment",
+        "kind": "isim",
+        "ipa": "/rɪˈzentmənt/",
+        "translation": "içerleme, kırgın öfke"
+      },
+      {
+        "word": "resentful",
+        "kind": "sıfat",
+        "ipa": "/rɪˈzentfəl/",
+        "translation": "içerlemiş, kırgın ve kızgın"
+      },
+      {
+        "word": "resentfully",
+        "kind": "zarf",
+        "translation": "kırgın ve kızgın bir biçimde"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Çekememek",
+        "words": [
+          "begrudge",
+          "envy"
+        ],
+        "note": "Webster'ın eş anlamlıları. begrudge: başkasının sahip olduğuna isteksiz bakmak; envy: onda olanı kendin için istemek. resent ise daha çok 'haksızlık yapıldı' duygusuna dayanır."
+      },
+      {
+        "label": "İstemek (ilgili)",
+        "words": [
+          "covet",
+          "crave",
+          "desire",
+          "hanker for",
+          "long for",
+          "yearn for",
+          "lust for"
+        ],
+        "note": "Başkasında olanı istemek. Webster'ın resent için verdiği 'başkasının avantajına öfke' anlamıyla bağlantılıdır."
+      },
+      {
+        "label": "Alınmak (ilgili)",
+        "words": [
+          "bristle at",
+          "take offense at",
+          "take exception to",
+          "chafe at",
+          "bridle at"
+        ],
+        "note": "Bir söze ya da davranışa tepki göstermek. take exception to resent'e çok yakındır ama daha hızlı ve açıktır."
+      }
+    ],
+    "antonyms": [
+      "welcome",
+      "appreciate",
+      "accept"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Memnuniyetle karşılamak",
+        "words": [
+          "welcome",
+          "appreciate",
+          "accept",
+          "embrace",
+          "be grateful for"
+        ],
+        "note": "Webster zıt vermemiştir; resent'in anlam zıttı bir şeyi hoşgörüyle ya da minnetle karşılamaktır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "resent being told what to do",
+        "translation": "ne yapacağının söylenmesine içerlemek"
+      },
+      {
+        "phrase": "resent someone for …",
+        "translation": "birine … yüzünden içerlemek"
+      },
+      {
+        "phrase": "bitterly / deeply resent",
+        "translation": "derinden / acı acı içerlemek"
+      },
+      {
+        "phrase": "resent the fact that …",
+        "translation": "… olmasına içerlemek"
+      },
+      {
+        "phrase": "resent the interference",
+        "translation": "müdahaleye alınmak"
+      },
+      {
+        "phrase": "resent that remark",
+        "translation": "o söze alınmak"
+      },
+      {
+        "phrase": "secretly / quietly resent",
+        "translation": "için için içerlemek"
+      },
+      {
+        "phrase": "resent someone's success",
+        "translation": "birinin başarısını çekememek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I resent that remark.",
+        "translation": "O söze alınıyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She resented being told what to do.",
+        "translation": "Ne yapacağının söylenmesine içerledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He resented his boss for making him work late.",
+        "translation": "Geç saate kadar çalıştırdığı için patronuna içerledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "always resented her baby brother, whom her parents doted on",
+        "translation": "ailesinin üstüne titrediği küçük erkek kardeşini hep kıskandı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "She had half a mind to resent; but an instant’s observation convinced her that it was really said only to relieve his own feelings, and not meant to provoke; and therefore she let it pass.",
+        "translation": "Biraz alınmak üzereydi; ama bir an dikkat edince bunun yalnızca kendi içini rahatlatmak için söylendiğini, kışkırtmak için olmadığını anladı ve bu yüzden üstünde durmadı.",
+        "source": "Jane Austen · Emma",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      },
+      {
+        "quote": "After a pause, they both heartily congratulated me; but there was a certain touch of sadness in their congratulations that I rather resented.",
+        "translation": "Bir duraklamadan sonra ikisi de beni içtenlikle kutladı; ama kutlamalarında benim biraz içerlediğim bir hüzün vardı.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I resent",
+        "translation": "Bunu kabullenemiyorum, içerliyorum.",
+        "source": "August Alsina · Resent · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "stimulate": {
+    "kind": "verb",
+    "unit": "Para ve ekonomi",
+    "ipa": "/ˈstɪmjʊleɪt/ · ABD /ˈstɪmjəˌleɪt/",
+    "translation": "uyarmak, canlandırmak, teşvik etmek; ilgi ve heyecan uyandırmak",
+    "definition": "1. To make (something) more active; to cause or encourage (something) to happen or develop. 2. To make (a person) excited or interested in something.",
+    "grammar": "stimulates, stimulated, stimulating · stimulate + nesne · stimulate someone to do something · stimulating (sıfat): ilgi çekici, canlandırıcı · stimulated (sıfat): heyecanlanmış",
+    "forms": [
+      {
+        "word": "stimulation",
+        "kind": "isim",
+        "ipa": "/ˌstɪmjʊˈleɪʃən/",
+        "translation": "uyarılma, teşvik",
+        "example": {
+          "quote": "physical/intellectual/sexual stimulation",
+          "translation": "fiziksel / zihinsel / cinsel uyarılma",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "stimulating",
+        "kind": "sıfat",
+        "ipa": "/ˈstɪmjʊleɪtɪŋ/",
+        "translation": "canlandırıcı, zihin açıcı, ilgi çekici"
+      },
+      {
+        "word": "stimulus",
+        "kind": "isim",
+        "ipa": "/ˈstɪmjʊləs/",
+        "translation": "uyaran, teşvik (çoğulu: stimuli)"
+      },
+      {
+        "word": "stimulant",
+        "kind": "isim",
+        "ipa": "/ˈstɪmjʊlənt/",
+        "translation": "uyarıcı madde (kafein gibi)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Canlandırmak",
+        "words": [
+          "animate",
+          "energize",
+          "enliven",
+          "invigorate",
+          "jump-start",
+          "quicken",
+          "vitalize",
+          "vivify"
+        ],
+        "note": "Bir şeye hayat ve hareket vermek. stimulate bunların içinde ekonomi, büyüme ve biyolojik uyarımlar için en yaygın olanıdır; jump-start durmuş bir şeyi tekrar başlatmaktır."
+      },
+      {
+        "label": "Heyecanlandırmak",
+        "words": [
+          "arouse",
+          "encourage",
+          "excite",
+          "fire up",
+          "incite",
+          "instigate",
+          "provoke",
+          "spark",
+          "stir"
+        ],
+        "note": "Birinde ilgi ya da duygu uyandırmak. incite ve provoke bunların kötü yöndeki halidir."
+      },
+      {
+        "label": "Harekete geçirmek (ilgili)",
+        "words": [
+          "activate",
+          "drive",
+          "motivate",
+          "propel",
+          "trigger",
+          "galvanize",
+          "inspire",
+          "rouse"
+        ],
+        "note": "Bir süreci başlatmak ve ilerletmek."
+      }
+    ],
+    "antonyms": [
+      "dampen",
+      "dull",
+      "deaden",
+      "discourage"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Köreltmek",
+        "words": [
+          "damp",
+          "dampen",
+          "deaden",
+          "dull",
+          "kill"
+        ],
+        "note": "Webster'ın zıtları: bir şeyin canlılığını bastırmak."
+      },
+      {
+        "label": "Yıpratmak",
+        "words": [
+          "drain",
+          "exhaust",
+          "fatigue",
+          "sap",
+          "weaken",
+          "wear out",
+          "weary"
+        ],
+        "note": "Webster'ın yakın zıtları: enerjiyi tüketmek."
+      },
+      {
+        "label": "Frenlemek",
+        "words": [
+          "check",
+          "curb",
+          "inhibit",
+          "debilitate",
+          "enfeeble"
+        ],
+        "note": "Gelişmeyi durdurmak ya da yavaşlatmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "stimulate the economy",
+        "translation": "ekonomiyi canlandırmak"
+      },
+      {
+        "phrase": "stimulate growth",
+        "translation": "büyümeyi teşvik etmek"
+      },
+      {
+        "phrase": "stimulate demand",
+        "translation": "talebi artırmak"
+      },
+      {
+        "phrase": "stimulate interest / curiosity",
+        "translation": "ilgi / merak uyandırmak"
+      },
+      {
+        "phrase": "stimulate creativity / imagination",
+        "translation": "yaratıcılığı / hayal gücünü uyarmak"
+      },
+      {
+        "phrase": "stimulate discussion",
+        "translation": "tartışma başlatmak"
+      },
+      {
+        "phrase": "stimulate the appetite",
+        "translation": "iştahı açmak"
+      },
+      {
+        "phrase": "stimulate circulation",
+        "translation": "dolaşımı hızlandırmak"
+      },
+      {
+        "phrase": "stimulate production",
+        "translation": "üretimi artırmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Caffeine stimulates the heart.",
+        "translation": "Kafein kalbi uyarır.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A raise in employee wages might stimulate production.",
+        "translation": "Çalışan ücretlerindeki artış üretimi canlandırabilir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The economy was not stimulated by the tax cuts.",
+        "translation": "Vergi indirimleri ekonomiyi canlandırmadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a hormone that stimulates the growth of muscle tissue",
+        "translation": "kas dokusunun büyümesini uyaran bir hormon",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Their discussion stimulated him to research the subject more.",
+        "translation": "Tartışmaları, onu konuyu daha çok araştırmaya yöneltti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was stimulated by their discussion.",
+        "translation": "Tartışmalarından ilham aldı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "research into alternative energy sources has been stimulated by this funding increase",
+        "translation": "alternatif enerji kaynakları araştırması bu fon artışıyla canlandı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Before long, the consideration that there was no disgrace in the fate he must meet, and that numbers went the same road wrongfully, and trod it firmly every day, sprang up to stimulate him.",
+        "translation": "Çok geçmeden, karşılaşacağı kaderde utanılacak bir şey olmadığı ve pek çok kişinin aynı yoldan haksız yere gidip her gün sağlam adımlarla yürüdüğü düşüncesi onu cesaretlendirmek için aklına geldi.",
+        "source": "Charles Dickens · A Tale of Two Cities",
+        "url": "https://www.gutenberg.org/ebooks/98"
+      },
+      {
+        "quote": "It was as if she had drunk a great draught of scorn that stimulated her beyond the susceptibility to other feelings.",
+        "translation": "Sanki büyük bir yudum küçümseme içmişti ve bu, onu başka duygulara karşı duyarlılığın ötesine geçecek biçimde uyarmıştı.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "My goal is to stimulate making you high",
+        "translation": "Amacım seni zirveye çıkarmak, uyarmak.",
+        "source": "Eminem · Stimulate · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "admonish": {
+    "kind": "verb",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ədˈmɒnɪʃ/ · ABD /ædˈmɑːnɪʃ/",
+    "translation": "(nazikçe) uyarmak, azarlamak, ikaz etmek; (bir şeyi yapması için) öğüt vermek",
+    "definition": "1. To speak to (someone) in a way that expresses disapproval or criticism. 2. To tell or urge (someone) to do something.",
+    "grammar": "admonishes, admonished, admonishing · admonish someone for doing something: bir şey yüzünden azarlamak · admonish someone to do something: birine öğüt vermek · admonish someone about something · resmî ve yazı dili; azar sert değil, ağırbaşlıdır",
+    "forms": [
+      {
+        "word": "admonishment",
+        "kind": "isim",
+        "ipa": "/ədˈmɒnɪʃmənt/",
+        "translation": "uyarı, hafif azar"
+      },
+      {
+        "word": "admonition",
+        "kind": "isim",
+        "ipa": "/ˌædməˈnɪʃən/",
+        "translation": "uyarı, ikaz; ahlaki öğüt"
+      },
+      {
+        "word": "admonitory",
+        "kind": "sıfat",
+        "ipa": "/ədˈmɒnɪtəri/",
+        "translation": "uyarıcı, ikaz niteliğinde"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Azarlamak",
+        "words": [
+          "chide",
+          "rebuke",
+          "reprimand",
+          "reproach",
+          "reprove",
+          "tick off"
+        ],
+        "note": "Birini yaptığı bir hata yüzünden eleştirmek. admonish bunlardan daha yumuşak ve düzeltici tondadır; reprimand resmî ve otoriter, rebuke sert ve kısa, chide hafif ve nazikçedir."
+      },
+      {
+        "label": "Sert eleştirmek (ilgili)",
+        "words": [
+          "berate",
+          "castigate",
+          "lambaste",
+          "lecture",
+          "scold",
+          "upbraid",
+          "censure",
+          "dress down"
+        ],
+        "note": "admonish'ten çok daha sert azarlama. castigate ve lambaste son derece sert eleştirilerdir."
+      },
+      {
+        "label": "Öğüt vermek",
+        "words": [
+          "advise",
+          "counsel",
+          "adjure",
+          "caution",
+          "warn",
+          "instruct",
+          "guide"
+        ],
+        "note": "Birine bir şeyi yapmasını ya da yapmamasını önermek. adjure ciddi ve yemin ettirircesine, caution ise tehlikeye karşı uyarmadır."
+      }
+    ],
+    "antonyms": [
+      "approve",
+      "praise",
+      "applaud",
+      "commend"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Övmek",
+        "words": [
+          "applaud",
+          "extol",
+          "hail",
+          "laud",
+          "praise",
+          "salute",
+          "tout"
+        ],
+        "note": "Webster'ın yakın zıtları: birini yaptığı iş için takdir etmek."
+      },
+      {
+        "label": "Onaylamak",
+        "words": [
+          "approve",
+          "endorse",
+          "OK",
+          "sanction",
+          "commend"
+        ],
+        "note": "Davranışı doğru bulup izin vermek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "admonish someone for …",
+        "translation": "birini … yüzünden azarlamak"
+      },
+      {
+        "phrase": "admonish someone to do something",
+        "translation": "birine … yapmasını öğütlemek"
+      },
+      {
+        "phrase": "gently / sternly admonish",
+        "translation": "nazikçe / sertçe uyarmak"
+      },
+      {
+        "phrase": "be admonished for being late",
+        "translation": "geç kaldığı için uyarılmak"
+      },
+      {
+        "phrase": "admonish a child / student",
+        "translation": "çocuğu / öğrenciyi uyarmak"
+      },
+      {
+        "phrase": "admonish against …",
+        "translation": "… konusunda uyarmak"
+      },
+      {
+        "phrase": "a stern admonition",
+        "translation": "sert bir ikaz"
+      },
+      {
+        "phrase": "admonish others to be careful",
+        "translation": "başkalarını dikkatli olmaya çağırmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "His mother admonished him for shouting.",
+        "translation": "Annesi bağırdığı için onu uyardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We were admonished for arriving late.",
+        "translation": "Geç geldiğimiz için uyarıldık.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She admonished [=urged] them to keep trying.",
+        "translation": "Onları denemeye devam etmeleri için teşvik etti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They admonished [=encouraged] her to control her spending.",
+        "translation": "Harcamalarını kontrol etmesi için ona öğüt verdiler.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They were admonished to take advantage of the opportunity.",
+        "translation": "Fırsatı değerlendirmeleri konusunda uyarıldılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "admonished her for littering",
+        "translation": "çöp attığı için onu uyardı",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "my physician is always admonishing me to eat more healthy foods",
+        "translation": "doktorum bana hep daha sağlıklı yememi öğütlüyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "The old count began irresolutely to admonish Nicholas and beg him to abandon his purpose.",
+        "translation": "Yaşlı kont kararsızca Nikolay'a öğüt vermeye ve niyetinden vazgeçmesi için yalvarmaya başladı.",
+        "source": "Leo Tolstoy · War and Peace",
+        "url": "https://www.gutenberg.org/ebooks/2600"
+      },
+      {
+        "quote": "Be all this as it may, his voice was now often heard hailing the three mast-heads and admonishing them to keep a bright look-out, and not omit reporting even a porpoise.",
+        "translation": "Ne olursa olsun, sesi artık sık sık üç direk tepesine sesleniyor, dikkatli gözetlemelerini ve bir yunus balığını bile bildirmeyi unutmamalarını tembihliyordu.",
+        "source": "Herman Melville · Moby Dick; Or, The Whale",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I was admonished and told to go back inside",
+        "translation": "Azarlandım ve içeri dönmem söylendi.",
+        "source": "Alt-J · Get Better · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "I'd rather admonish you on this record than impress with perceptions of a designer shoe",
+        "translation": "Bu plakta sana marka ayakkabı görüntüsüyle etkilemek yerine nasihat vermeyi tercih ederim.",
+        "source": "J. Cole · Man Up Above · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

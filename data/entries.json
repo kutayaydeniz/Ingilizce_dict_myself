@@ -888,7 +888,7 @@
         "source": "Black Pumas · Confines · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg bakımdayken doğrulanamadığı için henüz eklenmedi.",
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı.",
     "literature": [
       {
         "quote": "We have had such incessant rains almost since October began, that we have been nearly confined to the house for days together.",
@@ -1050,7 +1050,7 @@
         "source": "Merriam-Webster Learner's Dictionary"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı.",
     "lyrics": [
       {
         "quote": "You've expressed explicitly your contempt for matrimony",
@@ -1214,7 +1214,7 @@
         "source": "Merriam-Webster Thesaurus"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı.",
     "lyrics": [
       {
         "quote": "Your eyebrows down in contemplation",
@@ -1377,7 +1377,7 @@
         "source": "Merriam-Webster Thesaurus"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı.",
     "lyrics": [
       {
         "quote": "Tell me, love is endless, don't be so pretentious",
@@ -1559,7 +1559,7 @@
         "source": "Merriam-Webster Thesaurus"
       }
     ],
-    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntı, Project Gutenberg'e bu ortamdan erişilemediği için henüz eklenmedi.",
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı.",
     "lyrics": [
       {
         "quote": "And spend obscene amounts",
@@ -1596,5 +1596,1506 @@
         "url": "https://www.gutenberg.org/ebooks/543"
       }
     ]
+  },
+  "relentless": {
+    "kind": "adjective",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/rɪˈlentləs/",
+    "translation": "amansız, durmak bilmeyen, acımasız; hiç gevşemeyen",
+    "definition": "1. Continuing without becoming weaker, less severe, etc. 2. Remaining strict or determined.",
+    "grammar": "more relentless / most relentless · relent (yumuşamak, gevşemek) fiilinin olumsuzu: hiç gevşemeyen",
+    "forms": [
+      {
+        "word": "relentlessly",
+        "kind": "zarf",
+        "translation": "amansızca, durmaksızın",
+        "example": {
+          "quote": "She is relentlessly optimistic.",
+          "translation": "Durmak bilmez bir iyimserliği var.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "relent",
+        "kind": "fiil",
+        "ipa": "/rɪˈlent/",
+        "translation": "yumuşamak, gevşemek, sonunda razı olmak",
+        "example": {
+          "quote": "They had refused to pay and relented only after being threatened with a lawsuit.",
+          "translation": "Ödemeyi reddetmişlerdi, ancak dava tehdidi gelince yumuşadılar.",
+          "source": "Merriam-Webster Learner's Dictionary (relent)"
+        }
+      },
+      {
+        "word": "unrelenting",
+        "kind": "sıfat",
+        "translation": "aralıksız, hiç dinmeyen (relentless ile aynı anlamda)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Kararlı, pes etmeyen",
+        "words": [
+          "determined",
+          "dogged",
+          "unflinching",
+          "unyielding",
+          "unrelenting",
+          "tenacious",
+          "persistent"
+        ],
+        "note": "Webster'ın ana eş anlamlıları determined, dogged, unyielding ve unrelenting'dir. dogged ve tenacious olumlu bir azmi, relentless ise hiç durmayan, bazen bunaltan bir ısrarı anlatır."
+      },
+      {
+        "label": "Acımasız, merhametsiz",
+        "words": [
+          "implacable",
+          "merciless",
+          "ruthless",
+          "unforgiving",
+          "grim"
+        ],
+        "note": "Düşman, takip ya da baskı için: implacable yatıştırılamaz, ruthless ve merciless acımasız demektir."
+      },
+      {
+        "label": "İnatçı (ilgili)",
+        "words": [
+          "stubborn",
+          "obdurate",
+          "headstrong",
+          "pigheaded"
+        ],
+        "note": "Webster bunları ilgili kelimeler olarak verir; relentless kadar \"durmadan devam etmek\" anlamı taşımazlar, daha çok fikrinden dönmemeyi anlatırlar."
+      }
+    ],
+    "antonyms": [
+      "yielding",
+      "weak",
+      "pliant",
+      "slackening"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Gevşeyen, boyun eğen",
+        "words": [
+          "yielding",
+          "slackening",
+          "softening",
+          "pliant"
+        ],
+        "note": "Webster'ın yakın zıtları: zamanla gevşeyen, yumuşayan, kolayca boyun eğen."
+      },
+      {
+        "label": "Zayıf, iradesiz",
+        "words": [
+          "weak",
+          "spineless",
+          "slack"
+        ],
+        "note": "Kararlılığı ve gücü olmayan anlamında."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "relentless pursuit (of something)",
+        "translation": "amansız takip; bir şeyin peşini hiç bırakmamak"
+      },
+      {
+        "phrase": "relentless pressure",
+        "translation": "aralıksız baskı"
+      },
+      {
+        "phrase": "relentless attack / campaign",
+        "translation": "amansız saldırı / kampanya"
+      },
+      {
+        "phrase": "relentless optimism",
+        "translation": "tükenmeyen iyimserlik"
+      },
+      {
+        "phrase": "relentless heat / rain / winds",
+        "translation": "dinmek bilmeyen sıcak / yağmur / rüzgâr"
+      },
+      {
+        "phrase": "be relentless in (doing) something",
+        "translation": "bir şeyde hiç gevşememek"
+      },
+      {
+        "phrase": "a relentless opponent of …",
+        "translation": "…in amansız karşıtı"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Her relentless optimism held the team together.",
+        "translation": "Tükenmek bilmeyen iyimserliği takımı bir arada tuttu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The hunter was relentless in pursuit of his prey.",
+        "translation": "Avcı avının peşinde amansızdı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He is a relentless opponent of deregulation.",
+        "translation": "Serbestleştirmenin amansız bir karşıtıdır.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A hunter relentlessly pursuing his prey.",
+        "translation": "Avının peşini hiç bırakmadan izleyen bir avcı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The team's offense was relentless in trying to score a touchdown.",
+        "translation": "Takımın hücumu sayı bulmak için hiç gevşemedi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "‘What can it mean, this relentless persecution?’",
+        "translation": "\"Ne anlama gelebilir bu amansız takip?\"",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes (The Five Orange Pips)",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      },
+      {
+        "quote": "He was relentless in worrying him about his soul’s concerns, and about ruling his children rigidly.",
+        "translation": "Onu ruhunun selameti ve çocuklarını sıkı yönetmesi konusunda durmadan sıkıştırıyordu.",
+        "source": "Emily Brontë · Wuthering Heights",
+        "url": "https://www.gutenberg.org/ebooks/768"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Your love is relentless",
+        "translation": "Sevgin hiç vazgeçmiyor.",
+        "source": "Hillsong UNITED · Relentless · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Oh-ooh, we're young and relentless",
+        "translation": "Oh-ooh, gencimiz ve durdurulamayız.",
+        "source": "Against The Current · Young & Relentless · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "spurn": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/spɜːn/ · ABD /spɝn/",
+    "translation": "hor görerek reddetmek, tepmek, yüz vermemek",
+    "definition": "To refuse to accept (someone or something that you do not think deserves your respect, attention, affection, etc.). (literary)",
+    "grammar": "nesne alır · spurns, spurned, spurning · edebî/resmî bir kelimedir; günlük dilde reject ya da turn down denir",
+    "forms": [
+      {
+        "word": "spurned",
+        "kind": "sıfat",
+        "translation": "reddedilmiş, yüz bulamamış (özellikle sevgi)",
+        "example": {
+          "quote": "a spurned lover",
+          "translation": "reddedilmiş âşık",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "spurn",
+        "kind": "isim · eski/nadir",
+        "translation": "hor görerek reddediş (Webster: repudiation, rebuff anlamında)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Reddetmek",
+        "words": [
+          "reject",
+          "refuse",
+          "decline",
+          "turn down",
+          "pass up",
+          "repudiate"
+        ],
+        "note": "Webster'ın ana eş anlamlıları. decline ve turn down kibar bir reddi anlatır; spurn ise reddin küçümseyerek, gururla yapıldığını vurgular."
+      },
+      {
+        "label": "Küçümseyip itmek",
+        "words": [
+          "scorn",
+          "disdain",
+          "rebuff",
+          "snub",
+          "blow off"
+        ],
+        "note": "spurn'e en yakın duygu tonu bunlardadır: scorn ve disdain küçümsemeyi, rebuff ve snub ise birini soğuk biçimde geri çevirmeyi anlatır."
+      },
+      {
+        "label": "Vazgeçmek, tanımamak (ilgili)",
+        "words": [
+          "renounce",
+          "abjure",
+          "forswear"
+        ],
+        "note": "Bir inançtan ya da haktan resmî olarak vazgeçmek; spurn kadar duygusal değildir."
+      }
+    ],
+    "antonyms": [
+      "accept",
+      "embrace",
+      "welcome",
+      "approve"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kabul etmek",
+        "words": [
+          "accept",
+          "agree to",
+          "approve"
+        ],
+        "note": "Webster'ın doğrudan zıtları."
+      },
+      {
+        "label": "Kucaklamak, sıcak karşılamak",
+        "words": [
+          "embrace",
+          "welcome",
+          "adopt"
+        ],
+        "note": "Bir teklifi ya da kişiyi isteyerek, sevinerek kabul etmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "spurn an offer / a proposal",
+        "translation": "bir teklifi hor görerek reddetmek"
+      },
+      {
+        "phrase": "spurn someone’s advances",
+        "translation": "birinin yakınlaşma çabalarını geri çevirmek"
+      },
+      {
+        "phrase": "a spurned lover",
+        "translation": "reddedilmiş âşık"
+      },
+      {
+        "phrase": "feel spurned",
+        "translation": "reddedilmiş, itilmiş hissetmek"
+      },
+      {
+        "phrase": "spurn all offers of help",
+        "translation": "her türlü yardım teklifini geri çevirmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She spurned their offer.",
+        "translation": "Onların teklifini hor görerek geri çevirdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a spurned lover",
+        "translation": "reddedilmiş âşık",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Fiercely independent, the elderly couple spurned all offers of financial help.",
+        "translation": "Bağımsızlıklarına çok düşkün yaşlı çift, her türlü maddi yardım teklifini geri çevirdi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "What a triumph for him, as she often thought, could he know that the proposals which she had proudly spurned only four months ago would now have been gladly and gratefully received!",
+        "translation": "Sık sık düşündüğü gibi, daha dört ay önce gururla reddettiği evlilik teklifinin şimdi sevinçle ve minnetle kabul edileceğini bilse, onun için ne büyük bir zafer olurdu!",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      {
+        "quote": "… nothing could soften in my recollection the spasm of agony which clutched my heart when Mrs. Reed spurned my wild supplication for pardon, and locked me a second time in the dark and haunted chamber.",
+        "translation": "… Mrs. Reed affetmesi için ettiğim çılgınca yalvarışı hor görüp beni ikinci kez o karanlık, perili odaya kilitlediğinde yüreğimi saran acı kasılmasını hiçbir şey hatıramda yumuşatamazdı.",
+        "source": "Charlotte Brontë · Jane Eyre",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "What a lot of fleeting matters you have spurned",
+        "translation": "Ne çok gelip geçici şeyi elinin tersiyle ittin.",
+        "source": "Grateful Dead · St. Stephen · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "I'm not spurned and forgotten 'cause I only go for gold",
+        "translation": "Reddedilip unutulmuş değilim, çünkü ben hep altına oynarım.",
+        "source": "Sigrid · Fake Friends · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "divest": {
+    "kind": "verb",
+    "unit": "Para ve ekonomi",
+    "ipa": "/daɪˈvest/ · /dɪˈvest/ · ABD /daɪˈvɛst/",
+    "translation": "(varlık, hisse) elden çıkarmak, satmak; birini bir şeyden yoksun bırakmak; (kendini bir şeyden) kurtarmak",
+    "definition": "1. (finance) To sell (something valuable, such as property or stocks). 2. divest of: to take (something) away from (someone or something else); to sell or give away (possessions, money, etc.); to remove (clothing, equipment, etc.) from your body.",
+    "grammar": "nesne alır · divests, divested, divesting · divest someone of something · divest yourself of something · çoğunlukla edilgen: be divested of",
+    "forms": [
+      {
+        "word": "divestment",
+        "kind": "isim",
+        "ipa": "/daɪˈvestmənt/",
+        "translation": "(varlık, yatırım) elden çıkarma, satış; yatırımı geri çekme",
+        "example": {
+          "quote": "the divestment of assets",
+          "translation": "varlıkların elden çıkarılması",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "divest from",
+        "kind": "kalıp",
+        "translation": "(bir sektörden, şirketten) yatırımı çekmek — özellikle protesto amaçlı"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Elinden almak, yoksun bırakmak",
+        "words": [
+          "deprive",
+          "strip",
+          "dispossess",
+          "bereave"
+        ],
+        "note": "Webster: he was divested of the boxing title. strip of daha günlük, deprive of daha genel kullanılır. divest resmî bir tondadır."
+      },
+      {
+        "label": "Kurtarmak, yükten arındırmak",
+        "words": [
+          "rid",
+          "free",
+          "relieve",
+          "unburden",
+          "disencumber"
+        ],
+        "note": "divest yourself of something kalıbında: bir sorumluluktan, fikirden ya da eşyadan kendini kurtarmak."
+      },
+      {
+        "label": "Satmak, elden çıkarmak (finans)",
+        "words": [
+          "sell off",
+          "dispose of",
+          "offload",
+          "liquidate"
+        ],
+        "note": "Şirket dilinde divest, bir birimi ya da hisseyi satmak demektir. sell off ve offload daha gündelik karşılıklarıdır."
+      }
+    ],
+    "antonyms": [
+      "burden",
+      "encumber",
+      "saddle",
+      "invest"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yük bindirmek",
+        "words": [
+          "burden",
+          "encumber",
+          "saddle"
+        ],
+        "note": "Webster'ın doğrudan zıtları: birine yük, sorumluluk yüklemek."
+      },
+      {
+        "label": "Yatırım yapmak, edinmek",
+        "words": [
+          "invest",
+          "acquire",
+          "buy"
+        ],
+        "note": "Finans anlamında zıttı: bir varlığı satın almak, yatırım yapmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "divest assets / holdings / stores",
+        "translation": "varlıkları / hisseleri / mağazaları elden çıkarmak"
+      },
+      {
+        "phrase": "divest yourself of something",
+        "translation": "kendini bir şeyden kurtarmak, bir şeyi elden çıkarmak"
+      },
+      {
+        "phrase": "be divested of power / a title",
+        "translation": "gücünden / unvanından edilmek"
+      },
+      {
+        "phrase": "divest from fossil fuels",
+        "translation": "fosil yakıtlardan yatırımı çekmek"
+      },
+      {
+        "phrase": "divest himself of his coat",
+        "translation": "paltosunu çıkarmak (resmî/şakacı)"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The company is divesting 8 of its 20 stores.",
+        "translation": "Şirket 20 mağazasından 8'ini elden çıkarıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We may have to divest assets to raise capital.",
+        "translation": "Sermaye toplamak için varlık satmak zorunda kalabiliriz.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was divested of his title.",
+        "translation": "Unvanı elinden alındı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She divested herself of most of her possessions.",
+        "translation": "Eşyalarının çoğunu elden çıkardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He divested himself of his coat.",
+        "translation": "Paltosunu çıkardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The former CEO has divested himself of most of his responsibilities but will continue to work with the company as a consultant.",
+        "translation": "Eski CEO sorumluluklarının çoğunu bıraktı ama şirketle danışman olarak çalışmaya devam edecek.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "It had come on there, I dare say, a hundred times before, but I could not divest myself of an idea that it MIGHT lead to some result now.",
+        "translation": "Dava orada belki yüz kez görülmüştü, ama bu sefer bir sonuca VARABİLECEĞİ düşüncesinden kendimi kurtaramıyordum.",
+        "source": "Charles Dickens · Bleak House",
+        "url": "https://www.gutenberg.org/ebooks/1023"
+      },
+      {
+        "quote": "Dr. Sprague, … divested his large heavy face of all expression, and looked at his wine-glass while Lydgate was speaking.",
+        "translation": "Dr. Sprague … iri, ağır yüzünü her türlü ifadeden arındırdı ve Lydgate konuşurken şarap kadehine baktı.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "So my burden I began to divest",
+        "translation": "Ben de yükümden kurtulmaya başladım.",
+        "source": "The Decemberists · The Rake’s Song · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "hurdle": {
+    "kind": "noun",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/ˈhɜːdl/ · ABD /ˈhɝdl̟/",
+    "translation": "engel, zorluk; (atletizm) engel; fiil olarak: üzerinden atlamak, aşmak",
+    "definition": "1. One of a series of barriers to be jumped over in a race; hurdles: a race in which runners must jump over hurdles. 2. Something that makes an achievement difficult.",
+    "grammar": "sayılabilir isim · hurdles · the hurdles (yarış) tekil fiil alır: The hurdles is his best event. · fiil: hurdle something (nesne alır)",
+    "forms": [
+      {
+        "word": "hurdle",
+        "kind": "fiil",
+        "translation": "üzerinden atlamak; bir zorluğu aşmak",
+        "example": {
+          "quote": "The horse hurdled the fence.",
+          "translation": "At çitin üzerinden atladı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "hurdler",
+        "kind": "isim",
+        "ipa": "/ˈhɜːdlə/ · ABD /ˈhɝdl̟ɚ/",
+        "translation": "engelli koşu atleti"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Engel",
+        "words": [
+          "obstacle",
+          "barrier",
+          "impediment",
+          "hindrance",
+          "obstruction",
+          "stumbling block"
+        ],
+        "note": "Webster'ın ana eş anlamlıları. obstacle en genel karşılıktır; hurdle ise aşılması gereken, bir sonraki aşamaya geçmeden önce karşına çıkan engel imgesini taşır (atletizmden)."
+      },
+      {
+        "label": "Zorluk, pürüz",
+        "words": [
+          "difficulty",
+          "snag",
+          "hitch",
+          "catch",
+          "drawback"
+        ],
+        "note": "snag ve hitch beklenmedik küçük pürüzlerdir. hurdle daha belirgin, aşılması gereken bir basamaktır."
+      },
+      {
+        "label": "Kısıtlama (ilgili)",
+        "words": [
+          "handicap",
+          "constraint",
+          "restraint",
+          "curb"
+        ],
+        "note": "İlerlemeyi yavaşlatan sınırlamalar; hurdle'dan farkı sürekli olmalarıdır."
+      }
+    ],
+    "antonyms": [
+      "incentive",
+      "impetus",
+      "boost",
+      "help"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İtici güç",
+        "words": [
+          "incentive",
+          "impetus",
+          "spur",
+          "stimulus",
+          "catalyst"
+        ],
+        "note": "Webster'ın yakın zıtları: ilerlemeyi engellemek yerine hızlandıran şeyler."
+      },
+      {
+        "label": "Yardım, avantaj",
+        "words": [
+          "help",
+          "aid",
+          "boost",
+          "advantage"
+        ],
+        "note": "İlerlemeyi kolaylaştıran destek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "overcome / clear / get over a hurdle",
+        "translation": "bir engeli aşmak"
+      },
+      {
+        "phrase": "face a hurdle",
+        "translation": "bir engelle karşılaşmak"
+      },
+      {
+        "phrase": "the first / last / final hurdle",
+        "translation": "ilk / son engel"
+      },
+      {
+        "phrase": "a major / big / significant hurdle",
+        "translation": "büyük bir engel"
+      },
+      {
+        "phrase": "financial / legal / bureaucratic hurdles",
+        "translation": "maddi / hukuki / bürokratik engeller"
+      },
+      {
+        "phrase": "fall at the first hurdle",
+        "translation": "daha ilk engelde takılmak (İng.)"
+      },
+      {
+        "phrase": "the 110-meter hurdles",
+        "translation": "110 metre engelli koşu"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The company faces severe financial hurdles this year.",
+        "translation": "Şirket bu yıl ciddi maddi engellerle karşı karşıya.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She overcame many hurdles on her way to earning a college diploma.",
+        "translation": "Üniversite diplomasını alma yolunda birçok engeli aştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He won a medal in the high hurdles.",
+        "translation": "Yüksek engelli koşuda madalya kazandı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She hurdled many obstacles on her way to earning a college diploma.",
+        "translation": "Üniversite diplomasını alma yolunda birçok engeli aştı (fiil olarak).",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the many hurdles he had to overcome on the road to success",
+        "translation": "başarıya giden yolda aşmak zorunda kaldığı birçok engel",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "The dry winter wind still blew, but a screen of thatched hurdles erected in the eye of the blast kept its force away from her.",
+        "translation": "Kuru kış rüzgârı hâlâ esiyordu, ama rüzgârın tam önüne dikilmiş samanla örtülü çit panolarından bir siper onun gücünü ondan uzak tutuyordu.",
+        "source": "Thomas Hardy · Tess of the d’Urbervilles",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      },
+      {
+        "quote": "Joseph Poorgrass retired a few steps behind a hurdle.",
+        "translation": "Joseph Poorgrass birkaç adım geri çekilip bir çit panosunun arkasına geçti.",
+        "source": "Thomas Hardy · Far from the Madding Crowd",
+        "url": "https://www.gutenberg.org/ebooks/27"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I keep jumping over hurdles, hurdles",
+        "translation": "Engellerin üstünden atlayıp duruyorum, engellerin.",
+        "source": "Mr. Probz · Hurdles · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı. Not: Hardy alıntılarındaki hurdle, kelimenin eski köy anlamıdır: dallardan örülmüş, taşınabilir çit panosu. Engelli koşudaki \"engel\" ve mecaz \"engel\" anlamı buradan gelir."
+  },
+  "thrift": {
+    "kind": "noun",
+    "unit": "Para ve ekonomi",
+    "ipa": "/θrɪft/",
+    "translation": "tutumluluk, idareli harcama; (ABD) tasarruf kurumu",
+    "definition": "1. (old-fashioned) Careful use of money so that it is not wasted. 2. (US) A business like a bank that is used for saving money; a savings bank or a savings and loan association.",
+    "grammar": "sayılamaz isim (tutumluluk anlamında) · banka anlamında sayılabilir: thrifts",
+    "forms": [
+      {
+        "word": "thrifty",
+        "kind": "sıfat",
+        "ipa": "/ˈθrɪfti/",
+        "translation": "tutumlu, idareli",
+        "example": {
+          "quote": "She has thrifty habits.",
+          "translation": "Tutumlu alışkanlıkları var.",
+          "source": "Merriam-Webster Learner's Dictionary (thrifty)"
+        }
+      },
+      {
+        "word": "thrift shop / thrift store",
+        "kind": "isim · ABD",
+        "translation": "ikinci el eşya (özellikle kıyafet) dükkânı; İngiltere'de charity shop"
+      },
+      {
+        "word": "thrifting",
+        "kind": "isim · gündelik",
+        "translation": "ikinci el dükkânlarında alışveriş yapma"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Tutumluluk",
+        "words": [
+          "frugality",
+          "economy",
+          "husbandry",
+          "providence",
+          "prudence"
+        ],
+        "note": "Webster'ın ana eş anlamlıları. frugality ve thrift olumludur: gereksiz harcamamak. economy daha nötrdür, husbandry ise kaynakları özenle yönetmektir."
+      },
+      {
+        "label": "Cimrilik (olumsuz ton)",
+        "words": [
+          "parsimony",
+          "penny-pinching",
+          "stinginess",
+          "miserliness"
+        ],
+        "note": "thrift olumlu bir erdemdir. Bu kelimeler ise tutumluluğun aşırısını, cimriliği anlatır."
+      },
+      {
+        "label": "Kemer sıkma (ilgili)",
+        "words": [
+          "belt-tightening",
+          "austerity",
+          "saving",
+          "conservation"
+        ],
+        "note": "belt-tightening ve austerity zor zamanlarda zorunlu tutumluluk için kullanılır."
+      }
+    ],
+    "antonyms": [
+      "extravagance",
+      "wastefulness",
+      "prodigality",
+      "lavishness"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Savurganlık",
+        "words": [
+          "extravagance",
+          "wastefulness",
+          "prodigality",
+          "squandering",
+          "improvidence"
+        ],
+        "note": "Webster'ın zıtları: parayı düşünmeden harcamak."
+      },
+      {
+        "label": "Bolluk, şatafat",
+        "words": [
+          "lavishness",
+          "luxury"
+        ],
+        "note": "Gösterişli, cömert harcama."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "hard work and thrift",
+        "translation": "çok çalışma ve tutumluluk"
+      },
+      {
+        "phrase": "the value / virtue of thrift",
+        "translation": "tutumluluğun değeri / erdemi"
+      },
+      {
+        "phrase": "encourage thrift",
+        "translation": "tutumluluğu teşvik etmek"
+      },
+      {
+        "phrase": "a thrift shop / store",
+        "translation": "ikinci el dükkânı"
+      },
+      {
+        "phrase": "thrift institutions",
+        "translation": "(ABD) tasarruf kurumları"
+      },
+      {
+        "phrase": "go thrift shopping",
+        "translation": "ikinci el alışverişine çıkmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Through hard work and thrift they sent all of their children to college.",
+        "translation": "Çok çalışarak ve tutumlu davranarak bütün çocuklarını üniversiteye gönderdiler.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Through hard work and thrift our father was able to raise the money to put all four of us through college.",
+        "translation": "Babamız çok çalışarak ve tutumlu yaşayarak dördümüzü de üniversitede okutacak parayı biriktirebildi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "The rich would have spoken on the value of thrift, and the idle grown eloquent over the dignity of labour.",
+        "translation": "Zenginler tutumluluğun değeri üzerine konuşur, aylaklar da emeğin onuru hakkında belagat yarıştırırdı.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "… the lightest echo of their united home, directed by herself with such a wise and elegant thrift that it was more abundant than any waste, was music to her.",
+        "translation": "… kendisinin öyle akıllıca ve zarif bir tutumlulukla yönettiği ortak yuvalarının en hafif yankısı bile, her savurganlıktan daha bereketli, onun için müzik gibiydi.",
+        "source": "Charles Dickens · A Tale of Two Cities",
+        "url": "https://www.gutenberg.org/ebooks/98"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Hey, Macklemore, can we go thrift shopping?",
+        "translation": "Hey Macklemore, ikinci el alışverişine gidelim mi?",
+        "source": "Macklemore & Ryan Lewis · Thrift Shop · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "indulge": {
+    "kind": "verb",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/ɪnˈdʌldʒ/",
+    "translation": "(kendini) şımartmak, bir zevke kendini bırakmak; birini şımartmak, her istediğini yapmak; (merak, tutku) doyurmak",
+    "definition": "1. To allow yourself to have or do something as a special pleasure. 2a. To allow (someone) to have or do something even though it may not be proper, healthy, appropriate, etc. 2b. To patiently allow (someone) to do or say something. 3. To do the things that you want to do because of (a feeling, interest, desire, etc.).",
+    "grammar": "indulges, indulged, indulging · indulge (yourself) in something · indulge someone · indulge a passion/curiosity · indulge in: çoğunlukla hoş karşılanmayan bir şeye dalmak",
+    "forms": [
+      {
+        "word": "indulgence",
+        "kind": "isim",
+        "ipa": "/ɪnˈdʌldʒəns/",
+        "translation": "kendini bir zevke bırakma; şımartma, hoşgörü; küçük lüks",
+        "example": {
+          "quote": "Good food is my only indulgence.",
+          "translation": "Güzel yemek benim tek küçük lüksüm.",
+          "source": "Merriam-Webster Learner's Dictionary (indulgence)"
+        }
+      },
+      {
+        "word": "indulgent",
+        "kind": "sıfat",
+        "ipa": "/ɪnˈdʌldʒənt/",
+        "translation": "hoşgörülü, şımartan (ebeveyn vb.)",
+        "example": {
+          "quote": "These children are being spoiled by overly indulgent parents.",
+          "translation": "Bu çocuklar fazla hoşgörülü anne babaları tarafından şımartılıyor.",
+          "source": "Merriam-Webster Learner's Dictionary (indulgent)"
+        }
+      },
+      {
+        "word": "self-indulgent",
+        "kind": "sıfat",
+        "translation": "kendi zevkine düşkün, kendini kayıran (olumsuz)"
+      },
+      {
+        "word": "overindulge",
+        "kind": "fiil",
+        "translation": "aşırıya kaçmak (yemek, içki vb.)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Şımartmak",
+        "words": [
+          "pamper",
+          "spoil",
+          "coddle",
+          "cosset",
+          "mollycoddle",
+          "baby"
+        ],
+        "note": "Webster'ın 3. anlam eş anlamlıları. spoil en olumsuzudur (çocuğu şımartıp bozmak). pamper ve cosset özenle, rahatlatarak şımartmaktır."
+      },
+      {
+        "label": "İsteğine uymak",
+        "words": [
+          "humor",
+          "gratify",
+          "cater to",
+          "satisfy"
+        ],
+        "note": "Birinin isteğini ya da bir arzuyu karşılamak: indulge someone's whims = humor someone."
+      },
+      {
+        "label": "Kendini bırakmak",
+        "words": [
+          "revel",
+          "wallow",
+          "luxuriate",
+          "bask",
+          "give in to"
+        ],
+        "note": "indulge in ile yakın: bir zevkin ya da duygunun içine gömülmek. wallow (in self-pity) olumsuz bir tondadır."
+      }
+    ],
+    "antonyms": [
+      "deny",
+      "restrain",
+      "abstain",
+      "discipline"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kendini tutmak",
+        "words": [
+          "deny yourself",
+          "abstain from",
+          "refrain from",
+          "forgo",
+          "eschew"
+        ],
+        "note": "Webster'ın zıttı deny ve yakın zıtları: bir zevkten uzak durmak."
+      },
+      {
+        "label": "Dizginlemek",
+        "words": [
+          "restrain",
+          "curb",
+          "check",
+          "discipline",
+          "control"
+        ],
+        "note": "Birinin ya da bir isteğin önüne set çekmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "indulge in something",
+        "translation": "kendini bir şeye bırakmak; (olumsuz) bir şeye dalmak"
+      },
+      {
+        "phrase": "indulge yourself",
+        "translation": "kendini şımartmak"
+      },
+      {
+        "phrase": "indulge a passion / curiosity / whim",
+        "translation": "bir tutkuyu / merakı / hevesi tatmin etmek"
+      },
+      {
+        "phrase": "indulge in speculation / gossip / nostalgia",
+        "translation": "tahminlere / dedikoduya / nostaljiye dalmak"
+      },
+      {
+        "phrase": "Indulge me (for a moment).",
+        "translation": "Bir dakika bana müsaade edin / sabredin."
+      },
+      {
+        "phrase": "indulge your children / grandchildren",
+        "translation": "çocuklarını / torunlarını şımartmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "It's my birthday. I'm going to indulge myself and eat whatever I want to eat.",
+        "translation": "Bugün doğum günüm. Kendimi şımartıp canım ne istiyorsa yiyeceğim.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "For our anniversary, we indulged in an expensive dinner.",
+        "translation": "Yıl dönümümüz için kendimize pahalı bir akşam yemeği ısmarladık.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They always indulged their grandchildren's whims.",
+        "translation": "Torunlarının her hevesine hep boyun eğdiler.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Please indulge me while I review the topics we covered yesterday.",
+        "translation": "Dün işlediğimiz konuları tekrar ederken lütfen bana biraz sabredin.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She bought a house with a big yard so that she could indulge her passion for gardening.",
+        "translation": "Bahçecilik tutkusunu doyurabilmek için büyük bahçeli bir ev aldı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Both candidates have promised not to indulge in further personal attacks for the remainder of the campaign.",
+        "translation": "İki aday da kampanyanın geri kalanında yeni kişisel saldırılara girişmeyeceğine söz verdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "She saw that he wanted to engage her on the old subject of his grievances, and she was in no humour to indulge him.",
+        "translation": "Onun kendisini eski şikâyetleri konusuna çekmek istediğini gördü, ama ona bu konuda yüz verecek havada değildi.",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      {
+        "quote": "She had been indulged from her birth, but was not absolutely spoilt.",
+        "translation": "Doğduğundan beri her istediği yapılmıştı, ama büsbütün şımarık değildi.",
+        "source": "Charlotte Brontë · Jane Eyre",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I know that it's wrong but I wanna indulge in you",
+        "translation": "Biliyorum yanlış, ama kendimi sana bırakmak istiyorum.",
+        "source": "JONES · Indulge · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "content": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/kənˈtent/ · ABD /kənˈtɛnt/",
+    "translation": "halinden memnun, yetinen, hoşnut",
+    "definition": "Pleased and satisfied; not needing more.",
+    "grammar": "çoğunlukla isimden önce değil, fiilden sonra gelir: be content with something · be content to do something · not content with/to … · vurgu sonda: con-TENT. İsim \"içerik\" ise vurgu başta: CON-tent.",
+    "forms": [
+      {
+        "word": "content",
+        "kind": "isim · içerik",
+        "ipa": "/ˈkɒntent/ · ABD /ˈkɑːnˌtɛnt/",
+        "translation": "içerik; (çoğul contents) bir şeyin içindekiler; (oran) miktar — vurgu baştadır",
+        "example": {
+          "quote": "The children aren't allowed to watch movies with violent content.",
+          "translation": "Çocukların şiddet içeren filmler izlemesine izin verilmiyor.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "content yourself with",
+        "kind": "fiil kalıbı · resmî",
+        "translation": "(istediğinden azıyla) yetinmek",
+        "example": {
+          "quote": "The rainy weather spoiled our plans for the beach, so we had to content ourselves with a relaxing day at home.",
+          "translation": "Yağmur plaj planımızı bozdu, biz de evde dinlendirici bir günle yetinmek zorunda kaldık.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "contented",
+        "kind": "sıfat",
+        "ipa": "/kənˈtentɪd/",
+        "translation": "memnun, mutlu (isimden önce de gelebilir: a contented smile)"
+      },
+      {
+        "word": "contentment",
+        "kind": "isim",
+        "ipa": "/kənˈtentmənt/",
+        "translation": "hoşnutluk, iç huzuru"
+      },
+      {
+        "word": "to your heart's content",
+        "kind": "deyim",
+        "translation": "doya doya, canının istediği kadar"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Memnun, hoşnut",
+        "words": [
+          "satisfied",
+          "contented",
+          "pleased",
+          "happy",
+          "gratified"
+        ],
+        "note": "Webster'ın ana eş anlamlıları. content, daha fazlasını istemeden yetinmeyi vurgular. satisfied bir beklentinin karşılandığını, pleased sevinci anlatır."
+      },
+      {
+        "label": "Yatışmış (ilgili)",
+        "words": [
+          "appeased",
+          "mollified",
+          "placated",
+          "pacified"
+        ],
+        "note": "Öfkesi ya da isteği giderilerek sakinleştirilmiş kişi."
+      },
+      {
+        "label": "Çok mutlu (daha güçlü)",
+        "words": [
+          "delighted",
+          "glad",
+          "joyful",
+          "elated",
+          "overjoyed"
+        ],
+        "note": "content sakin bir memnuniyettir. Bu kelimeler ise coşkulu bir mutluluğu anlatır."
+      }
+    ],
+    "antonyms": [
+      "discontent",
+      "dissatisfied",
+      "displeased",
+      "unhappy"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Memnuniyetsiz",
+        "words": [
+          "discontent",
+          "discontented",
+          "dissatisfied",
+          "displeased",
+          "malcontent"
+        ],
+        "note": "Webster'ın doğrudan zıtları."
+      },
+      {
+        "label": "Huzursuz, kırgın",
+        "words": [
+          "disgruntled",
+          "disaffected",
+          "unhappy"
+        ],
+        "note": "disgruntled içerlemiş, homurdanan kişiyi anlatır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "be content with something",
+        "translation": "bir şeyle yetinmek"
+      },
+      {
+        "phrase": "be content to do something",
+        "translation": "bir şey yapmakla yetinmek, buna razı olmak"
+      },
+      {
+        "phrase": "not content with / to …",
+        "translation": "…la yetinmeyip"
+      },
+      {
+        "phrase": "perfectly / quite content",
+        "translation": "gayet memnun"
+      },
+      {
+        "phrase": "content yourself with something",
+        "translation": "bir şeyle yetinmek"
+      },
+      {
+        "phrase": "to your heart's content",
+        "translation": "doya doya"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The baby looks content in her crib.",
+        "translation": "Bebek beşiğinde halinden memnun görünüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A fancy hotel is not necessary; I'd be content with a warm meal and a clean place to sleep.",
+        "translation": "Lüks bir otel şart değil; sıcak bir yemek ve uyuyacak temiz bir yerle yetinirim.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "No, I don't want to play. I'm content to watch.",
+        "translation": "Hayır, oynamak istemiyorum. İzlemek bana yeter.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Not content to stay at home, she set off to see the world at the age of 16.",
+        "translation": "Evde oturmakla yetinmeyip 16 yaşında dünyayı görmeye çıktı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Are you content with your present salary?",
+        "translation": "Şu anki maaşından memnun musun?",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "But I must be content with a hint.",
+        "translation": "Ama bir imayla yetinmeliyim.",
+        "source": "Herman Melville · Moby Dick",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      },
+      {
+        "quote": "‘Dear boy,’ he answered, ‘I’m quite content to take my chance.’",
+        "translation": "'Sevgili oğlum,' diye cevap verdi, 'şansımı denemeye gayet razıyım.'",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Happiness and contentment",
+        "translation": "Mutluluk ve iç huzuru",
+        "source": "WILLOW · And Contentment · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı. Not: content hem sıfat (con-TENT, memnun) hem isim (CON-tent, içerik) olabilir; ana kayıt Webster'ın content:2 sıfat girdisidir, isim anlamı \"Türetilmiş kelimeler\" kısmında."
+  },
+  "appalled": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/əˈpɔːld/ · ABD /əˈpɑːld/",
+    "translation": "dehşete düşmüş, şoke olmuş, (iğrenip) çok kızmış",
+    "definition": "appall (verb): To cause (someone) to feel fear, shock, or disgust. Often used as (be) appalled.",
+    "grammar": "appall (ABD) / appal (İng.) fiilinin geçmiş ortacı · be appalled at/by something · be appalled that … · be appalled to see/hear …",
+    "forms": [
+      {
+        "word": "appall / appal",
+        "kind": "fiil",
+        "ipa": "/əˈpɔːl/",
+        "translation": "dehşete düşürmek, şoke etmek",
+        "example": {
+          "quote": "The thought of war appalls me.",
+          "translation": "Savaş düşüncesi beni dehşete düşürüyor.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "appalling",
+        "kind": "sıfat",
+        "ipa": "/əˈpɔːlɪŋ/",
+        "translation": "korkunç, berbat, dehşet verici",
+        "example": {
+          "quote": "Your behavior has been appalling.",
+          "translation": "Davranışların berbattı.",
+          "source": "Merriam-Webster Learner's Dictionary (appalling)"
+        }
+      },
+      {
+        "word": "appallingly",
+        "kind": "zarf",
+        "translation": "korkunç derecede"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Şoke olmuş",
+        "words": [
+          "shocked",
+          "horrified",
+          "dismayed",
+          "aghast",
+          "stunned"
+        ],
+        "note": "Webster appalled'ı horrified ve dismayed ile eşler. appalled, şokun yanında ahlaki bir öfke ya da tiksinti de taşır: I was appalled by their behavior."
+      },
+      {
+        "label": "Tiksinmiş, öfkelenmiş",
+        "words": [
+          "disgusted",
+          "revolted",
+          "sickened",
+          "outraged",
+          "scandalized"
+        ],
+        "note": "Webster'ın ilgili kelimeleri. disgusted tiksintiyi, outraged ve scandalized ahlaki öfkeyi öne çıkarır."
+      },
+      {
+        "label": "Korkmuş (ilgili)",
+        "words": [
+          "alarmed",
+          "frightened",
+          "terrified"
+        ],
+        "note": "appal kelimesinin eski anlamı \"korkudan benzi atmak\"tır; edebî metinlerde bu korku tonu belirgindir."
+      }
+    ],
+    "antonyms": [
+      "delighted",
+      "pleased",
+      "reassured",
+      "unmoved"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Memnun",
+        "words": [
+          "delighted",
+          "pleased",
+          "gratified"
+        ],
+        "note": "Webster'ın yakın zıtları."
+      },
+      {
+        "label": "İçi rahatlamış, etkilenmemiş",
+        "words": [
+          "reassured",
+          "comforted",
+          "unmoved",
+          "unfazed"
+        ],
+        "note": "Bir şey karşısında sakin kalan."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "be appalled at / by something",
+        "translation": "bir şey karşısında dehşete düşmek"
+      },
+      {
+        "phrase": "be appalled that …",
+        "translation": "… olmasına şaşırıp öfkelenmek"
+      },
+      {
+        "phrase": "be appalled to see / hear / learn",
+        "translation": "görünce / duyunca / öğrenince dehşete düşmek"
+      },
+      {
+        "phrase": "absolutely / utterly appalled",
+        "translation": "tamamen dehşete düşmüş"
+      },
+      {
+        "phrase": "an appalling accident / appalling behavior",
+        "translation": "korkunç bir kaza / berbat davranış"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She was appalled by their behavior.",
+        "translation": "Davranışları karşısında dehşete düştü.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We were appalled at how long it took for our food to be served.",
+        "translation": "Yemeğimizin bu kadar geç gelmesine çok sinirlendik.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "It appalls me to think of the way those children have been treated.",
+        "translation": "O çocuklara nasıl davranıldığını düşünmek beni dehşete düşürüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Conditions inside the house overrun with cats simply appalled animal control officers.",
+        "translation": "Kedilerin istila ettiği evin içindeki koşullar hayvan kontrol memurlarını resmen dehşete düşürdü.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "It was the whiteness of the whale that above all things appalled me.",
+        "translation": "Beni her şeyden çok dehşete düşüren, balinanın beyazlığıydı.",
+        "source": "Herman Melville · Moby Dick",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      },
+      {
+        "quote": "Her brother, who loved her tenderly, was appalled at this fantastic preference.",
+        "translation": "Onu şefkatle seven ağabeyi, bu akıl almaz tercih karşısında dehşete düştü.",
+        "source": "Emily Brontë · Wuthering Heights",
+        "url": "https://www.gutenberg.org/ebooks/768"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I'm so appalled, Spalding ball",
+        "translation": "Öyle dehşete düştüm ki, Spalding topu gibi.",
+        "source": "Kanye West · So Appalled · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı. Not: kelime \"appaled\" değil, appalled yazılır (çift l). İngiliz İngilizcesinde fiil appal, Amerikan İngilizcesinde appall'dır; ikisinde de appalled."
+  },
+  "impunity": {
+    "kind": "noun",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ɪmˈpjuːnəti/ · ABD /ɪmˈpjuːnət̬i/",
+    "translation": "cezasızlık, ceza görmeme, dokunulmazlık",
+    "definition": "Freedom from punishment, harm, or loss. Usually used in the phrase with impunity.",
+    "grammar": "sayılamaz isim · neredeyse hep with impunity kalıbıyla: do something with impunity = ceza korkusu olmadan, rahatça",
+    "forms": [
+      {
+        "word": "with impunity",
+        "kind": "kalıp",
+        "translation": "hiçbir cezaya çarptırılmadan, elini kolunu sallayarak",
+        "example": {
+          "quote": "The rioters set fires and looted with impunity.",
+          "translation": "İsyancılar hiçbir ceza korkusu olmadan ateş yakıp yağma yaptı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "culture of impunity",
+        "kind": "isim kalıbı",
+        "translation": "cezasızlık kültürü (haber dili)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Muafiyet",
+        "words": [
+          "immunity",
+          "exemption"
+        ],
+        "note": "Webster'ın eş anlamlıları. immunity çoğunlukla yasal bir haktır (diplomatic immunity). impunity ise cezanın fiilen gelmemesidir, çoğu zaman haksız biçimde."
+      },
+      {
+        "label": "Koruma (ilgili)",
+        "words": [
+          "protection",
+          "shield",
+          "safety",
+          "security",
+          "cover"
+        ],
+        "note": "Zarar görmekten korunmuş olma hali."
+      },
+      {
+        "label": "Af (ilgili)",
+        "words": [
+          "absolution",
+          "dispensation",
+          "forgiveness"
+        ],
+        "note": "Suçun bağışlanması; impunity'den farkı resmî bir affın olmasıdır."
+      }
+    ],
+    "antonyms": [
+      "accountability",
+      "liability",
+      "punishment",
+      "vulnerability"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Hesap verebilirlik",
+        "words": [
+          "accountability",
+          "liability",
+          "punishment"
+        ],
+        "note": "Yaptığının hesabını vermek, cezasını çekmek. Haber dilinde impunity'nin tam karşılığı accountability'dir."
+      },
+      {
+        "label": "Açıkta olma",
+        "words": [
+          "vulnerability",
+          "exposure",
+          "susceptibility"
+        ],
+        "note": "Webster'ın yakın zıtları: zarara açık olma."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "with impunity",
+        "translation": "cezasız, elini kolunu sallayarak"
+      },
+      {
+        "phrase": "act / operate with impunity",
+        "translation": "cezasız kalacağını bilerek davranmak"
+      },
+      {
+        "phrase": "with complete / total impunity",
+        "translation": "tamamen cezasız"
+      },
+      {
+        "phrase": "relative / virtual impunity",
+        "translation": "görece / neredeyse tam cezasızlık"
+      },
+      {
+        "phrase": "a culture of impunity",
+        "translation": "cezasızlık kültürü"
+      },
+      {
+        "phrase": "end impunity (for …)",
+        "translation": "(…) cezasızlığına son vermek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "They broke the law with complete impunity.",
+        "translation": "Hiçbir ceza korkusu olmadan, rahatça yasayı çiğnediler.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The rioters set fires and looted with impunity.",
+        "translation": "İsyancılar hiçbir ceza korkusu olmadan ateş yakıp yağma yaptı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She mistakenly believed that she could insult people with impunity.",
+        "translation": "İnsanlara hakaret edip bunun yanına kâr kalacağını sanıyordu, yanılıyordu.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "‘But surely,’ said she, ‘I may enter his county with impunity, and rob it of a few petrified spars, without his perceiving me.’",
+        "translation": "\"Ama herhalde,\" dedi, \"onun kontluğuna hiçbir şey olmadan girip, o fark etmeden birkaç taşlaşmış kristal aşırabilirim.\"",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      {
+        "quote": "Sonia, timid by nature, had felt before that day that she could be ill-treated more easily than anyone, and that she could be wronged with impunity.",
+        "translation": "Doğası gereği çekingen olan Sonia, o günden önce de herkesten kolay hor görülebileceğini ve kendisine yapılan haksızlığın cezasız kalacağını hissetmişti.",
+        "source": "Fyodor Dostoyevsky · Crime and Punishment",
+        "url": "https://www.gutenberg.org/ebooks/2554"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Treated with impunity",
+        "translation": "Hiç hesabı sorulmadan hor görülmüş.",
+        "source": "Bob Marley & The Wailers · Punky Reggae Party · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "To be ruled in impunity",
+        "translation": "Cezasızlık içinde yönetilmek.",
+        "source": "Willie Dunn · I Pity the Country · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı. Not: Bob Marley'deki \"treated with impunity\" alışılmadık bir kullanımdır; normalde suçu işleyen kişi with impunity davranır (they treated him badly with impunity)."
   }
 }

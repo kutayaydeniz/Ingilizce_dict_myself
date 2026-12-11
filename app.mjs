@@ -37,7 +37,7 @@ async function load(url, format) {
 const normalize = text => text.trim().toLowerCase();
 const turkish = text => text.trim().toLocaleLowerCase('tr');
 
-function start(words, grammar) {
+function start(words, grammar, synonyms) {
   const pool = words.filter(entry => entry.definition);
   const unitNames = [...new Set(pool.map(entry => entry.unit || 'Kişilik ve tutum'))];
   const unitList = unitNames.map(name => {
@@ -78,7 +78,8 @@ function start(words, grammar) {
       el('div', { class: 'tiles' },
         tile('Aa', 'Sözlük', 'Kelimeleri ara ve ayrıntılarını gör.', dictionary, 'mint'),
         tile('✦', 'Üniteler ve Vocab', 'Üniteyi aç ve kısa bir quiz çöz.', units, 'peach'),
-        tile('¶', 'Grammar', 'Takıldığın konuları oku ve alıştırma yap.', grammarList, 'sky')));
+        tile('¶', 'Grammar', 'Takıldığın konuları oku ve alıştırma yap.', grammarList, 'sky'),
+        tile('≈', 'Eş anlamlılar', 'Türkçe bir kelimeyi İngilizcede söylemenin yolları.', synonymList, 'lilac')));
   }
 
   function wordRows(entries, onOpen) {
@@ -175,6 +176,37 @@ function start(words, grammar) {
         button(el('span', {}, el('strong', { lang: 'en' }, topic.title), el('span', {}, topic.source)),
           () => grammarTopic(topic), 'row'))))
         : el('p', {}, 'Henüz konu eklenmedi.'));
+  }
+
+  function synonymList() {
+    show(heading('Eş anlamlılar', 'Türkçe bir kelimeyi İngilizcede söylemenin farklı yolları.', menu, 'Seçimler'),
+      synonyms.length ? el('ul', { class: 'rows' }, ...synonyms.map(topic => el('li', {},
+        button(el('span', {}, el('strong', {}, topic.tr),
+          el('span', { lang: 'en' }, topic.groups.flatMap(group => group.words).slice(0, 5).map(item => item.word).join(', ') + ' …')),
+          () => synonymTopic(topic), 'row'))))
+        : el('p', {}, 'Henüz kelime eklenmedi.'));
+  }
+
+  function synonymTopic(topic) {
+    const total = topic.groups.reduce((sum, group) => sum + group.words.length, 0);
+    const known = new Map(words.filter(entry => entry.definition).map(entry => [normalize(entry.word), entry]));
+    show(heading(topic.tr, total + ' İngilizce kelime', synonymList, 'Eş anlamlılar'),
+      el('article', { class: 'entry synonyms' },
+        el('p', { class: 'summary' }, topic.summary),
+        ...topic.groups.map(group => el('section', { class: 'rule' },
+          el('h2', {}, group.label),
+          ...(group.note ? [el('p', { class: 'muted' }, group.note)] : []),
+          el('div', { class: 'syn-words' }, ...group.words.map(item => {
+            const entry = known.get(normalize(item.word));
+            return el('details', { class: 'syn-word' },
+              el('summary', {}, el('strong', { lang: 'en' }, item.word), el('span', {}, item.translation)),
+              el('div', { class: 'example-item' },
+                el('blockquote', { lang: 'en' }, '“' + item.example.quote + '”'),
+                el('p', {}, item.example.translation),
+                el('cite', {}, item.example.source),
+                ...(entry ? [button('Sözlükte aç →', () => detail(entry, () => synonymTopic(topic), topic.tr), 'back link')] : [])));
+          })))),
+        el('p', { class: 'source-note' }, topic.sourceNote || '')));
   }
 
   const cleanAnswer = text => text.trim().toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/[.?!]+$/, '');
@@ -345,10 +377,10 @@ function start(words, grammar) {
 }
 
 try {
-  const [list, content, grammar] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json'),
-    load('./data/grammar.json', 'json')]);
+  const [list, content, grammar, synonyms] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json'),
+    load('./data/grammar.json', 'json'), load('./data/synonyms.json', 'json')]);
   const words = [...new Set(list.split(/\r?\n/).map(normalize).filter(Boolean))];
-  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })), grammar);
+  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })), grammar, synonyms);
 } catch (error) {
   console.error(error);
   show(el('h1', {}, 'Kelime listesi yüklenemedi'),

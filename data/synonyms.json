@@ -1,0 +1,360 @@
+[
+  {
+    "tr": "güzel",
+    "summary": "Türkçede tek kelime olan 'güzel', İngilizcede neyin güzel olduğuna göre değişir: bir yüz, bir manzara, bir yemek ya da geçirilen bir gün. Aşağıda 'güzel' demek için kullanabileceğin kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Görünüşü güzel (insan, eşya)",
+        "note": "En yaygın grup. pretty ve cute daha hafif ve sevimli, gorgeous ve stunning çok güçlü. handsome erkekler için kullanılır, ama bir ev ya da kitap için de 'gösterişli, güzel' anlamına gelir.",
+        "words": [
+          {
+            "word": "beautiful",
+            "translation": "güzel (en genel ve güçlü)",
+            "example": {
+              "quote": "The film tells a beautiful story about two young lovers.",
+              "translation": "Film iki genç âşığın güzel bir hikâyesini anlatıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pretty",
+            "translation": "hoş, tatlı, güzel (daha hafif)",
+            "example": {
+              "quote": "She has a pretty face.",
+              "translation": "Güzel bir yüzü var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lovely",
+            "translation": "çok hoş, güzel (İngiliz İngilizcesinde çok yaygın)",
+            "example": {
+              "quote": "The song has a lovely melody.",
+              "translation": "Şarkının çok güzel bir melodisi var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gorgeous",
+            "translation": "göz alıcı, muhteşem güzel",
+            "example": {
+              "quote": "Your baby is absolutely gorgeous!",
+              "translation": "Bebeğin gerçekten çok güzel!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stunning",
+            "translation": "nefes kesici, çarpıcı güzellikte",
+            "example": {
+              "quote": "Our room had a stunning view of the lake.",
+              "translation": "Odamızın göle bakan nefes kesici bir manzarası vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "attractive",
+            "translation": "çekici, alımlı",
+            "example": {
+              "quote": "An attractive woman greeted us at the door.",
+              "translation": "Kapıda bizi alımlı bir kadın karşıladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "good-looking",
+            "translation": "yakışıklı, güzel (kadın ve erkek için)",
+            "example": {
+              "quote": "a very good-looking woman/man",
+              "translation": "çok güzel bir kadın / çok yakışıklı bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "handsome",
+            "translation": "yakışıklı; (eşya için) gösterişli, güzel",
+            "example": {
+              "quote": "It was a handsome house situated on a large lot.",
+              "translation": "Geniş bir arsanın üzerinde güzel, gösterişli bir evdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cute",
+            "translation": "sevimli, tatlı",
+            "example": {
+              "quote": "What a cute [=adorable] baby!",
+              "translation": "Ne tatlı bir bebek!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "striking",
+            "translation": "dikkat çekici güzellikte, çarpıcı",
+            "example": {
+              "quote": "a place of striking [=remarkable] beauty",
+              "translation": "çarpıcı güzellikte bir yer",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ravishing",
+            "translation": "büyüleyici güzellikte (çok güçlü)",
+            "example": {
+              "quote": "She looked ravishing. [=stunning]",
+              "translation": "Büyüleyici görünüyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "comely",
+            "translation": "alımlı, güzel (eski ve edebî)",
+            "example": {
+              "quote": "a comely young lady",
+              "translation": "alımlı genç bir hanım",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Zarif ve incelikli",
+        "note": "Güzelliğin zevk, incelik ya da ustalıktan geldiği durumlar.",
+        "words": [
+          {
+            "word": "elegant",
+            "translation": "zarif, şık",
+            "example": {
+              "quote": "elegant clothes",
+              "translation": "şık giysiler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "graceful",
+            "translation": "zarif, akıcı (hareket ve biçim için)",
+            "example": {
+              "quote": "the graceful movements of a ballerina",
+              "translation": "bir balerinin zarif hareketleri",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exquisite",
+            "translation": "son derece ince ve güzel, nefis",
+            "example": {
+              "quote": "exquisite workmanship",
+              "translation": "nefis bir işçilik",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "charming",
+            "translation": "sevimli, büyüleyici, şirin",
+            "example": {
+              "quote": "a charming little café by the sea",
+              "translation": "deniz kenarında şirin, küçük bir kafe",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Manzara ve yer",
+        "note": "Bir yerin ya da görüntünün güzelliği. picturesque 'resim gibi', scenic 'manzaralı', idyllic ise 'huzurlu ve mutlu' demektir.",
+        "words": [
+          {
+            "word": "picturesque",
+            "translation": "resim gibi, pitoresk",
+            "example": {
+              "quote": "The view of the mountains was very picturesque.",
+              "translation": "Dağların görüntüsü tam resim gibiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scenic",
+            "translation": "manzaralı, doğal güzellikleri olan",
+            "example": {
+              "quote": "Our hotel had a scenic view of the lake.",
+              "translation": "Otelimizin göle bakan güzel bir manzarası vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "breathtaking",
+            "translation": "nefes kesen",
+            "example": {
+              "quote": "a scene of breathtaking beauty",
+              "translation": "nefes kesen güzellikte bir manzara",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "magnificent",
+            "translation": "görkemli, muhteşem",
+            "example": {
+              "quote": "the magnificent cathedrals of Europe",
+              "translation": "Avrupa'nın görkemli katedralleri",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "splendid",
+            "translation": "muhteşem, göz alıcı",
+            "example": {
+              "quote": "The balcony gave us a splendid [=magnificent] view of the river.",
+              "translation": "Balkondan nehrin muhteşem bir manzarası görünüyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "idyllic",
+            "translation": "huzurlu ve güzel, cennet gibi",
+            "example": {
+              "quote": "an idyllic summer day",
+              "translation": "cennet gibi bir yaz günü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Hoş, iyi ('güzel bir gün geçirdik')",
+        "note": "Türkçede 'güzel bir parti', 'güzel iş çıkardın', 'güzel fikir' dediğimiz durumlar: görünüş değil, bir şeyin iyi ya da keyifli olması. nice ve great günlük dilde en çok kullanılanlar.",
+        "words": [
+          {
+            "word": "nice",
+            "translation": "hoş, güzel (en günlük)",
+            "example": {
+              "quote": "What a nice [=pleasant] surprise!",
+              "translation": "Ne güzel bir sürpriz!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pleasant",
+            "translation": "hoş, keyifli",
+            "example": {
+              "quote": "We had a pleasant conversation.",
+              "translation": "Güzel bir sohbet ettik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "delightful",
+            "translation": "çok hoş, keyif verici",
+            "example": {
+              "quote": "That was a delightful party.",
+              "translation": "Çok güzel bir partiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wonderful",
+            "translation": "harika",
+            "example": {
+              "quote": "You did a wonderful job.",
+              "translation": "Harika bir iş çıkardın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "great",
+            "translation": "çok iyi, süper (günlük)",
+            "example": {
+              "quote": "Keep up the good work. You're doing great!",
+              "translation": "Böyle devam et. Çok güzel gidiyorsun!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fine",
+            "translation": "iyi, güzel; yerinde",
+            "example": {
+              "quote": "I think that's a fine idea.",
+              "translation": "Bence bu güzel bir fikir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "marvelous",
+            "translation": "olağanüstü güzel",
+            "example": {
+              "quote": "The weather was simply marvelous.",
+              "translation": "Hava tek kelimeyle harikaydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fabulous",
+            "translation": "muhteşem (günlük, coşkulu)",
+            "example": {
+              "quote": "I had a fabulous time.",
+              "translation": "Muhteşem vakit geçirdim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "terrific",
+            "translation": "müthiş",
+            "example": {
+              "quote": "He makes terrific chili.",
+              "translation": "Müthiş bir chili yapıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "superb",
+            "translation": "mükemmel, üstün",
+            "example": {
+              "quote": "They've done a superb job.",
+              "translation": "Mükemmel bir iş çıkardılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tadı güzel",
+        "note": "'Yemek çok güzel olmuş' derken beautiful kullanılmaz; delicious ya da tasty denir.",
+        "words": [
+          {
+            "word": "delicious",
+            "translation": "çok lezzetli",
+            "example": {
+              "quote": "Dinner was delicious.",
+              "translation": "Yemek çok güzeldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tasty",
+            "translation": "lezzetli",
+            "example": {
+              "quote": "That was a very tasty [=delicious] meal.",
+              "translation": "Çok lezzetli bir yemekti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sanat ve estetik",
+        "note": "Güzelliğin sanatsal ya da kuramsal yönü.",
+        "words": [
+          {
+            "word": "aesthetic",
+            "translation": "estetik, güzellikle ilgili",
+            "example": {
+              "quote": "the statue's aesthetic [=artistic] beauty",
+              "translation": "heykelin estetik güzelliği",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  }
+]

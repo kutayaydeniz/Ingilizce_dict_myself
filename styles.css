@@ -7,6 +7,7 @@
   --mint: #d0e5d8;
   --peach: #f4bd9d;
   --sky: #c9d8ee;
+  --lilac: #ddd3ec;
   --line: #aebdb1;
   --display: Georgia, 'Times New Roman', serif;
   font-family: system-ui, sans-serif;
@@ -216,7 +217,7 @@ progress { width: 100%; accent-color: var(--ink); }
 .forms dd span { color: var(--muted); font-size: .88rem; }
 .example cite { font-size: .86rem; color: var(--muted); font-style: normal; }
 .sky { background: var(--sky); }
-.grammar .summary { background: var(--mint); border-radius: 4px; padding: 12px 14px; font-weight: 600; line-height: 1.5; margin-top: 0; }
+.grammar .summary, .synonyms .summary { background: var(--mint); border-radius: 4px; padding: 12px 14px; font-weight: 600; line-height: 1.5; margin-top: 0; }
 .compare { width: 100%; border-collapse: collapse; font-size: .86rem; margin: 6px 0 10px; }
 .compare th, .compare td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .compare th { color: var(--muted); font-weight: 600; }
@@ -241,3 +242,18 @@ progress { width: 100%; accent-color: var(--ink); }
 .mark.revealed { color: var(--muted); }
 .blank { display: inline-block; min-width: 3em; border-bottom: 2px solid var(--ink); text-align: center; margin: 0 4px; }
 .answer.picked { background: var(--sky); border-color: var(--ink); }
+.lilac { background: var(--lilac); }
+.syn-words { display: grid; gap: 6px; margin: 4px 0 16px; }
+.syn-word { border: 1px solid var(--line); border-radius: 4px; background: var(--white); }
+.syn-word[open] { border-color: var(--ink); }
+.syn-word summary { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 10px 34px 10px 12px; cursor: pointer; list-style: none; }
+.syn-word summary::-webkit-details-marker { display: none; }
+.syn-word summary::after { content: '+'; position: absolute; right: 12px; top: 10px; color: var(--muted); }
+.syn-word[open] summary::after { content: '−'; }
+.syn-word summary strong { font: 400 1.15rem/1.2 var(--display); }
+.syn-word summary span { color: var(--muted); font-size: .88rem; }
+.syn-word .example-item { padding: 0 12px 10px; }
+.syn-word blockquote { margin: 0 0 4px; font-style: italic; }
+.syn-word p { margin: 0 0 4px; }
+.syn-word cite { font-size: .8rem; color: var(--muted); font-style: normal; display: block; }
+.syn-word .link { margin: 6px 0 0; padding: 0; }

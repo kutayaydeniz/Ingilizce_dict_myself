@@ -3,6 +3,8 @@
 
 Usage:  python3 -I tools/gather.py relentless spurn divest
         python3 -I tools/gather.py --no-songs thrift      (skip Genius/LRCLIB)
+        python3 -I tools/gather.py --warm                 (only download the Gutenberg cache, run once
+                                                           before parallel word-writer agents)
 
 For each word it prints a compact summary:
   * Merriam-Webster Learner's (pos, IPA, senses, examples, derived forms)
@@ -197,6 +199,8 @@ def main():
     args = sys.argv[1:]
     want_songs = '--no-songs' not in args
     words = [a.strip(',').lower() for a in args if not a.startswith('--')]
+    if '--warm' in args:
+        ensure_books(); print('books cached:', len(os.listdir(CACHE))); return
     if not words:
         print(__doc__); return
     ensure_books()

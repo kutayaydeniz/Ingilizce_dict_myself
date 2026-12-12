@@ -37,11 +37,15 @@ def check_online(w, e):
     for l in e.get('lyrics', []) if isinstance(e.get('lyrics'), list) else []:
         parts = [x.strip() for x in l.get('source', '').split('·')]
         if len(parts) < 2: print(w, 'LYRIC source not "Artist · Title":', l.get('source')); n += 1; continue
+        if 'LRCLIB' not in l.get('source', ''):
+            print(w, 'lyric not from LRCLIB, check by hand:', l['source'][:60]); continue
+        title = re.sub(r'\s*\(.*?\)', '', parts[1])
         try:
-            res = get('https://lrclib.net/api/search?' + urllib.parse.urlencode({'track_name': parts[1], 'artist_name': parts[0]}))
+            res = get('https://lrclib.net/api/search?' + urllib.parse.urlencode({'track_name': title, 'artist_name': parts[0]}))
+            res += get('https://lrclib.net/api/search?' + urllib.parse.urlencode({'q': title}))
         except Exception as x:
             print(w, 'LYRIC check failed (network):', x); continue
-        text = ' '.join(loose(r.get('plainLyrics') or '') for r in res[:5])
+        text = ' '.join(loose(r.get('plainLyrics') or '') for r in res)
         if loose(l['quote']) not in text: print(w, 'LYRIC NOT FOUND in LRCLIB:', parts[0], '-', parts[1], ':', l['quote'][:70]); n += 1
     mw = {}
     def webster(word):
@@ -55,7 +59,7 @@ def check_online(w, e):
         return mw[word]
     items = [(w, x) for x in e.get('examples', [])] + [(f.get('word', w), f.get('example') or {}) for f in e.get('forms', [])]
     for word, x in items:
-        if 'Merriam-Webster' not in x.get('source', ''): continue
+        if not re.search(r"Learner|Thesaurus", x.get('source', '')): continue
         found = [t for t in {word, w} if webster(t) is not None and loose(x['quote']) in webster(t)]
         if not found and any(webster(t) is not None for t in {word, w}):
             print(w, 'WEBSTER EXAMPLE NOT FOUND:', x['quote'][:70]); n += 1
@@ -73,7 +77,10 @@ for w in targets:
         m = re.search(r'/ebooks/(\d+)', l.get('url', ''))
         if not m: continue
         p = os.path.join(CACHE, m.group(1) + '.txt')
-        if not os.path.exists(p): print(w, 'book not cached', m.group(1)); continue
+        if not os.path.exists(p):
+            from gather import get
+            try: open(p, 'wb').write(get(f'https://gutenberg.pglaf.org/cache/epub/{m.group(1)}/pg{m.group(1)}.txt', raw=True))
+            except Exception as x: print(w, 'BOOK NOT AVAILABLE', m.group(1), x); bad += 1; continue
         if p not in cache: cache[p] = norm(open(p, encoding='utf-8', errors='ignore').read())
         for part in [x.strip(' “”‘’"') for x in l['quote'].split('…')]:
             if part and norm(part) not in cache[p]:

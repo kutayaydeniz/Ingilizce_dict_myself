@@ -43,3 +43,8 @@ pledge
 swell
 purge
 surge
+vanity
+vigor
+tenacity
+defiant
+gregarious

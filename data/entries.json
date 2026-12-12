@@ -8646,5 +8646,867 @@
       }
     ],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "vanity": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/ˈvænɪti/ · ABD /ˈvænəti/",
+    "translation": "(isim) kibir, boş gurur, kendini beğenmişlik · gösteriş merakı · (ABD) pudralı tuvalet masası; lavabolu banyo dolabı · (resmî/edebî) boşluk, değersizlik",
+    "definition": "Noun: the quality of people who have too much pride in their own appearance, abilities, achievements, etc.; something (such as a belief or a way of behaving) which shows that you have too much pride in yourself; (US) a dressing table, or a bathroom cabinet that is covered by a sink and a countertop; (formal, literary) the quality of being worthless or unimportant when compared to very serious things.",
+    "grammar": "Çoğul: vanities · 'kibir' anlamında sayılamaz (personal vanity, wounded vanity, out of vanity) · 'kibirli davranışlar' anlamında sayılabilir, genelde çoğul: the vanities of the rich · ABD'de 'vanity' bir mobilya/dolap adı olarak sayılabilir: a bathroom vanity · sıfatı vain; vanity ile başlayan bileşikler: vanity fair, vanity project, vanity plate",
+    "forms": [
+      {
+        "word": "vain",
+        "kind": "sıfat",
+        "translation": "kibirli, boş yere; nafile (in vain: boşuna)"
+      },
+      {
+        "word": "vainly",
+        "kind": "zarf",
+        "translation": "boş yere, nafile; kibirle"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Kibir ve kendini beğenmişlik",
+        "words": [
+          "conceit",
+          "conceitedness",
+          "egotism",
+          "self-love",
+          "self-importance",
+          "swelled head",
+          "bighead"
+        ],
+        "note": "Hepsi kendini olduğundan üstün görmeyi anlatır. vanity özellikle görünüş ve başkalarının gözündeki imaja düşkünlüğü vurgular; egotism ise kendinden fazla söz etmeye yöneliktir."
+      },
+      {
+        "label": "Gurur ve memnuniyet",
+        "words": [
+          "pride",
+          "pridefulness",
+          "complacency",
+          "self-satisfaction",
+          "smugness",
+          "self-admiration",
+          "amour propre"
+        ],
+        "note": "pride olumlu da olabilir (onur, gurur); vanity ise hep olumsuzdur ve çoğu kez haksız bir kendini beğenmeyi anlatır. smugness kendinden hoşnut, rahat bir kibirdir."
+      },
+      {
+        "label": "Üstenci tavır",
+        "words": [
+          "arrogance",
+          "haughtiness",
+          "hubris",
+          "pretentiousness",
+          "snobbishness",
+          "superciliousness"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: kibir başkalarını küçümsemeye vardığında bunlara yaklaşır; vanity ise çoğu zaman kendine hayranlıkla sınırlı kalır."
+      }
+    ],
+    "antonyms": [
+      "humility",
+      "modesty",
+      "humbleness"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Alçakgönüllülük",
+        "words": [
+          "humility",
+          "humbleness",
+          "modesty"
+        ],
+        "note": "Kendini olduğundan büyük göstermemek; vanity'nin tam karşıtı."
+      },
+      {
+        "label": "Çekingenlik ve özgüvensizlik",
+        "words": [
+          "diffidence",
+          "self-doubt",
+          "shyness",
+          "timidity",
+          "bashfulness"
+        ],
+        "note": "Webster'ın yakın zıtları: kendini fazla değil, yetersiz görmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "personal vanity",
+        "translation": "kişisel kibir"
+      },
+      {
+        "phrase": "wounded vanity",
+        "translation": "incinmiş gurur, yaralanmış kibir"
+      },
+      {
+        "phrase": "inordinate vanity",
+        "translation": "aşırı kibir"
+      },
+      {
+        "phrase": "mere vanity",
+        "translation": "salt gösteriş merakı"
+      },
+      {
+        "phrase": "out of vanity",
+        "translation": "kibirden, gösteriş olsun diye"
+      },
+      {
+        "phrase": "hurt someone's vanity",
+        "translation": "birinin kibrini/gururunu incitmek"
+      },
+      {
+        "phrase": "flatter someone's vanity",
+        "translation": "birinin kibrini okşamak"
+      },
+      {
+        "phrase": "vanity project",
+        "translation": "kendini sergilemek için yapılan proje"
+      },
+      {
+        "phrase": "vanity fair",
+        "translation": "gösteriş ve boş hırs dünyası"
+      },
+      {
+        "phrase": "vanity plate",
+        "translation": "kişiye özel plaka"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The handsome actor's vanity was well-known.",
+        "translation": "Yakışıklı oyuncunun kibri herkesçe biliniyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She described her accomplishments without exaggeration or vanity.",
+        "translation": "Başarılarını ne abartarak ne de kibirlenerek anlattı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "personal vanity",
+        "translation": "kişisel kibir",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the vanities of the wealthy and powerful",
+        "translation": "zenginlerin ve güçlülerin gösteriş budalalıkları",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the vanity of human labors/wishes",
+        "translation": "insan emeklerinin/dileklerinin boşluğu",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "an all-consuming vanity that made him hunger for constant praise from others",
+        "translation": "onu sürekli başkalarının övgüsüne aç hâle getiren, her şeyi kaplayan bir kibir",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Pride relates more to our opinion of ourselves; vanity to what we would have others think of us.’",
+        "translation": "Gurur daha çok kendimiz hakkındaki kanaatimizle ilgilidir; kibir ise başkalarının bizim hakkımızda ne düşünmesini istediğimizle.",
+        "source": "Jane Austen · Pride and Prejudice",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      {
+        "quote": "I am sorry if I hurt your vanity by saying so, but I assure you it is true.",
+        "translation": "Bunu söyleyerek kibrinizi incittiysem özür dilerim, ama sizi temin ederim ki doğru.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Your vanity's so cold",
+        "translation": "Kibrin öyle soğuk ki.",
+        "source": "Highly Suspect · Vanity · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkı Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "vigor": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/ˈvɪɡə/ · ABD /ˈvɪɡɚ/",
+    "translation": "(isim) dinçlik, zindelik, enerji, güç · coşku, canlılık, kararlılık",
+    "definition": "Noun: strength, energy, or determination.",
+    "grammar": "Sayılamaz isim · with vigor, with great vigor, full of vigor, renewed vigor · İngiliz İngilizcesinde yazılışı vigour · sıfatı vigorous, zarfı vigorously · vim and vigor: dinçlik ve canlılık",
+    "forms": [
+      {
+        "word": "vigorous",
+        "kind": "sıfat",
+        "translation": "dinç, gürbüz; güçlü, şiddetli"
+      },
+      {
+        "word": "vigorously",
+        "kind": "zarf",
+        "translation": "var gücüyle, canla başla"
+      },
+      {
+        "word": "invigorate",
+        "kind": "fiil",
+        "translation": "canlandırmak, dinçleştirmek"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Canlılık ve enerji",
+        "words": [
+          "energy",
+          "pep",
+          "zip",
+          "verve",
+          "brio",
+          "dash",
+          "gusto",
+          "life",
+          "oomph",
+          "bounce"
+        ],
+        "note": "Çoğu günlük dilde ve daha oynak tonda; vigor ise biraz daha ciddi bir dinçlik ve sağlam bir güç hissi verir."
+      },
+      {
+        "label": "Hırs ve coşku",
+        "words": [
+          "drive",
+          "dynamism",
+          "ardor",
+          "fervor",
+          "zeal",
+          "passion",
+          "fire",
+          "spirit",
+          "mettle"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: iç ateş ve kararlılık yönünü öne çıkarır; vigor bedensel ve zihinsel dinçliği de kapsar."
+      },
+      {
+        "label": "Güç ve kuvvet",
+        "words": [
+          "strength",
+          "force",
+          "might",
+          "muscle",
+          "potency",
+          "power",
+          "sinew",
+          "horsepower"
+        ],
+        "note": "Bir işi yapabilme gücü anlamı; vigor ise gücün yanında canlı, etkin bir enerji de taşır."
+      }
+    ],
+    "antonyms": [
+      "lethargy",
+      "listlessness",
+      "sluggishness",
+      "weakness"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Uyuşukluk",
+        "words": [
+          "lethargy",
+          "listlessness",
+          "sluggishness",
+          "torpidity"
+        ],
+        "note": "Enerjisizlik ve isteksizlik; vigor'ın doğrudan karşıtı."
+      },
+      {
+        "label": "Güçsüzlük",
+        "words": [
+          "weakness",
+          "feebleness",
+          "frailty",
+          "debility",
+          "impotence",
+          "powerlessness"
+        ],
+        "note": "Gücün kendisinin eksikliği; bedensel ya da genel bir zayıflığı anlatır."
+      },
+      {
+        "label": "Bitkinlik",
+        "words": [
+          "exhaustion",
+          "enervation",
+          "indolence",
+          "laziness"
+        ],
+        "note": "Webster'ın yakın zıtları: enerjinin tükenmesi ya da hiç olmaması."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "with great vigor",
+        "translation": "büyük bir dirençle, var gücüyle"
+      },
+      {
+        "phrase": "renewed vigor",
+        "translation": "yenilenmiş enerji"
+      },
+      {
+        "phrase": "youthful vigor",
+        "translation": "gençlik dinçliği"
+      },
+      {
+        "phrase": "physical vigor",
+        "translation": "bedensel dinçlik"
+      },
+      {
+        "phrase": "mental / intellectual vigor",
+        "translation": "zihinsel canlılık"
+      },
+      {
+        "phrase": "full of vigor",
+        "translation": "dinçlik dolu"
+      },
+      {
+        "phrase": "hybrid vigor",
+        "translation": "melez gücü (biyoloji)"
+      },
+      {
+        "phrase": "vim and vigor",
+        "translation": "dinçlik ve canlılık"
+      },
+      {
+        "phrase": "defend something with vigor",
+        "translation": "bir şeyi hararetle savunmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She defended her beliefs with great vigor.",
+        "translation": "İnançlarını büyük bir hararetle savundu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "she was picked to lead the volunteer group because of her vigor and enthusiasm",
+        "translation": "gönüllü grubu yönetmek üzere, dinçliği ve hevesi sayesinde seçildi",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "a drug for lowering cholesterol that acts with proven vigor",
+        "translation": "kanıtlanmış bir etkiyle çalışan, kolesterol düşürücü bir ilaç",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Full of hope, Edmond swallowed a few mouthfuls of bread and water, and, thanks to the vigor of his constitution, found himself well-nigh recovered.",
+        "translation": "Umutla dolu olan Edmond birkaç lokma ekmekle su yuttu ve bünyesinin dayanıklılığı sayesinde neredeyse tamamen iyileşmiş buldu kendini.",
+        "source": "Alexandre Dumas · The Count of Monte Cristo",
+        "url": "https://www.gutenberg.org/ebooks/1184"
+      },
+      {
+        "quote": "Over six thousand acres in the Karazinsky district; everything before him; and what youth and vigor!",
+        "translation": "Karazinsky bölgesinde altı bin dönümden fazla toprak; her şey önünde; üstelik ne gençlik, ne dinçlik!",
+        "source": "graf Leo Tolstoy · Anna Karenina",
+        "url": "https://www.gutenberg.org/ebooks/1399"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "tenacity": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/təˈnæsɪti/ · ABD /təˈnæsəti/",
+    "translation": "(isim) azim, sebat, kararlılık, direngenlik · (eski/teknik) yapışkanlık, sıkı tutunma",
+    "definition": "Noun: the quality of being very determined to do something; a firm and persistent hold (from tenacious: very determined to do something; not easily stopped or pulled apart).",
+    "grammar": "Sayılamaz isim · with tenacity, great/remarkable tenacity, show/display tenacity · sıfatı tenacious (tenacious grip: sıkı kavrayış), zarfı tenaciously · tenacious: more ~, most ~ · bazen olumlu (azim), bazen inatçılık çağrıştırabilir",
+    "forms": [
+      {
+        "word": "tenacious",
+        "kind": "sıfat",
+        "translation": "azimli, pes etmeyen; sıkı tutunan",
+        "example": {
+          "quote": "He is a tenacious [=persistent] negotiator/competitor.",
+          "translation": "O, pes etmeyen bir müzakereci/rakip.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "tenaciously",
+        "kind": "zarf",
+        "translation": "inatla, pes etmeden",
+        "example": {
+          "quote": "She clung tenaciously to her beliefs.",
+          "translation": "İnançlarına inatla sarıldı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Azim ve sebat",
+        "words": [
+          "perseverance",
+          "persistence",
+          "determination",
+          "resolve",
+          "doggedness",
+          "grit"
+        ],
+        "note": "Yılmadan sürdürmek. tenacity bu anlamın yanında bir şeye sıkıca tutunma, bırakmama imgesi de taşır."
+      },
+      {
+        "label": "İnatçılık",
+        "words": [
+          "stubbornness",
+          "obstinacy",
+          "pertinacity",
+          "bullheadedness"
+        ],
+        "note": "Daha olumsuz tonlu: ikna olmamayı vurgular. tenacity çoğunlukla övgüdür."
+      }
+    ],
+    "antonyms": [
+      "irresolution",
+      "fickleness",
+      "weakness"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kararsızlık ve vazgeçme",
+        "words": [
+          "irresolution",
+          "indecision",
+          "fickleness",
+          "wavering"
+        ],
+        "note": "Bir hedefe bağlı kalamamak; tenacity'nin karşıtı."
+      },
+      {
+        "label": "Zayıflık",
+        "words": [
+          "weakness",
+          "feebleness",
+          "frailty"
+        ],
+        "note": "Dayanma gücünün yokluğu."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "great tenacity",
+        "translation": "büyük bir azim"
+      },
+      {
+        "phrase": "remarkable tenacity",
+        "translation": "dikkate değer bir azim"
+      },
+      {
+        "phrase": "dogged tenacity",
+        "translation": "inatçı sebat"
+      },
+      {
+        "phrase": "with tenacity",
+        "translation": "azimle, pes etmeden"
+      },
+      {
+        "phrase": "bulldog tenacity",
+        "translation": "buldog gibi bırakmayan bir inat"
+      },
+      {
+        "phrase": "show / display tenacity",
+        "translation": "azim göstermek"
+      },
+      {
+        "phrase": "tenacity of purpose",
+        "translation": "amaca bağlılık, kararlılık"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I am impressed by their tenacity.",
+        "translation": "Azimleri beni etkiledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She fought with great tenacity.",
+        "translation": "Büyük bir azimle mücadele etti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Although they appeared to be losing badly, the home team's tenacity allowed them to make a comeback and clinch the victory.",
+        "translation": "Ağır şekilde yeniliyor görünmelerine rağmen ev sahibi takımın azmi, geri dönüp galibiyeti almalarını sağladı.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "The tenacity with which he strove to hide this inward drama made it the more vivid for him; as we hear with the more keenness what we wish others not to hear.",
+        "translation": "Bu içsel dramı gizlemek için gösterdiği inat, onu kendisi için daha da canlı kıldı; tıpkı başkalarının duymasını istemediğimiz şeyi daha keskin duyduğumuz gibi.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      {
+        "quote": "He had in the highest degree a practical tenacity which Pierre lacked, and without fuss or strain on his part this set things going.",
+        "translation": "Pierre'de bulunmayan pratik bir azme son derece sahipti ve bu, onun hiç telaş ve zorlanma göstermeden işleri yürütmesini sağlıyordu.",
+        "source": "graf Leo Tolstoy · War and Peace",
+        "url": "https://www.gutenberg.org/ebooks/2600"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "defiant": {
+    "kind": "adjective",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/dɪˈfaɪənt/ · ABD /dɪˈfaɪənt/",
+    "translation": "meydan okuyan, itaat etmeyen, dik başlı, karşı koyan",
+    "definition": "refusing to obey something or someone; full of defiance",
+    "grammar": "sıfat · more defiant, most defiant · isim hâli defiance (meydan okuma, direnme); in defiance of = …-e rağmen, …-e meydan okuyarak · zarf: defiantly · fiil: defy (meydan okumak, karşı gelmek) · hem kişiyi (a defiant child) hem tavrı (a defiant look, a defiant tone) niteler",
+    "forms": [
+      {
+        "word": "defiantly",
+        "kind": "zarf",
+        "translation": "meydan okurcasına, dik dik",
+        "example": {
+          "quote": "He's spoken out defiantly against the new law.",
+          "translation": "Yeni yasaya karşı meydan okurcasına konuştu.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "defiance",
+        "kind": "isim",
+        "translation": "meydan okuma, başkaldırı, direnç"
+      },
+      {
+        "word": "defy",
+        "kind": "fiil",
+        "translation": "meydan okumak, karşı gelmek, boyun eğmemek"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "İtaatsiz, başkaldıran",
+        "words": [
+          "disobedient",
+          "insubordinate",
+          "rebellious",
+          "mutinous",
+          "unruly",
+          "wayward"
+        ],
+        "note": "Kurala ya da otoriteye uymayan kişi. defiant bunlardan farklı olarak karşı çıkışını açıkça, cesurca ve çoğu zaman gösterişle ortaya koyar."
+      },
+      {
+        "label": "Dik başlı, inatçı",
+        "words": [
+          "headstrong",
+          "obstinate",
+          "stubborn",
+          "mulish",
+          "recalcitrant",
+          "refractory"
+        ],
+        "note": "Fikrinden ya da tavrından dönmeyen. defiant'ta inat kadar karşı koyma ve meydan okuma vurgusu vardır."
+      }
+    ],
+    "antonyms": [
+      "obedient",
+      "compliant",
+      "submissive",
+      "docile"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Uysal, itaatkâr",
+        "words": [
+          "obedient",
+          "compliant",
+          "docile",
+          "submissive",
+          "tractable",
+          "amenable"
+        ],
+        "note": "Söz dinleyen, boyun eğen. defiant'ın tam tersi: karşı çıkmak yerine uymak."
+      },
+      {
+        "label": "Saygılı, uyumlu",
+        "words": [
+          "deferential",
+          "respectful",
+          "cooperative",
+          "acquiescent",
+          "yielding"
+        ],
+        "note": "Webster'ın yakın zıtları: otoriteye saygı gösteren, işbirliğine açık tavır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a defiant look",
+        "translation": "meydan okuyan bir bakış"
+      },
+      {
+        "phrase": "a defiant gesture",
+        "translation": "meydan okuyan bir hareket"
+      },
+      {
+        "phrase": "a defiant attitude",
+        "translation": "dik başlı bir tavır"
+      },
+      {
+        "phrase": "a defiant tone",
+        "translation": "meydan okuyan bir ses tonu"
+      },
+      {
+        "phrase": "defiant behavior",
+        "translation": "itaatsiz davranış"
+      },
+      {
+        "phrase": "a defiant stand / stance",
+        "translation": "kararlı, meydan okuyan bir duruş"
+      },
+      {
+        "phrase": "remain defiant",
+        "translation": "boyun eğmeden direnmek"
+      },
+      {
+        "phrase": "defiant spirit",
+        "translation": "boyun eğmeyen ruh"
+      },
+      {
+        "phrase": "oppositional defiant disorder",
+        "translation": "karşıt olma karşı gelme bozukluğu"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "defiant rebels",
+        "translation": "başkaldıran isyancılar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a defiant act",
+        "translation": "meydan okuyan bir davranış",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He's taken a defiant stand/stance on the issue.",
+        "translation": "Konuyla ilgili meydan okuyan bir tutum aldı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the defiant puppy refused to let go of the football",
+        "translation": "dik başlı yavru köpek futbol topunu bırakmayı reddetti",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "He glanced with a defiant and desperate air at the porter, who without a word held out a grey folded paper sealed with bottle-wax.",
+        "translation": "Meydan okuyan ama çaresiz bir havayla kapıcıya baktı; kapıcı tek söz etmeden şişe mumuyla mühürlenmiş, katlanmış gri bir kâğıt uzattı.",
+        "source": "Fyodor Dostoyevsky · Crime and Punishment",
+        "url": "https://www.gutenberg.org/ebooks/2554"
+      },
+      {
+        "quote": "‘You haven’t need to say so much, nor half so much, nor anything at all,’ observed Uriah, half defiant, and half fawning.",
+        "translation": "“Bu kadar çok söylemenize, hatta yarısı kadar bile, hiçbir şey söylemenize gerek yok,” dedi Uriah; yarı meydan okuyan, yarı dalkavukluk eden bir tavırla.",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Callin' all the defiant (oh-oh-oh-oh)",
+        "translation": "Bütün başkaldıranlara sesleniyorum (oh-oh-oh-oh)",
+        "source": "Skillet · The Defiant · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "gregarious": {
+    "kind": "adjective",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/ɡrɪˈɡeəriəs/ · ABD /ɡrɪˈɡeriəs/",
+    "translation": "(1) girgin, sosyal, insan içinde rahat eden, arkadaş canlısı · (2) (hayvan) sürü hâlinde yaşayan, toplu yaşayan",
+    "definition": "1: enjoying the company of other people. 2 (biology): tending to live in groups.",
+    "grammar": "sıfat · more gregarious, most gregarious · zarf: gregariously · isim: gregariousness (sayılamaz) · kişiler için (a gregarious person, outgoing and gregarious) olumlu bir özelliktir; hayvanlar ve kuşlar için (gregarious animals/birds/species) biyolojik terimdir · sosyal ortamdan keyif alan insanı anlatır, mutlaka çok konuşkan demek değildir",
+    "forms": [
+      {
+        "word": "gregariously",
+        "kind": "zarf",
+        "translation": "sokulgan biçimde, insan içinde keyifle"
+      },
+      {
+        "word": "gregariousness",
+        "kind": "isim",
+        "translation": "girginlik, sosyallik, toplu yaşama eğilimi"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Sosyal, dışa dönük",
+        "words": [
+          "sociable",
+          "outgoing",
+          "extroverted",
+          "social",
+          "companionable",
+          "convivial",
+          "clubbable"
+        ],
+        "note": "İnsanlarla birlikte olmaktan hoşlanan. gregarious bunlar arasında topluluk içinde olma isteğini en çok vurgulayan sözcüktür; convivial ise daha çok yeme içme ve eğlenceli sofra havasını anlatır."
+      },
+      {
+        "label": "Sıcak, dost canlısı",
+        "words": [
+          "friendly",
+          "cordial",
+          "affable",
+          "genial",
+          "hospitable",
+          "amiable"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: davranışı sıcak olan kişi. gregarious ise sıcaklıktan çok kalabalık arama eğilimini anlatır."
+      },
+      {
+        "label": "Toplu yaşayan (hayvan)",
+        "words": [
+          "social",
+          "colonial",
+          "sociable"
+        ],
+        "note": "Sürü ya da koloni hâlinde yaşayan türler için; walruses are highly gregarious gibi."
+      }
+    ],
+    "antonyms": [
+      "antisocial",
+      "unsociable",
+      "reclusive",
+      "introverted",
+      "solitary"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İçe dönük, yalnız",
+        "words": [
+          "introverted",
+          "reclusive",
+          "unsociable",
+          "antisocial",
+          "insociable"
+        ],
+        "note": "İnsan içine pek karışmayan, yalnız kalmayı seven. gregarious'un tam tersi."
+      },
+      {
+        "label": "Soğuk, mesafeli",
+        "words": [
+          "aloof",
+          "reserved",
+          "distant",
+          "standoffish",
+          "reticent",
+          "taciturn"
+        ],
+        "note": "Webster'ın yakın zıtları: insanlara yaklaşmayan, kendini tutan tavır."
+      },
+      {
+        "label": "Tek başına yaşayan (hayvan)",
+        "words": [
+          "solitary",
+          "nonsocial",
+          "lone"
+        ],
+        "note": "Sürü ya da koloni oluşturmayan türler için."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "gregarious animals",
+        "translation": "sürü hâlinde yaşayan hayvanlar"
+      },
+      {
+        "phrase": "gregarious nature",
+        "translation": "girgin yapı, sosyal mizaç"
+      },
+      {
+        "phrase": "a gregarious personality",
+        "translation": "insan içinde rahat eden kişilik"
+      },
+      {
+        "phrase": "gregarious instinct",
+        "translation": "toplu yaşama içgüdüsü"
+      },
+      {
+        "phrase": "gregarious species",
+        "translation": "sürü hâlinde yaşayan tür"
+      },
+      {
+        "phrase": "gregarious birds",
+        "translation": "sürü hâlinde yaşayan kuşlar"
+      },
+      {
+        "phrase": "highly gregarious",
+        "translation": "son derece sosyal / sürü hâlinde yaşayan"
+      },
+      {
+        "phrase": "outgoing and gregarious",
+        "translation": "dışa dönük ve girgin"
+      },
+      {
+        "phrase": "naturally gregarious",
+        "translation": "doğuştan sosyal"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She is outgoing and gregarious.",
+        "translation": "O dışa dönük ve girgin biri.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a gregarious personality",
+        "translation": "insan içinde rahat eden bir kişilik",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "gregarious animals",
+        "translation": "sürü hâlinde yaşayan hayvanlar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a gregarious child who ran up to every person on the playground and wanted to be their friend",
+        "translation": "oyun alanındaki herkesin yanına koşup onlarla arkadaş olmak isteyen girgin bir çocuk",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "walruses are highly gregarious",
+        "translation": "mors çok büyük ölçüde sürü hâlinde yaşar",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Young lady, I am disposed to be gregarious and communicative to-night.’",
+        "translation": "Genç hanım, bu akşam girgin ve konuşkan bir ruh hâlindeyim.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "Even now I am certain that those seas are not, and perhaps never can be, in the present constitution of things, a place for his habitual gregarious resort.",
+        "translation": "Şimdi bile eminim ki o denizler, şu anki düzende, onun alışkın olduğu toplu uğrak yeri olamaz, belki de hiçbir zaman olamayacak.",
+        "source": "Herman Melville · Moby Dick; Or, The Whale",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Happy and gregarious",
+        "translation": "Mutlu ve girgin",
+        "source": "Neil Bartram, Victoria Cook & Kyra Kennedy · The End of the Line · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

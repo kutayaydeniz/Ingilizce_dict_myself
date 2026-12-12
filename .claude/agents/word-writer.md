@@ -25,7 +25,7 @@ You write entries for Wordroom, the user's personal English vocabulary app (Turk
 - `synonymGroups` / `antonymGroups`: [{label (Turkish), words[], note}] grouped from Webster syn/rel/near/ant lists; the note is a short Turkish nuance note that says how the head word differs. `antonyms`: flat list of the main antonyms.
 - `collocations`: [{phrase, translation}] from Webster phrases plus Datamuse.
 - `examples`: [{quote, translation, source}] Webster sentences (source "Merriam-Webster Learner's Dictionary"), plus your own when Webster has few (source "Wordroom").
-- `literature`: 1-3 Gutenberg candidates, quoted word for word from the gather output: {quote, translation, source "Author · Title", url "https://www.gutenberg.org/ebooks/<id>"}. A quote may be shortened only with "…" between exact pieces. The app wraps quotes in “ ”, so inner quotes use ‘ ’.
+- `literature`: 1-3 Gutenberg candidates, quoted word for word from the gather output: {quote, translation, source "Author · Title", url "https://www.gutenberg.org/ebooks/<id>"}. A quote may be shortened only with "…" between exact pieces. The app wraps every quote in “ ”, so replace every “ and ” inside a quote with ‘ and ’ (dialogue lines from novels usually start with “).
 - `lyrics`: 1-2 song lines from the gather output (only the matching 1-2 lines, never more): {quote, translation, source "Artist · Title · Genius ile bulundu, sözler LRCLIB ile doğrulandı"}. Skip explicit or slur-heavy lines; empty list if none fit.
 - `sourceNote`: copy the sentence used in the awe entry, dropping the parts for sources you did not use.
 

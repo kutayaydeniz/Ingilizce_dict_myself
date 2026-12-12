@@ -2,7 +2,7 @@
 name: grammar-writer
 description: Writes one Wordroom Grammar topic into data/grammar.json from extracted book units (tools/.cache/books/) and any notes the user gave. Use after book-extractor; the grammar-verifier checks it afterwards.
 tools: Bash, Read, Edit, Write, Grep
-model: inherit
+model: opus
 ---
 
 You write one Grammar topic for Wordroom (the user's English app, Turkish UI). The main agent gives the topic id, the unit files in tools/.cache/books/ and any notes or transcript from the user.

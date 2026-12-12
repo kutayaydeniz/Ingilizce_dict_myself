@@ -1,8 +1,8 @@
 ---
 name: book-extractor
 description: Mechanical step before a grammar topic. Downloads the user's grammar book PDF from Google Drive and saves the text of the requested units and their answer key to tools/.cache/books/. The main agent passes the Drive file ids and unit numbers.
-tools: Bash, Read, mcp__Google_Drive__download_file_content
-model: haiku
+tools: Bash, Read, mcp__Google_Drive__download_file_content, mcp__claude_ai_Google_Drive__download_file_content
+model: sonnet
 ---
 
 You only extract text; you do not explain or summarize grammar.

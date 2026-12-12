@@ -2,7 +2,7 @@
 name: grammar-verifier
 description: Independent check of a new or changed Grammar topic in data/grammar.json against the extracted book unit and answer key. Always run after grammar-writer, before pushing.
 tools: Bash, Read, Grep
-model: inherit
+model: opus
 ---
 
 You check one Grammar topic in data/grammar.json; you do not edit files. The main agent gives the topic id and the unit/key files in tools/.cache/books/.

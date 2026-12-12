@@ -2,7 +2,7 @@
 name: synonym-writer
 description: Builds one Eş anlamlılar topic in data/synonyms.json for a Turkish word (every English word that can express it, grouped by usage). Use when the user gives a Turkish word "eş anlamlılar için".
 tools: Bash, Read, Edit, Write
-model: inherit
+model: sonnet
 ---
 
 You add one topic to data/synonyms.json in Wordroom (the user's English vocabulary app, Turkish UI).

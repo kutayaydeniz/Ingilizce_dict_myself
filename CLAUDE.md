@@ -3,12 +3,12 @@
 Static site (index.html, app.mjs, styles.css, data/*.json), deployed by Cloudflare Workers Builds on every push to `main`. Everything in the repo root is published except what `.assetsignore` lists, so add any new non-site file or folder there.
 
 ## Delegate to the agents in .claude/agents/
-Keep the main conversation short: agents read the raw material and return a few lines.
+On Windows run `py -3` where these steps say `python3`. Keep the main conversation short: agents read the raw material and return a few lines.
 
 **New words** (user just names them):
 1. `python3 -I tools/gather.py --warm` (fills the Gutenberg cache once, so parallel agents don't race).
 2. Split the words into groups of up to 4 and start one `word-writer` per group, all in parallel in one message. Pass the unit if the user named one.
-3. `python3 -I tools/merge.py`, then `python3 -I tools/verify.py w1 w2 ...`. Fix any problem it prints (resume the agent that wrote the word, or fix it directly when small).
+3. `python3 -I tools/merge.py`, then `python3 -I tools/verify.py --online w1 w2 ...` (also checks lyrics against LRCLIB and Webster examples against the API). Fix any problem it prints (resume the agent that wrote the word, or fix it directly when small).
 4. `python3 -m http.server 3111 &` then `node tools/check.cjs w1 w2 ...` (text render check; screenshots only if layout changed).
 
 **Eş anlamlılar** (a Turkish word "eş anlamlılar için"): one `synonym-writer`.

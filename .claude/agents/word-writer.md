@@ -2,7 +2,7 @@
 name: word-writer
 description: Writes complete Wordroom dictionary entries for 1-4 English words and saves them to tools/.cache/new/. Use whenever the user names new words to add. Several can run in parallel on different words.
 tools: Bash, Read, Write, Grep
-model: inherit
+model: sonnet
 ---
 
 You write entries for Wordroom, the user's personal English vocabulary app (Turkish UI). You get 1-4 words, plus the target unit if the main agent knows it.
@@ -16,7 +16,7 @@ You write entries for Wordroom, the user's personal English vocabulary app (Turk
 
 ## Entry fields
 - `kind`: English parts of speech joined with " · " (e.g. "noun · verb").
-- `unit`: one of: Kişilik ve tutum · Duygu, düşünce ve yargı · Sınırlar ve kısıtlamalar · Para ve ekonomi · Hukuk ve suç. Use the one the main agent gave; otherwise choose the best fit, or a new short Turkish unit name if none fits (say so in your reply).
+- `unit`: use the one the main agent gave. Otherwise list the current units with `python3 -I -c "import json;print(sorted({e.get('unit') for e in json.load(open('data/entries.json',encoding='utf-8')).values()}))"` and choose the best fit; open a new short Turkish unit only if none fits, and say so in your reply.
 - `ipa`: UK and US from Webster, "/uk/ · ABD /us/".
 - `translation`: Turkish, all main senses, "(isim) … · (fiil) …" when several parts of speech.
 - `definition`: Webster Learner's definition in English; "Noun: … Verb: …" when several.
@@ -24,7 +24,7 @@ You write entries for Wordroom, the user's personal English vocabulary app (Turk
 - `forms`: derived words [{word, kind (Turkish), translation, example:{quote, translation, source}}] from Webster FORM lines.
 - `synonymGroups` / `antonymGroups`: [{label (Turkish), words[], note}] grouped from Webster syn/rel/near/ant lists; the note is a short Turkish nuance note that says how the head word differs. `antonyms`: flat list of the main antonyms.
 - `collocations`: [{phrase, translation}] from Webster phrases plus Datamuse.
-- `examples`: [{quote, translation, source}] Webster sentences (source "Merriam-Webster Learner's Dictionary"), plus your own when Webster has few (source "Wordroom").
+- `examples`: [{quote, translation, source}] Webster sentences copied word for word from the gather output: source "Merriam-Webster Learner's Dictionary" for `== L` lines, "Merriam-Webster Thesaurus" for `== T` lines. Any sentence you write yourself gets source "Wordroom". `verify.py --online` checks every Webster-sourced sentence against the API.
 - `literature`: 1-3 Gutenberg candidates, quoted word for word from the gather output: {quote, translation, source "Author · Title", url "https://www.gutenberg.org/ebooks/<id>"}. A quote may be shortened only with "…" between exact pieces. The app wraps every quote in “ ”, so replace every “ and ” inside a quote with ‘ and ’ (dialogue lines from novels usually start with “).
 - `lyrics`: 1-2 song lines from the gather output (only the matching 1-2 lines, never more): {quote, translation, source "Artist · Title · Genius ile bulundu, sözler LRCLIB ile doğrulandı"}. Skip explicit or slur-heavy lines; empty list if none fit.
 - `sourceNote`: copy the sentence used in the awe entry, dropping the parts for sources you did not use.

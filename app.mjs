@@ -109,8 +109,9 @@ function start(words, grammar, synonyms) {
     input.addEventListener('input', update);
     update();
     show(heading('Sözlük', 'Kelimelerini İngilizce veya Türkçe ara.', menu, 'Seçimler'),
+      dictionaryQuizCard(),
       el('div', { class: 'search' }, el('label', { for: input.id }, 'Kelime ara'), input),
-      count, results, dictionaryQuizCard());
+      count, results);
   }
 
   // Dictionary quiz: 10 words at a time from a shuffled cycle of all words; progress kept on this device.
@@ -151,10 +152,10 @@ function start(words, grammar, synonyms) {
     const done = state.position >= state.order.length;
     const number = done ? 1 : Math.floor(state.position / QUIZ_SIZE) + 1;
     return el('section', { class: 'dict-quiz' },
-      el('h2', {}, 'Sözlük quizi'),
-      el('p', { class: 'muted' }, 'Her quizde bütün kelimelerinden ' + QUIZ_SIZE + ' tanesi, daha önce sorulmamış olanlardan gelir. '
-        + 'Tur bitince kelimeler yeniden karışır.'),
-      el('p', { class: 'quiz-progress' }, 'Quiz ' + number + ' / ' + total + ' · Tur ' + (done ? state.round + 1 : state.round)),
+      el('div', {},
+        el('h2', {}, 'Sözlük quizi'),
+        el('p', { class: 'quiz-progress' }, 'Quiz ' + number + ' / ' + total + ' · Tur ' + (done ? state.round + 1 : state.round)
+          + ' · ' + QUIZ_SIZE + ' yeni kelime')),
       button('Quizi başlat', dictionaryQuiz));
   }
 

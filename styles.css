@@ -257,3 +257,7 @@ progress { width: 100%; accent-color: var(--ink); }
 .syn-word p { margin: 0 0 4px; }
 .syn-word cite { font-size: .8rem; color: var(--muted); font-style: normal; display: block; }
 .syn-word .link { margin: 6px 0 0; padding: 0; }
+.dict-quiz { width: min(100%, 700px); margin-top: 28px; padding: 16px; border: 1px solid var(--ink); border-radius: 4px; background: var(--peach); }
+.dict-quiz h2 { margin: 0 0 6px; }
+.dict-quiz .muted { color: var(--ink); }
+.quiz-progress { font-weight: 650; margin: 0 0 12px; }

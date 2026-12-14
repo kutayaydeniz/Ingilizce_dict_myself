@@ -1,4 +1,4 @@
-import { buildQuiz, splitParts } from './quiz.mjs';
+import { buildQuiz, splitParts, shuffle } from './quiz.mjs';
 
 const app = document.querySelector('#app');
 
@@ -110,7 +110,60 @@ function start(words, grammar, synonyms) {
     update();
     show(heading('Sözlük', 'Kelimelerini İngilizce veya Türkçe ara.', menu, 'Seçimler'),
       el('div', { class: 'search' }, el('label', { for: input.id }, 'Kelime ara'), input),
-      count, results);
+      count, results, dictionaryQuizCard());
+  }
+
+  // Dictionary quiz: 10 words at a time from a shuffled cycle of all words; progress kept on this device.
+  const QUIZ_SIZE = 10;
+  const QUIZ_KEY = 'wordroom.dictionaryQuiz';
+
+  function quizState() {
+    const names = pool.map(entry => entry.word);
+    let state;
+    try { state = JSON.parse(localStorage.getItem(QUIZ_KEY)); } catch { state = null; }
+    if (!state || !Array.isArray(state.order)) state = { order: shuffle(names), position: 0, round: 1 };
+    const known = new Set(names);
+    const seen = state.order.slice(0, state.position).filter(word => known.has(word));
+    const rest = state.order.slice(state.position).filter(word => known.has(word));
+    const fresh = shuffle(names.filter(word => !state.order.includes(word)));
+    return { order: [...seen, ...rest, ...fresh], position: seen.length, round: state.round || 1 };
+  }
+
+  function nextQuiz(state) {
+    let { order, position, round } = state;
+    if (position >= order.length) ({ order, position, round } = { order: shuffle(order), position: 0, round: round + 1 });
+    const batch = order.slice(position, position + QUIZ_SIZE);
+    position += batch.length;
+    if (batch.length < QUIZ_SIZE && order.length > batch.length) {
+      // Top up from a freshly shuffled next round, which starts with the extra words.
+      const next = shuffle(order.filter(word => !batch.includes(word)));
+      const extra = next.slice(0, QUIZ_SIZE - batch.length);
+      batch.push(...extra);
+      return { batch, after: { order: [...next, ...shuffle(batch.slice(0, batch.length - extra.length))], position: extra.length, round: round + 1 } };
+    }
+    return { batch, after: { order, position, round } };
+  }
+
+  function dictionaryQuizCard() {
+    if (pool.length < 2) return '';
+    const state = quizState();
+    const total = Math.ceil(state.order.length / QUIZ_SIZE);
+    const done = state.position >= state.order.length;
+    const number = done ? 1 : Math.floor(state.position / QUIZ_SIZE) + 1;
+    return el('section', { class: 'dict-quiz' },
+      el('h2', {}, 'Sözlük quizi'),
+      el('p', { class: 'muted' }, 'Her quizde bütün kelimelerinden ' + QUIZ_SIZE + ' tanesi, daha önce sorulmamış olanlardan gelir. '
+        + 'Tur bitince kelimeler yeniden karışır.'),
+      el('p', { class: 'quiz-progress' }, 'Quiz ' + number + ' / ' + total + ' · Tur ' + (done ? state.round + 1 : state.round)),
+      button('Quizi başlat', dictionaryQuiz));
+  }
+
+  function dictionaryQuiz() {
+    const { batch, after } = nextQuiz(quizState());
+    const byWord = new Map(pool.map(entry => [entry.word, entry]));
+    const questions = buildQuiz(batch.map(word => byWord.get(word)), pool);
+    playQuiz(questions, dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
+      () => localStorage.setItem(QUIZ_KEY, JSON.stringify(after)));
   }
 
   function example(title, items, fallback) {
@@ -317,6 +370,10 @@ function start(words, grammar, synonyms) {
     const key = current + ':' + partIndex;
     const questions = buildQuiz(parts[partIndex], pool, previousFirst.get(key));
     previousFirst.set(key, questions[0].entry.word);
+    playQuiz(questions, () => partScreen(partIndex), 'Vocab', 'Tekrar çöz', () => runQuiz(partIndex));
+  }
+
+  function playQuiz(questions, back, backLabel, againLabel, again, onDone) {
     let position = 0;
     let correct = 0;
     const missed = [];
@@ -327,7 +384,10 @@ function start(words, grammar, synonyms) {
       const feedback = el('p', { role: 'status', class: 'feedback', tabindex: '-1' });
       const next = button(finalQuestion ? 'Sonucu gör' : 'Sonraki soru', () => {
         position++;
-        if (finalQuestion) result();
+        if (finalQuestion) {
+          onDone?.();
+          result();
+        }
         else displayQuestion();
       });
       next.hidden = true;
@@ -355,7 +415,7 @@ function start(words, grammar, synonyms) {
         });
         answerArea.append(form);
       }
-      show(heading('Vocab Quiz', 'Soru ' + (position + 1) + ' / ' + questions.length, () => partScreen(partIndex), 'Vocab'),
+      show(heading('Vocab Quiz', 'Soru ' + (position + 1) + ' / ' + questions.length, back, backLabel),
         el('section', { class: 'quiz-panel' },
           el('progress', { value: position + 1, max: questions.length, 'aria-label': 'Quiz ilerlemesi' }),
           el('p', {}, toEnglish ? 'İngilizce karşılığı hangisi?' : 'Türkçe karşılığı hangisi?'),
@@ -364,10 +424,10 @@ function start(words, grammar, synonyms) {
     }
 
     function result() {
-      show(heading('Quiz tamamlandı', correct + ' / ' + questions.length + ' doğru', () => partScreen(partIndex), 'Vocab'),
+      show(heading('Quiz tamamlandı', correct + ' / ' + questions.length + ' doğru', back, backLabel),
         ...(missed.length ? [el('h2', {}, 'Tekrar edilecek kelimeler'),
           wordRows(missed, entry => detail(entry, result, 'Quiz sonucu'))] : []),
-        button('Tekrar çöz', () => runQuiz(partIndex)));
+        button(againLabel, again));
     }
 
     displayQuestion();

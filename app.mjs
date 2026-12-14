@@ -162,9 +162,15 @@ function start(words, grammar, synonyms) {
   function dictionaryQuiz() {
     const { batch, after } = nextQuiz(quizState());
     const byWord = new Map(pool.map(entry => [entry.word, entry]));
-    const questions = buildQuiz(batch.map(word => byWord.get(word)), pool);
-    playQuiz(questions, dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
-      () => localStorage.setItem(QUIZ_KEY, JSON.stringify(after)));
+    const entries = batch.map(word => byWord.get(word));
+    playQuiz(buildQuiz(entries, pool), dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
+      () => localStorage.setItem(QUIZ_KEY, JSON.stringify(after)), ['Quizi tekrar et', () => repeatQuiz(entries)]);
+  }
+
+  // Same 10 words again, freshly shuffled; does not move the saved progress.
+  function repeatQuiz(entries) {
+    playQuiz(buildQuiz(entries, pool), dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
+      undefined, ['Quizi tekrar et', () => repeatQuiz(entries)]);
   }
 
   function example(title, items, fallback) {
@@ -374,7 +380,7 @@ function start(words, grammar, synonyms) {
     playQuiz(questions, () => partScreen(partIndex), 'Vocab', 'Tekrar çöz', () => runQuiz(partIndex));
   }
 
-  function playQuiz(questions, back, backLabel, againLabel, again, onDone) {
+  function playQuiz(questions, back, backLabel, againLabel, again, onDone, extra) {
     let position = 0;
     let correct = 0;
     const missed = [];
@@ -428,7 +434,8 @@ function start(words, grammar, synonyms) {
       show(heading('Quiz tamamlandı', correct + ' / ' + questions.length + ' doğru', back, backLabel),
         ...(missed.length ? [el('h2', {}, 'Tekrar edilecek kelimeler'),
           wordRows(missed, entry => detail(entry, result, 'Quiz sonucu'))] : []),
-        button(againLabel, again));
+        el('div', { class: 'result-actions' },
+          ...(extra ? [button(extra[0], extra[1], 'secondary')] : []), button(againLabel, again)));
     }
 
     displayQuestion();

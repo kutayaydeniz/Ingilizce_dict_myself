@@ -262,3 +262,6 @@ progress { width: 100%; accent-color: var(--ink); }
 .dict-quiz h2 { margin: 0 0 2px; font-size: 1.15rem; }
 .quiz-progress { font-size: .88rem; margin: 0; }
 .dict-quiz .primary { width: auto; margin: 0; }
+.result-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.secondary { border: 1px solid var(--ink); background: var(--white); color: var(--ink); border-radius: 3px; padding: 13px 20px; font-weight: 700; min-height: 46px; }
+.secondary:hover { background: var(--mint); }

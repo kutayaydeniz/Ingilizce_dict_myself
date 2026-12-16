@@ -1,0 +1,47 @@
+[
+  {
+    "name": "con- ile başlayanlar",
+    "words": [
+      {
+        "word": "convince",
+        "kind": "verb",
+        "translation": "ikna etmek",
+        "example": {
+          "quote": "I was unable to convince her to stay.",
+          "translation": "Onu kalması için ikna edemedim.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "convict",
+        "kind": "verb",
+        "translation": "mahkûm etmek; (isim) hükümlü",
+        "example": {
+          "quote": "The jury convicted them on three counts of fraud.",
+          "translation": "Jüri onları üç dolandırıcılık suçundan mahkûm etti.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "conceive",
+        "kind": "verb",
+        "translation": "tasarlamak, zihninde yaratmak; hamile kalmak",
+        "example": {
+          "quote": "The system was conceived [=invented] by a Swedish engineer.",
+          "translation": "Sistemi İsveçli bir mühendis tasarlamıştı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "convenient",
+        "kind": "adjective",
+        "translation": "elverişli, uygun, kolay ulaşılır",
+        "example": {
+          "quote": "When is a convenient time for you to meet?",
+          "translation": "Görüşmek için senin için uygun saat ne zaman?",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ]
+  }
+]

@@ -8,6 +8,7 @@
   --peach: #f4bd9d;
   --sky: #c9d8ee;
   --lilac: #ddd3ec;
+  --butter: #f1e3a4;
   --line: #aebdb1;
   --display: Georgia, 'Times New Roman', serif;
   font-family: system-ui, sans-serif;
@@ -265,3 +266,4 @@ progress { width: 100%; accent-color: var(--ink); }
 .result-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .secondary { border: 1px solid var(--ink); background: var(--white); color: var(--ink); border-radius: 3px; padding: 13px 20px; font-weight: 700; min-height: 46px; }
 .secondary:hover { background: var(--mint); }
+.butter { background: var(--butter); }

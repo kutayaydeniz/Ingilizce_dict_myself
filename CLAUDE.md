@@ -13,6 +13,8 @@ On Windows run `py -3` where these steps say `python3`. Keep the main conversati
 
 **Eş anlamlılar** (a Turkish word "eş anlamlılar için"): one `synonym-writer`.
 
+**Benzer kelimeler** (user names look-alike words, e.g. convince, convict): add them to data/lookalikes.json (one unit = {name, words:[{word, kind, translation, example:{quote, translation, source}}]}); never to entries.json/words.txt unless asked. Per word only a short Turkish meaning and one Webster example (`N=3 python3 -I tools/syn.py w1 w2`). The user said which words go in which unit; ask if unclear. Quiz and progress are automatic.
+
 **Grammar topic** (user names book units): `book-extractor` (pass the Drive file ids and page offsets from memory, never write them into the repo) → `grammar-writer` → `grammar-verifier` → fix its MUST FIX items → push. After pushing, tell the user which Murphy / Advanced units the topic covers.
 
 ## Finishing

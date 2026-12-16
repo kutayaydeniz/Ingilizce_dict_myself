@@ -37,7 +37,7 @@ async function load(url, format) {
 const normalize = text => text.trim().toLowerCase();
 const turkish = text => text.trim().toLocaleLowerCase('tr');
 
-function start(words, grammar, synonyms) {
+function start(words, grammar, synonyms, lookalikes) {
   const pool = words.filter(entry => entry.definition);
   const unitNames = [...new Set(pool.map(entry => entry.unit || 'Kişilik ve tutum'))];
   const unitList = unitNames.map(name => {
@@ -79,7 +79,8 @@ function start(words, grammar, synonyms) {
         tile('Aa', 'Sözlük', 'Kelimeleri ara ve ayrıntılarını gör.', dictionary, 'mint'),
         tile('✦', 'Üniteler ve Vocab', 'Üniteyi aç ve kısa bir quiz çöz.', units, 'peach'),
         tile('¶', 'Grammar', 'Takıldığın konuları oku ve alıştırma yap.', grammarList, 'sky'),
-        tile('≈', 'Eş anlamlılar', 'Türkçe bir kelimeyi İngilizcede söylemenin yolları.', synonymList, 'lilac')));
+        tile('≈', 'Eş anlamlılar', 'Türkçe bir kelimeyi İngilizcede söylemenin yolları.', synonymList, 'lilac'),
+        tile('≠', 'Benzer kelimeler', 'Birbirine benzeyen kelimeleri karıştırma.', lookalikeList, 'butter')));
   }
 
   function wordRows(entries, onOpen) {
@@ -109,19 +110,18 @@ function start(words, grammar, synonyms) {
     input.addEventListener('input', update);
     update();
     show(heading('Sözlük', 'Kelimelerini İngilizce veya Türkçe ara.', menu, 'Seçimler'),
-      dictionaryQuizCard(),
+      quizCard('Sözlük quizi', QUIZ_KEY, pool, dictionary, 'Sözlük'),
       el('div', { class: 'search' }, el('label', { for: input.id }, 'Kelime ara'), input),
       count, results);
   }
 
-  // Dictionary quiz: 10 words at a time from a shuffled cycle of all words; progress kept on this device.
+  // Cycle quiz: QUIZ_SIZE words at a time from a shuffled cycle; progress is kept per key on this device.
   const QUIZ_SIZE = 10;
   const QUIZ_KEY = 'wordroom.dictionaryQuiz';
 
-  function quizState() {
-    const names = pool.map(entry => entry.word);
+  function quizState(key, names) {
     let state;
-    try { state = JSON.parse(localStorage.getItem(QUIZ_KEY)); } catch { state = null; }
+    try { state = JSON.parse(localStorage.getItem(key)); } catch { state = null; }
     if (!state || !Array.isArray(state.order)) state = { order: shuffle(names), position: 0, round: 1 };
     const known = new Set(names);
     const seen = state.order.slice(0, state.position).filter(word => known.has(word));
@@ -145,32 +145,53 @@ function start(words, grammar, synonyms) {
     return { batch, after: { order, position, round } };
   }
 
-  function dictionaryQuizCard() {
-    if (pool.length < 2) return '';
-    const state = quizState();
+  function quizCard(title, key, entries, back, backLabel) {
+    if (entries.length < 2) return '';
+    const state = quizState(key, entries.map(entry => entry.word));
     const total = Math.ceil(state.order.length / QUIZ_SIZE);
     const done = state.position >= state.order.length;
     const number = done ? 1 : Math.floor(state.position / QUIZ_SIZE) + 1;
     return el('section', { class: 'dict-quiz' },
       el('div', {},
-        el('h2', {}, 'Sözlük quizi'),
+        el('h2', {}, title),
         el('p', { class: 'quiz-progress' }, 'Quiz ' + number + ' / ' + total + ' · Tur ' + (done ? state.round + 1 : state.round)
-          + ' · ' + QUIZ_SIZE + ' yeni kelime')),
-      button('Quizi başlat', dictionaryQuiz));
+          + ' · ' + Math.min(QUIZ_SIZE, entries.length) + ' yeni kelime')),
+      button('Quizi başlat', () => cycleQuiz(key, entries, back, backLabel)));
   }
 
-  function dictionaryQuiz() {
-    const { batch, after } = nextQuiz(quizState());
-    const byWord = new Map(pool.map(entry => [entry.word, entry]));
-    const entries = batch.map(word => byWord.get(word));
-    playQuiz(buildQuiz(entries, pool), dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
-      () => localStorage.setItem(QUIZ_KEY, JSON.stringify(after)), ['Quizi tekrar et', () => repeatQuiz(entries)]);
+  function cycleQuiz(key, entries, back, backLabel) {
+    const { batch, after } = nextQuiz(quizState(key, entries.map(entry => entry.word)));
+    const byWord = new Map(entries.map(entry => [entry.word, entry]));
+    const chosen = batch.map(word => byWord.get(word));
+    playQuiz(buildQuiz(chosen, entries), back, backLabel, 'Sıradaki quiz', () => cycleQuiz(key, entries, back, backLabel),
+      () => localStorage.setItem(key, JSON.stringify(after)), ['Quizi tekrar et', () => repeatQuiz(key, entries, chosen, back, backLabel)]);
   }
 
-  // Same 10 words again, freshly shuffled; does not move the saved progress.
-  function repeatQuiz(entries) {
-    playQuiz(buildQuiz(entries, pool), dictionary, 'Sözlük', 'Sıradaki quiz', dictionaryQuiz,
-      undefined, ['Quizi tekrar et', () => repeatQuiz(entries)]);
+  // Same words again, freshly shuffled; does not move the saved progress.
+  function repeatQuiz(key, entries, chosen, back, backLabel) {
+    playQuiz(buildQuiz(chosen, entries), back, backLabel, 'Sıradaki quiz', () => cycleQuiz(key, entries, back, backLabel),
+      undefined, ['Quizi tekrar et', () => repeatQuiz(key, entries, chosen, back, backLabel)]);
+  }
+
+  function lookalikeList() {
+    show(heading('Benzer kelimeler', 'Yazılışı ya da söylenişi birbirine benzeyen kelimeler.', menu, 'Seçimler'),
+      lookalikes.length ? el('ul', { class: 'rows' }, ...lookalikes.map((unit, i) => el('li', {},
+        button(el('span', {}, el('strong', {}, 'Ünite ' + (i + 1) + ' · ' + unit.name), el('span', {}, unit.words.length + ' kelime')),
+          () => lookalikeUnit(i), 'row feature'))))
+        : el('p', {}, 'Henüz kelime eklenmedi.'));
+  }
+
+  function lookalikeUnit(index) {
+    const unit = lookalikes[index];
+    show(heading('Ünite ' + (index + 1), unit.name, lookalikeList, 'Benzer kelimeler'),
+      quizCard('Ünite quizi', 'wordroom.lookalikes.' + index, unit.words, () => lookalikeUnit(index), 'Ünite ' + (index + 1)),
+      el('div', { class: 'syn-words' }, ...unit.words.map(item => el('details', { class: 'syn-word' },
+        el('summary', {}, el('strong', { lang: 'en' }, item.word)),
+        el('div', { class: 'example-item' },
+          el('p', {}, item.translation),
+          el('blockquote', { lang: 'en' }, '“' + item.example.quote + '”'),
+          el('p', {}, item.example.translation),
+          el('cite', {}, item.example.source))))));
   }
 
   function example(title, items, fallback) {
@@ -445,10 +466,10 @@ function start(words, grammar, synonyms) {
 }
 
 try {
-  const [list, content, grammar, synonyms] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json'),
-    load('./data/grammar.json', 'json'), load('./data/synonyms.json', 'json')]);
+  const [list, content, grammar, synonyms, lookalikes] = await Promise.all([load('./data/words.txt', 'text'), load('./data/entries.json', 'json'),
+    load('./data/grammar.json', 'json'), load('./data/synonyms.json', 'json'), load('./data/lookalikes.json', 'json')]);
   const words = [...new Set(list.split(/\r?\n/).map(normalize).filter(Boolean))];
-  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })), grammar, synonyms);
+  start(words.map(word => ({ ...(Object.hasOwn(content, word) ? content[word] : {}), word })), grammar, synonyms, lookalikes);
 } catch (error) {
   console.error(error);
   show(el('h1', {}, 'Kelime listesi yüklenemedi'),

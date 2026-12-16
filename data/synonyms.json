@@ -356,5 +356,2338 @@
       }
     ],
     "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "burun tarifi",
+    "summary": "Bu başlık gerçek bir eş anlamlı listesi değil: Türkçede 'burun tarifi' için kullanılan sıfatlar. Burnu anlatmak için kullanılan kelimeler anlamca birbirinin yerine geçmez; aralarından burnun şekline, boyutuna ya da durumuna uyanı seçersin. Kelimeler burnun ne yönünü anlattığına göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Burnun kıvrımı ve duruşu",
+        "note": "Burnun profilden nasıl eğildiğini anlatır. aquiline ve hooked kemerli, kartal gagası gibi burun için; upturned ve snub-nosed kalkık burun için; crooked eğri burun için; straight düz burun için kullanılır. Örnek cümlelerin bazıları gaga, diş gibi başka şeylerden; aynı sıfat burun için de kullanılır (a crooked nose, an upturned nose, a hooked nose).",
+        "words": [
+          {
+            "word": "aquiline",
+            "translation": "kartal gagası gibi kemerli (burun)",
+            "example": {
+              "quote": "an aquiline nose",
+              "translation": "kemerli bir burun",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hooked",
+            "translation": "kanca gibi kıvrık",
+            "example": {
+              "quote": "the bird's hooked beak",
+              "translation": "kuşun kanca gibi kıvrık gagası",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "upturned",
+            "translation": "yukarı kalkık",
+            "example": {
+              "quote": "a bird with an upturned bill",
+              "translation": "gagası yukarı kalkık bir kuş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "snub-nosed",
+            "translation": "kısa ve kalkık burunlu (snub nose, kalkık küçük burun)",
+            "example": {
+              "quote": "a snub-nosed child",
+              "translation": "kalkık burunlu bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crooked",
+            "translation": "eğri, çarpık",
+            "example": {
+              "quote": "a crooked tooth",
+              "translation": "eğri bir diş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "straight",
+            "translation": "düz",
+            "example": {
+              "quote": "The flagpole is perfectly straight.",
+              "translation": "Bayrak direği tamamen düz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Burnun ucu ve biçimi",
+        "note": "Burnun ucunun ve genel hattının nasıl göründüğünü anlatır. pointed ve sharp sivri, ince burun; bulbous iri ve yuvarlak (genelde hoş olmayan) uç; flat basık; narrow ince, dar; broad geniş burun için kullanılır.",
+        "words": [
+          {
+            "word": "bulbous",
+            "translation": "iri ve yuvarlak, soğan gibi",
+            "example": {
+              "quote": "a big, bulbous nose",
+              "translation": "iri, soğan gibi bir burun",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sharp",
+            "translation": "sivri, keskin hatlı",
+            "example": {
+              "quote": "a sharp nose",
+              "translation": "sivri bir burun",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pointed",
+            "translation": "sivri uçlu",
+            "example": {
+              "quote": "a sharply pointed pencil",
+              "translation": "keskin sivri uçlu bir kurşun kalem",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flat",
+            "translation": "basık, düz yüzeyli",
+            "example": {
+              "quote": "a flat wall",
+              "translation": "düz bir duvar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "narrow",
+            "translation": "ince, dar",
+            "example": {
+              "quote": "a long, narrow table",
+              "translation": "uzun, dar bir masa",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "broad",
+            "translation": "geniş, yayvan",
+            "example": {
+              "quote": "He has broad shoulders.",
+              "translation": "Omuzları geniş.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Burnun boyutu ve belirginliği",
+        "note": "Burnun yüzde ne kadar yer kapladığını ya da ne kadar öne çıktığını söyler. prominent dikkat çeken, belirgin burun demektir; big, large, long ve small ölçü bildirir.",
+        "words": [
+          {
+            "word": "prominent",
+            "translation": "belirgin, öne çıkık",
+            "example": {
+              "quote": "He has a prominent nose/chin.",
+              "translation": "Belirgin bir burnu/çenesi var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "big",
+            "translation": "büyük",
+            "example": {
+              "quote": "a big house/room/field",
+              "translation": "büyük bir ev/oda/tarla",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "large",
+            "translation": "iri, büyük",
+            "example": {
+              "quote": "a large room",
+              "translation": "büyük bir oda",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "long",
+            "translation": "uzun",
+            "example": {
+              "quote": "long hair",
+              "translation": "uzun saç",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "small",
+            "translation": "küçük",
+            "example": {
+              "quote": "He has small hands.",
+              "translation": "Elleri küçük.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Burnun durumu",
+        "note": "Şekilden çok burnun o andaki hâlini anlatır: nezle, kanama, kırık ya da piercing. Günlük konuşmada çok sık kullanılır (runny nose, stuffy nose, bloody nose).",
+        "words": [
+          {
+            "word": "runny",
+            "translation": "akıntılı (burun)",
+            "example": {
+              "quote": "a little boy with a runny nose",
+              "translation": "burnu akan küçük bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stuffy",
+            "translation": "tıkalı (nezleden)",
+            "example": {
+              "quote": "She had a stuffy nose.",
+              "translation": "Burnu tıkalıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bloody",
+            "translation": "kanayan, kanlı",
+            "example": {
+              "quote": "He hit me and gave me a bloody nose.",
+              "translation": "Bana vurdu ve burnumu kanattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "broken",
+            "translation": "kırık",
+            "example": {
+              "quote": "a broken bone",
+              "translation": "kırık bir kemik",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pierced",
+            "translation": "piercingli, delinmiş",
+            "example": {
+              "quote": "a pierced nose/navel",
+              "translation": "piercingli burun/göbek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı. Bazı örnekler burun için değil gaga, diş gibi başka şeyler için; bu sıfatlar burun için de aynı anlamla kullanılır. 'button nose', 'Roman nose', 'snub nose' gibi tamlamalar Webster'da ayrı örnek olarak yer almadığı için eklenmedi."
+  },
+  {
+    "tr": "yağış ve hava olayları",
+    "summary": "Bu başlıktaki kelimeler birbirinin gerçek eş anlamlısı değildir; hepsi hava durumunu anlatmak için kullanılan farklı kelimelerdir (yağmur, kar, dolu, rüzgar, sis gibi). Hava durumundan bahsederken hangi olayı kastettiğine göre seçersin. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif yağmur ve nem",
+        "note": "Yağmurun en genel ve en hafif hâlleri. rain genel kelimedir; drizzle ve sprinkle çok hafif, çisenti gibi yağmurdur; mist ve dew havadaki ya da yüzeydeki ince su damlacıklarıdır.",
+        "words": [
+          {
+            "word": "rain",
+            "translation": "yağmur",
+            "example": {
+              "quote": "The weatherman forecasts rain for this afternoon.",
+              "translation": "Hava durumu sunucusu bu öğleden sonra için yağmur tahmin ediyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drizzle",
+            "translation": "çisenti, ince yağmur",
+            "example": {
+              "quote": "Yes, it's raining, but it's only a drizzle.",
+              "translation": "Evet, yağmur yağıyor ama sadece çisenti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sprinkle",
+            "translation": "çiseleme, hafif yağmur",
+            "example": {
+              "quote": "It rained last night, but it was just a sprinkle.",
+              "translation": "Dün gece yağmur yağdı ama sadece hafif bir çiseleme oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mist",
+            "translation": "hafif sis, buğu",
+            "example": {
+              "quote": "We could barely see the shore through the mist.",
+              "translation": "Sisin içinden kıyıyı zar zor görebiliyorduk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dew",
+            "translation": "çiy",
+            "example": {
+              "quote": "The grass was wet with the morning dew.",
+              "translation": "Çimenler sabah çiyiyle ıslaktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Şiddetli yağmur ve sel",
+        "note": "Sağanak ve çok güçlü yağmur için kullanılır. downpour ve cloudburst ani, kısa ve çok şiddetli yağmurdur; torrent akıp giden büyük su ya da yağmur seli; monsoon Asya'ya özgü mevsimlik yağmurdur; flood taşkın demektir.",
+        "words": [
+          {
+            "word": "downpour",
+            "translation": "sağanak",
+            "example": {
+              "quote": "We got caught in a torrential downpour.",
+              "translation": "Şiddetli bir sağanağa yakalandık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cloudburst",
+            "translation": "ani şiddetli sağanak",
+            "example": {
+              "quote": "A cloudburst caused the river to flood.",
+              "translation": "Ani bir sağanak nehrin taşmasına neden oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "torrent",
+            "translation": "bardaktan boşanırcasına yağmur, sel gibi akan su",
+            "example": {
+              "quote": "The storm turned the stream into a raging torrent.",
+              "translation": "Fırtına deredeki suyu çılgın bir sele çevirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "monsoon",
+            "translation": "muson (mevsimlik yağmurlar)",
+            "example": {
+              "quote": "floods caused by summer monsoons",
+              "translation": "yaz musonlarının neden olduğu seller",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flood",
+            "translation": "sel, taşkın",
+            "example": {
+              "quote": "the devastating flood of 1936",
+              "translation": "1936'nın yıkıcı seli",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kar",
+        "note": "Kar yağışı ve kar çeşitleri. snow genel kelimedir; flurry kısa süren hafif kar; blizzard uzun süren şiddetli kar fırtınasıdır; slush yarı erimiş kardır.",
+        "words": [
+          {
+            "word": "snow",
+            "translation": "kar",
+            "example": {
+              "quote": "Snow fell softly on the town.",
+              "translation": "Kasabaya sessizce kar yağdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "snowfall",
+            "translation": "kar yağışı, yağan kar miktarı",
+            "example": {
+              "quote": "The yearly snowfall here is over 30 feet!",
+              "translation": "Buradaki yıllık kar yağışı 30 fitin üzerinde!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flurry",
+            "translation": "kısa süreli hafif kar",
+            "example": {
+              "quote": "We had a few flurries yesterday.",
+              "translation": "Dün birkaç kez kısa süreli kar yağdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blizzard",
+            "translation": "kar fırtınası, tipi",
+            "example": {
+              "quote": "We were snowed in by a raging/fierce blizzard.",
+              "translation": "Şiddetli bir tipi yüzünden karda mahsur kaldık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slush",
+            "translation": "yarı erimiş kar, çamurlu kar",
+            "example": {
+              "quote": "a sidewalk covered with slush",
+              "translation": "yarı erimiş karla kaplı bir kaldırım",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Dolu, don ve buz",
+        "note": "Soğuk havada oluşan buzlu yağış ve donma olayları. sleet karla karışık yağmur, hail dolu, frost kırağı/ayaz, ice buz, thaw ise buzların çözülmesidir.",
+        "words": [
+          {
+            "word": "sleet",
+            "translation": "karla karışık yağmur",
+            "example": {
+              "quote": "The snow turned to sleet and made driving very dangerous.",
+              "translation": "Kar karla karışık yağmura dönüştü ve araba kullanmayı çok tehlikeli hâle getirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hail",
+            "translation": "dolu",
+            "example": {
+              "quote": "Many cars were damaged by hail during the storm.",
+              "translation": "Fırtına sırasında birçok araba dolu yüzünden hasar gördü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frost",
+            "translation": "kırağı, don",
+            "example": {
+              "quote": "The grass was covered with frost.",
+              "translation": "Çimenler kırağıyla kaplıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ice",
+            "translation": "buz",
+            "example": {
+              "quote": "The steps were coated with ice.",
+              "translation": "Basamakları buz kaplamıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thaw",
+            "translation": "buzların erimesi, çözülme",
+            "example": {
+              "quote": "flooding from the spring thaw",
+              "translation": "bahar çözülmesinden kaynaklanan sel",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Rüzgar",
+        "note": "Rüzgarın şiddetine göre seçilir. breeze hafif ve hoş esinti; gust ani ve kısa süreli güçlü rüzgar; gale çok güçlü rüzgar; windy ve blustery rüzgarlı hava; whirlwind ve tornado dönen, yıkıcı rüzgardır.",
+        "words": [
+          {
+            "word": "breeze",
+            "translation": "esinti, hafif rüzgar",
+            "example": {
+              "quote": "The flag fluttered in the breeze.",
+              "translation": "Bayrak esintide dalgalandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gust",
+            "translation": "ani rüzgar, hamle",
+            "example": {
+              "quote": "His hat was blown off by a sudden gust (of wind).",
+              "translation": "Şapkası ani bir rüzgar hamlesiyle uçtu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gale",
+            "translation": "kuvvetli fırtına rüzgarı",
+            "example": {
+              "quote": "The boat was damaged in a strong gale.",
+              "translation": "Tekne şiddetli bir fırtınada hasar gördü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "windy",
+            "translation": "rüzgarlı",
+            "example": {
+              "quote": "It's a windy day.",
+              "translation": "Bugün rüzgarlı bir gün.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blustery",
+            "translation": "sert ve gürültülü esen",
+            "example": {
+              "quote": "blustery winds",
+              "translation": "sert esen rüzgarlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "whirlwind",
+            "translation": "hortum, kasırga gibi dönen rüzgar",
+            "example": {
+              "quote": "My life has been a whirlwind lately.",
+              "translation": "Son zamanlarda hayatım tam bir kasırga gibi geçti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tornado",
+            "translation": "hortum, tornado",
+            "example": {
+              "quote": "a tornado warning",
+              "translation": "tornado uyarısı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Fırtına ve gök gürültüsü",
+        "note": "Kötü hava olayları. storm genel kelimedir; thunderstorm gök gürültülü fırtına; thunder gök gürültüsü, lightning şimşek; stormy fırtınalı demektir.",
+        "words": [
+          {
+            "word": "storm",
+            "translation": "fırtına",
+            "example": {
+              "quote": "The sky got dark and it looked like a storm was coming.",
+              "translation": "Gökyüzü karardı ve bir fırtına geliyor gibiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thunderstorm",
+            "translation": "gök gürültülü fırtına",
+            "example": {
+              "quote": "There are thunderstorms in the forecast.",
+              "translation": "Tahminlerde gök gürültülü fırtınalar var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thunder",
+            "translation": "gök gürültüsü",
+            "example": {
+              "quote": "Her dog is afraid of thunder.",
+              "translation": "Köpeği gök gürültüsünden korkuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lightning",
+            "translation": "şimşek, yıldırım",
+            "example": {
+              "quote": "a flash of lightning",
+              "translation": "bir şimşek çakması",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stormy",
+            "translation": "fırtınalı",
+            "example": {
+              "quote": "a stormy sea",
+              "translation": "fırtınalı bir deniz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sis ve bulutlu hava",
+        "note": "Görüş mesafesini ve gökyüzünün durumunu anlatır. fog ve haze görüşü azaltır (fog yoğun sis, haze hafif pus); misty ve foggy sisli; cloudy ve overcast bulutlu, overcast daha kapalı demektir.",
+        "words": [
+          {
+            "word": "fog",
+            "translation": "sis",
+            "example": {
+              "quote": "Heavy fog made it difficult to see the road.",
+              "translation": "Yoğun sis yolu görmeyi zorlaştırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foggy",
+            "translation": "sisli",
+            "example": {
+              "quote": "a gray, foggy morning",
+              "translation": "gri, sisli bir sabah",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "misty",
+            "translation": "puslu, hafif sisli",
+            "example": {
+              "quote": "a misty valley",
+              "translation": "puslu bir vadi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "haze",
+            "translation": "pus, duman ya da toz bulutu",
+            "example": {
+              "quote": "The bar was filled with a smoky haze.",
+              "translation": "Bar dumanlı bir pusla doluydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cloudy",
+            "translation": "bulutlu",
+            "example": {
+              "quote": "Tomorrow will be cloudy and cold.",
+              "translation": "Yarın hava bulutlu ve soğuk olacak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "overcast",
+            "translation": "kapalı, bulutlarla örtülü",
+            "example": {
+              "quote": "The sky was overcast.",
+              "translation": "Gökyüzü kapalıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Nem, sıcak ve kuraklık",
+        "note": "Yağışsız ya da bunaltıcı hava durumları. humid nemli, muggy bunaltıcı derecede nemli ve sıcak; drought kuraklık; sunny ve sunshine güneşli hava demektir.",
+        "words": [
+          {
+            "word": "humid",
+            "translation": "nemli",
+            "example": {
+              "quote": "a humid climate/day/season",
+              "translation": "nemli bir iklim/gün/mevsim",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "muggy",
+            "translation": "bunaltıcı, boğucu (nemli ve sıcak)",
+            "example": {
+              "quote": "a muggy day in August",
+              "translation": "ağustosta bunaltıcı bir gün",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drought",
+            "translation": "kuraklık",
+            "example": {
+              "quote": "The drought caused serious damage to crops.",
+              "translation": "Kuraklık ekinlere ciddi zarar verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sunny",
+            "translation": "güneşli",
+            "example": {
+              "quote": "sunny weather",
+              "translation": "güneşli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sunshine",
+            "translation": "güneş ışığı",
+            "example": {
+              "quote": "Today's forecast calls for sunshine.",
+              "translation": "Bugünün tahmini güneşli bir hava öngörüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar hava olaylarının türüne göre yapıldı."
+  },
+  {
+    "tr": "nemli, bunaltıcı hava",
+    "summary": "Türkçede 'nemli, bunaltıcı hava' hem sıcak hem nemli günler için hem de sadece rutubetli havalar için kullanılır. İngilizcede bunlar ayrı kelimelerdir. Aşağıdaki kelimeler sıcak ve nemli, boğucu ve ağır, nemli ve serin olmak üzere üç gruba ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Nemli ve sıcak (bunaltıcı hava)",
+        "note": "Havanın hem sıcak hem nemli olduğu günleri anlatan en yaygın grup. muggy günlük konuşmada en sık kullanılandır; humid daha nötr ve hava durumu dilidir; sultry ve steamy daha edebî ya da dramatiktir.",
+        "words": [
+          {
+            "word": "muggy",
+            "translation": "bunaltıcı, boğucu nemli (sıcak)",
+            "example": {
+              "quote": "It's very muggy out today.",
+              "translation": "Bugün dışarısı çok bunaltıcı ve nemli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "humid",
+            "translation": "nemli (nötr, hava durumu dili)",
+            "example": {
+              "quote": "It's very hot and humid [=muggy] today.",
+              "translation": "Bugün hava çok sıcak ve nemli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sticky",
+            "translation": "yapış yapış eden, nemli ve sıcak (günlük)",
+            "example": {
+              "quote": "The weather was hot and sticky.",
+              "translation": "Hava sıcak ve yapış yapıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sultry",
+            "translation": "bunaltıcı sıcak ve nemli (daha edebî)",
+            "example": {
+              "quote": "a sultry day",
+              "translation": "bunaltıcı sıcak, nemli bir gün",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "steamy",
+            "translation": "buğulu, sıcak ve nemli (tropik yerler)",
+            "example": {
+              "quote": "It is 92 degrees in steamy Miami this afternoon.",
+              "translation": "Bu öğleden sonra bunaltıcı nemli Miami'de hava 92 derece.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Boğucu, ağır hava",
+        "note": "Nemden çok havanın ağırlığını ve nefes almanın zorluğunu vurgular. stifling ve oppressive dışarıdaki sıcak için, stuffy kapalı ve havasız yerler için kullanılır.",
+        "words": [
+          {
+            "word": "stifling",
+            "translation": "insanı boğan (sıcak ve nemli)",
+            "example": {
+              "quote": "The heat was stifling.",
+              "translation": "Sıcak insanı boğuyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "oppressive",
+            "translation": "bunaltıcı, ezici",
+            "example": {
+              "quote": "This region suffers from oppressive heat in the summer months.",
+              "translation": "Bu bölge yaz aylarında bunaltıcı sıcaktan muzdarip.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suffocating",
+            "translation": "nefes aldırmayan, boğucu",
+            "example": {
+              "quote": "suffocating heat",
+              "translation": "boğucu sıcak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sweltering",
+            "translation": "kavurucu, bunaltıcı sıcak",
+            "example": {
+              "quote": "a sweltering summer day",
+              "translation": "kavurucu bir yaz günü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stuffy",
+            "translation": "havasız, boğucu (kapalı yer)",
+            "example": {
+              "quote": "It's very stuffy in here.",
+              "translation": "Burası çok havasız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Nemli ve serin / ıslak (sıcak değil)",
+        "note": "Havanın ya da bir yerin sıcak olmadan rutubetli olduğunu anlatır. clammy soğuk ve yapışkan bir nemi, damp hafif ıslaklığı, moist ise 'nemli' demenin daha nötr yoludur. soupy sisli, ağır havayı anlatır.",
+        "words": [
+          {
+            "word": "damp",
+            "translation": "nemli, rutubetli",
+            "example": {
+              "quote": "damp [=humid] weather",
+              "translation": "nemli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "clammy",
+            "translation": "soğuk ve yapış yapış nemli",
+            "example": {
+              "quote": "clammy air",
+              "translation": "soğuk, nemli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "moist",
+            "translation": "nemli",
+            "example": {
+              "quote": "Fog is formed when warm moist air moves over a cold surface.",
+              "translation": "Sis, sıcak nemli hava soğuk bir yüzeyin üzerine geldiğinde oluşur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dank",
+            "translation": "rutubetli, soğuk ve kasvetli",
+            "example": {
+              "quote": "a dark dank cave",
+              "translation": "karanlık, rutubetli bir mağara",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "soupy",
+            "translation": "çok sisli, puslu ve ağır (hava)",
+            "example": {
+              "quote": "soupy weather",
+              "translation": "puslu, ağır hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "zayıf (vücut, ince yapılı)",
+    "summary": "Türkçede 'zayıf' ya da 'ince' bir insanı anlatırken tek kelime yeterli, İngilizcede ise seçtiğin kelime iltifat mı, tarafsız bir tespit mi, yoksa sağlık endişesi mi olduğunu belirler. Kelimeler bu tona göre üç gruba ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Olumlu ince (zarif, fit)",
+        "note": "Zayıflığı güzel, zarif ya da sporcu görünümlü bulduğunu söylerken kullanılır; iltifat sayılır. slim ve slender en genel olanlardır, svelte ve willowy daha şık ve zarif, lean ve wiry ise kaslı, formda bir inceliği anlatır.",
+        "words": [
+          {
+            "word": "slim",
+            "translation": "ince, biçimli (olumlu)",
+            "example": {
+              "quote": "She looked slim and fit for her age.",
+              "translation": "Yaşına göre ince ve formda görünüyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slender",
+            "translation": "ince, narin (zarif)",
+            "example": {
+              "quote": "She has a slender figure.",
+              "translation": "İnce, narin bir vücudu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "svelte",
+            "translation": "ince ve şık, zarif",
+            "example": {
+              "quote": "She has a svelte figure.",
+              "translation": "İnce ve şık bir vücudu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "willowy",
+            "translation": "uzun boylu, ince ve zarif",
+            "example": {
+              "quote": "a willowy young dancer",
+              "translation": "uzun boylu, ince ve zarif genç bir dansçı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lean",
+            "translation": "yağsız, fit ve sporcu yapılı",
+            "example": {
+              "quote": "She has a lean, athletic body.",
+              "translation": "Yağsız, atletik bir vücudu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wiry",
+            "translation": "ince ama kaslı ve dirençli",
+            "example": {
+              "quote": "She was lean and wiry from years of working out.",
+              "translation": "Yıllarca spor yaptığı için yağsız ve ince ama kaslıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sıska (nötr ya da olumsuz)",
+        "note": "Gündelik konuşmada 'zayıf, sıska' demek için. thin nötrdür; skinny ve lanky biraz olumsuz ya da şakacı olabilir; scrawny, bony ve spindly çirkin ya da güçsüz bir zayıflığı vurgular.",
+        "words": [
+          {
+            "word": "thin",
+            "translation": "zayıf, ince (nötr)",
+            "example": {
+              "quote": "a thin child",
+              "translation": "zayıf bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "skinny",
+            "translation": "sıska, çok ince",
+            "example": {
+              "quote": "skinny arms/legs",
+              "translation": "sıska kollar/bacaklar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lanky",
+            "translation": "uzun boylu ve sıska, hantal",
+            "example": {
+              "quote": "a lanky teenager",
+              "translation": "uzun boylu, sıska bir genç",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bony",
+            "translation": "kemikleri belli olan, kemikli",
+            "example": {
+              "quote": "bony fingers/knees",
+              "translation": "kemikli parmaklar/dizler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scrawny",
+            "translation": "cılız, çelimsiz",
+            "example": {
+              "quote": "a scrawny kid",
+              "translation": "cılız bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spindly",
+            "translation": "uzun, ince ve zayıf (bacak, kol)",
+            "example": {
+              "quote": "spindly legs",
+              "translation": "ince, uzun ve zayıf bacaklar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Aşırı zayıf (hastalık, açlık)",
+        "note": "Sağlıksız derecede zayıflığı anlatır. gaunt yüzü çökmüş, bitkin görünümü; emaciated açlık ya da hastalıktan kuruyup erimeyi; underweight ise nötr, tıbbi bir ifadedir (ideal kilonun altında).",
+        "words": [
+          {
+            "word": "gaunt",
+            "translation": "çökmüş yüzlü, bitkin ve çok zayıf",
+            "example": {
+              "quote": "He left the hospital looking tired and gaunt.",
+              "translation": "Hastaneden yorgun ve bitkin, çok zayıf görünerek çıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "emaciated",
+            "translation": "kuruyup erimiş, çok zayıf düşmüş",
+            "example": {
+              "quote": "The illness left her emaciated.",
+              "translation": "Hastalık onu kuruyup eriyecek hâle getirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "underweight",
+            "translation": "normal kilosunun altında, zayıf",
+            "example": {
+              "quote": "She had become dangerously underweight.",
+              "translation": "Tehlikeli derecede zayıflamıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "şişman, iri yapılı",
+    "summary": "Türkçede 'şişman' ve 'iri yapılı' İngilizcede çok farklı tonlarda söylenir. Bazı kelimeler güçlü ve heybetli birini, bazıları sevimli dolgunluğu, bazıları kiloyu nazikçe, bazıları da kabaca anlatır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "İri yapılı, güçlü",
+        "note": "Kas ve kemik olarak iri, güçlü biri için kullanılır; genelde erkekler ve sporcular. Olumlu ya da nötr bir tondur, şişmanlıktan çok heybeti anlatır.",
+        "words": [
+          {
+            "word": "big",
+            "translation": "iri, büyük yapılı",
+            "example": {
+              "quote": "He is a big [=tall and heavy] man.",
+              "translation": "Iri yapılı (uzun boylu ve ağır) bir adam.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "burly",
+            "translation": "gür yapılı, iri ve güçlü",
+            "example": {
+              "quote": "a big, burly man",
+              "translation": "iri, güçlü yapılı bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stocky",
+            "translation": "bodur ve tıknaz, kısa boylu ama kalın yapılı",
+            "example": {
+              "quote": "a short, stocky man",
+              "translation": "kısa boylu, tıknaz bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stout",
+            "translation": "tıknaz, kalın yapılı (biraz dolgun)",
+            "example": {
+              "quote": "a short, stout [=stocky] man",
+              "translation": "kısa boylu, tıknaz bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "husky",
+            "translation": "gürbüz, iri ve güçlü",
+            "example": {
+              "quote": "a husky [=burly] laborer",
+              "translation": "gürbüz, iri yapılı bir işçi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "beefy",
+            "translation": "kaslı, etine dolgun",
+            "example": {
+              "quote": "a beefy football player",
+              "translation": "iri yarı bir futbolcu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hefty",
+            "translation": "iri yarı, ağır ve güçlü",
+            "example": {
+              "quote": "He was a tall, hefty man.",
+              "translation": "Uzun boylu, iri yarı bir adamdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bulky",
+            "translation": "hantal, iri kıyım",
+            "example": {
+              "quote": "a big, bulky football player",
+              "translation": "iri kıyım bir futbolcu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hulking",
+            "translation": "dev gibi, heybetli (biraz tehditkâr)",
+            "example": {
+              "quote": "A hulking figure appeared in the doorway.",
+              "translation": "Kapıda dev gibi bir siluet belirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thickset",
+            "translation": "kalıplı, kısa ve kalın yapılı",
+            "example": {
+              "quote": "a thickset man",
+              "translation": "kalıplı, tıknaz bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "strapping",
+            "translation": "gürbüz, boylu poslu ve sağlıklı",
+            "example": {
+              "quote": "a strapping young man",
+              "translation": "boylu poslu, gürbüz bir genç",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tatlı dolgun",
+        "note": "Çocuk, bebek ve yüzler için sevecen, şefkatli bir tonla kullanılır; hafif dolgunluğu hoş bulduğunu gösterir.",
+        "words": [
+          {
+            "word": "chubby",
+            "translation": "tombul, dolgun",
+            "example": {
+              "quote": "He was always chubby as a child.",
+              "translation": "Çocukken hep tombuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pudgy",
+            "translation": "tombul, pofuduk (özellikle eller ve bebekler)",
+            "example": {
+              "quote": "a pudgy little man",
+              "translation": "tombul, ufak tefek bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "round",
+            "translation": "yuvarlak, dolgun (yüz için)",
+            "example": {
+              "quote": "The baby has a round face.",
+              "translation": "Bebeğin yuvarlak bir yüzü var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chunky",
+            "translation": "tıknaz, hafif kilolu",
+            "example": {
+              "quote": "She was a bit chunky [=chubby, overweight] as a child.",
+              "translation": "Çocukken biraz tombuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fleshy",
+            "translation": "etli butlu, dolgun (yüz, kol)",
+            "example": {
+              "quote": "a fleshy face",
+              "translation": "dolgun, etli bir yüz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kilolu (nötr, kibar)",
+        "note": "Birinin kilolu olduğunu fazla kırıcı olmadan söylemenin yolları. overweight ve heavy en kibar olanlardır; portly ve rotund daha çok orta yaşlı, tıknaz erkekler için, biraz eski moda ve esprili bir tonla kullanılır.",
+        "words": [
+          {
+            "word": "overweight",
+            "translation": "kilolu, fazla kilolu",
+            "example": {
+              "quote": "He's only slightly overweight.",
+              "translation": "Sadece biraz fazla kilolu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heavy",
+            "translation": "iri, kilolu (fat yerine kibar söyleyiş)",
+            "example": {
+              "quote": "a tall, heavy [=(less politely) fat] man",
+              "translation": "uzun boylu, kilolu bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heavyset",
+            "translation": "iri yapılı ve biraz kilolu",
+            "example": {
+              "quote": "a short, heavyset man",
+              "translation": "kısa boylu, tıknaz bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "portly",
+            "translation": "göbekli, şişmanca (ağırbaşlı, eski tarz)",
+            "example": {
+              "quote": "a portly gentleman",
+              "translation": "göbekli, şişmanca bir beyefendi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rotund",
+            "translation": "top gibi, yuvarlak şişman",
+            "example": {
+              "quote": "a short, rotund man",
+              "translation": "kısa boylu, top gibi bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Doğrudan, kaba ya da tıbbi",
+        "note": "Bu kelimeler açık sözlüdür. fat günlük dilde en yaygın şişman demektir ama kaba ya da hakaret gibi duyulabilir; birine söylemekten kaçın. obese tıbbi terimdir, corpulent resmî ve eski bir kelimedir, tubby alaycı olabilir.",
+        "words": [
+          {
+            "word": "fat",
+            "translation": "şişman (kaba olabilir)",
+            "example": {
+              "quote": "The dog is getting fat because you feed him too much.",
+              "translation": "Köpek şişmanlıyor çünkü ona çok yemek veriyorsun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obese",
+            "translation": "obez, hastalık düzeyinde şişman",
+            "example": {
+              "quote": "providing medical treatment for obese patients",
+              "translation": "obez hastalara tıbbi tedavi sağlamak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "corpulent",
+            "translation": "iri ve şişman (resmî, edebî)",
+            "example": {
+              "quote": "a corpulent [=obese] man",
+              "translation": "şişman bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tubby",
+            "translation": "fıçı gibi, kısa ve şişmanca (alaycı)",
+            "example": {
+              "quote": "a tubby little kid",
+              "translation": "tombul, ufak bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "kıvrımlı, dolgun hatlı (vücut)",
+    "summary": "Türkçede 'kıvrımlı' ya da 'dolgun hatlı' dediğimiz vücut tarifi için İngilizcede birkaç kelime var. Bunlar genellikle kadın vücudunu tarif eder ve tonu kelimeye göre değişir. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kıvrımlı, düzgün hatlı vücut",
+        "note": "Genel vücut hatlarını tarif eder. curvaceous ve shapely nötr ve övgü tonundadır. voluptuous daha dolgun hatları ve çekiciliği vurgular.",
+        "words": [
+          {
+            "word": "curvaceous",
+            "translation": "kıvrımlı hatlara sahip, çekici",
+            "example": {
+              "quote": "a curvaceous young actress",
+              "translation": "kıvrımlı hatlara sahip genç bir aktris",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shapely",
+            "translation": "biçimli, düzgün hatlı",
+            "example": {
+              "quote": "She has a shapely figure.",
+              "translation": "Biçimli bir vücudu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "voluptuous",
+            "translation": "dolgun hatlı, tombul kalçalı ve göğüslü, çekici",
+            "example": {
+              "quote": "a voluptuous movie star",
+              "translation": "dolgun hatlı bir sinema yıldızı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "buxom",
+            "translation": "dolgun göğüslü, sağlıklı ve çekici",
+            "example": {
+              "quote": "a buxom blonde",
+              "translation": "dolgun göğüslü bir sarışın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "busty",
+            "translation": "iri göğüslü",
+            "example": {
+              "quote": "a busty blonde",
+              "translation": "iri göğüslü bir sarışın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "statuesque",
+            "translation": "boylu poslu, heykel gibi",
+            "example": {
+              "quote": "a statuesque young woman",
+              "translation": "boylu poslu genç bir kadın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "well-built",
+            "translation": "yapılı, sağlam ve çekici vücutlu",
+            "example": {
+              "quote": "He's well-built.",
+              "translation": "Yapılı biri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "küçük",
+    "summary": "Türkçede 'küçük' boyut, miktar, yaş ve önem için kullanılır. İngilizcede ise küçüklüğün derecesine ve neyin küçük olduğuna göre farklı kelimeler seçilir. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Genel küçük",
+        "note": "Günlük konuşmada en yaygın grup. small tarafsız ve en genel kelimedir. little daha sevecen ve konuşma diline yakındır. compact ve undersized ise aynı türdeki şeylerden küçük olmayı anlatır.",
+        "words": [
+          {
+            "word": "small",
+            "translation": "küçük (en genel)",
+            "example": {
+              "quote": "They live in a small house.",
+              "translation": "Küçük bir evde yaşıyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "little",
+            "translation": "küçük, ufak (sevecen, konuşma dili)",
+            "example": {
+              "quote": "a little island/airplane",
+              "translation": "küçük bir ada/uçak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "compact",
+            "translation": "küçük ve derli toplu, az yer kaplayan",
+            "example": {
+              "quote": "The cabin was compact but perfectly adequate.",
+              "translation": "Kulübe küçük ama tamamen yeterliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "undersized",
+            "translation": "olması gerekenden küçük, cüce kalmış",
+            "example": {
+              "quote": "He is undersized for a basketball player.",
+              "translation": "Bir basketbolcu için fazla küçük yapılı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok küçük",
+        "note": "Küçüklüğü vurgulamak için. tiny en yaygını, teeny konuşma dilinde ve sevimli, minuscule ve minute resmi ve yazı diline yakındır. wee daha çok İskoç ve İrlanda kullanımıdır. miniature gerçeğinin küçük bir kopyası olan şeyler için kullanılır.",
+        "words": [
+          {
+            "word": "tiny",
+            "translation": "minicik, çok küçük",
+            "example": {
+              "quote": "a tiny baby bird",
+              "translation": "minicik bir kuş yavrusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "teeny",
+            "translation": "ufacık, minnacık (konuşma dili)",
+            "example": {
+              "quote": "I'll just have a teeny piece of cake.",
+              "translation": "Sadece ufacık bir parça pasta alacağım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "minuscule",
+            "translation": "gözle zor görülür derecede küçük",
+            "example": {
+              "quote": "a minuscule [=tiny] house/apartment/garden",
+              "translation": "çok küçük bir ev/daire/bahçe",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "minute",
+            "translation": "çok ufak, zerre kadar (okunuşu: maynıut)",
+            "example": {
+              "quote": "There were minute particles of dust in the air.",
+              "translation": "Havada çok ufak toz parçacıkları vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "miniature",
+            "translation": "minyatür, küçültülmüş",
+            "example": {
+              "quote": "a miniature tea set",
+              "translation": "minyatür bir çay takımı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wee",
+            "translation": "ufacık (İskoç/İrlanda kullanımı, sevecen)",
+            "example": {
+              "quote": "He's just a wee lad.",
+              "translation": "O daha ufacık bir oğlan çocuğu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "İnsan ve canlılar için küçük",
+        "note": "Kişilerin boyunu ve yapısını anlatır. petite ince ve minyon kadınlar için olumlu bir sözcüktür. diminutive boyu normalden kısa kişiler için resmidir. pint-sized konuşma dilindedir ve şakacıdır.",
+        "words": [
+          {
+            "word": "petite",
+            "translation": "minyon (ince ve küçük yapılı kadın)",
+            "example": {
+              "quote": "a petite young woman",
+              "translation": "minyon yapılı genç bir kadın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "diminutive",
+            "translation": "ufak tefek, boyu çok kısa",
+            "example": {
+              "quote": "a diminutive actor",
+              "translation": "ufak tefek bir aktör",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pint-sized",
+            "translation": "ufak tefek, cılız (konuşma dili)",
+            "example": {
+              "quote": "a pint-sized actress",
+              "translation": "ufak tefek bir aktris",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slight",
+            "translation": "hafif, önemsiz derecede küçük",
+            "example": {
+              "quote": "There is a slight chance of rain.",
+              "translation": "Hafif bir yağmur ihtimali var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "süslemek, güzelleştirmek",
+    "summary": "Türkçede 'süslemek' ve 'güzelleştirmek' hem bir odayı ya da ağacı süslemeyi, hem yemeğe süs eklemeyi, hem de eski bir yeri yenileyip güzelleştirmeyi anlatır. İngilizcede bu işler için farklı fiiller kullanılır; aşağıda kelimeler kullanım alanına göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Süslemek, bezemek (genel)",
+        "note": "Bir yeri ya da nesneyi güzel şeyler ekleyerek süslemek için. decorate günlük dilde en yaygın olanıdır; adorn, ornament ve embellish daha yazılı ve resmî kullanılır.",
+        "words": [
+          {
+            "word": "decorate",
+            "translation": "süslemek, bezemek",
+            "example": {
+              "quote": "I always enjoy decorating the Christmas tree.",
+              "translation": "Noel ağacını süslemekten hep keyif alırım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "adorn",
+            "translation": "süslemek, donatmak (yazılı, resmî)",
+            "example": {
+              "quote": "The walls are adorned with her paintings.",
+              "translation": "Duvarlar onun tablolarıyla süslenmiş.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ornament",
+            "translation": "süslemek, süs eklemek",
+            "example": {
+              "quote": "a dress ornamented with pearls",
+              "translation": "incilerle süslenmiş bir elbise",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "embellish",
+            "translation": "süslemek, ayrıntı ekleyerek güzelleştirmek",
+            "example": {
+              "quote": "a book embellished with colorful illustrations",
+              "translation": "renkli resimlerle süslenmiş bir kitap",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "festoon",
+            "translation": "(çelenk, ışık vb. ile) bol bol süslemek",
+            "example": {
+              "quote": "We festooned the halls with leaves and white lights.",
+              "translation": "Koridorları yapraklar ve beyaz ışıklarla süsledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deck",
+            "translation": "süslemek (özellikle çiçek, çelenkle)",
+            "example": {
+              "quote": "We spent hours decking the chapel with flowers before the wedding.",
+              "translation": "Düğünden önce şapeli çiçeklerle süslemek için saatler harcadık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bedeck",
+            "translation": "süsleyip püslemek (eski, edebî)",
+            "example": {
+              "quote": "The hall was bedecked [=decked] with flowers.",
+              "translation": "Salon çiçeklerle bezenmişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trim",
+            "translation": "kenarına süs eklemek (dantel, şerit vb.)",
+            "example": {
+              "quote": "a pillow trimmed in/with lace",
+              "translation": "dantelle kenarı süslenmiş bir yastık",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grace",
+            "translation": "güzellik katmak, süslemek",
+            "example": {
+              "quote": "Several marble statues grace the courtyard.",
+              "translation": "Avluyu birkaç mermer heykel süslüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Güzelleştirmek",
+        "note": "Bir şeyi daha güzel ya da çekici hale getirmek için. prettify bazen gerçekte olduğundan daha güzel göstermek anlamına da gelir.",
+        "words": [
+          {
+            "word": "beautify",
+            "translation": "güzelleştirmek",
+            "example": {
+              "quote": "Fresh flowers beautify every room.",
+              "translation": "Taze çiçekler her odayı güzelleştirir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "prettify",
+            "translation": "güzelleştirmek; olduğundan güzel göstermek",
+            "example": {
+              "quote": "The city is trying to prettify its downtown.",
+              "translation": "Şehir şehir merkezini güzelleştirmeye çalışıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "brighten",
+            "translation": "canlandırmak, neşelendirmek",
+            "example": {
+              "quote": "Flowers can brighten any room.",
+              "translation": "Çiçekler her odayı canlandırabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enhance",
+            "translation": "güzelleştirmek, geliştirmek, niteliğini artırmak",
+            "example": {
+              "quote": "You can enhance the flavor of the dish by using fresh herbs.",
+              "translation": "Taze otlar kullanarak yemeğin lezzetini artırabilirsin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "primp",
+            "translation": "(kendine) çeki düzen vermek, süslenip püslenmek",
+            "example": {
+              "quote": "The girls spent hours primping in front of the mirror.",
+              "translation": "Kızlar aynanın önünde saatlerce süslenip püslendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yenilemek, elden geçirmek",
+        "note": "Eski ya da bakımsız bir yeri yenileyip daha iyi, daha güzel hale getirmek için; ev, bina, tasarım ve ürünler için kullanılır.",
+        "words": [
+          {
+            "word": "revamp",
+            "translation": "elden geçirmek, yenilemek",
+            "example": {
+              "quote": "The company has revamped the design of its best-selling car.",
+              "translation": "Şirket en çok satan arabasının tasarımını yeniledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "renovate",
+            "translation": "yenilemek, restore etmek (ev, bina)",
+            "example": {
+              "quote": "We renovated the kitchen three years ago.",
+              "translation": "Mutfağı üç yıl önce yeniledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "refurbish",
+            "translation": "elden geçirip yenilemek",
+            "example": {
+              "quote": "They are refurbishing [=renovating] the old house.",
+              "translation": "Eski evi elden geçirip yeniliyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "garnish",
+            "translation": "(yemeği) süslemek",
+            "example": {
+              "quote": "The fish was garnished with parsley leaves.",
+              "translation": "Balık maydanoz yapraklarıyla süslenmişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "embroider",
+            "translation": "nakış işlemek; (hikâyeyi) süslemek, abartmak",
+            "example": {
+              "quote": "a scarf embroidered with tiny flowers",
+              "translation": "küçük çiçeklerle işlenmiş bir eşarp",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı. spruce up, jazz up, dress up, touch up gibi deyimsel fiiller sözlükte bulunmadığı için eklenmedi."
+  },
+  {
+    "tr": "kasvetli hava",
+    "summary": "Türkçede 'kasvetli hava' gri, kapalı, nemli ya da yağışlı günlerin hepsi için kullanılır. İngilizcede bu havayı anlatan kelimeler neyi vurguladıklarına göre değişir: moral bozukluğu, bulut, sis ya da yağış. Aşağıdaki gruplar bu kullanımlara göre ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kasvetli, iç karartıcı",
+        "note": "Havanın ya da ortamın neşesiz ve moral bozucu olduğunu söyler. gloomy ve dreary en yaygın olanlardır, bleak soğuk ve çıplak bir görünümü, grim ve dismal daha ağır bir karamsarlığı anlatır. miserable günlük konuşmada 'berbat' anlamında kullanılır.",
+        "words": [
+          {
+            "word": "gloomy",
+            "translation": "kasvetli, loş",
+            "example": {
+              "quote": "We've had a week of gloomy weather.",
+              "translation": "Bir haftadır kasvetli bir hava var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bleak",
+            "translation": "ıssız, soğuk ve kasvetli",
+            "example": {
+              "quote": "The weather is bleak.",
+              "translation": "Hava kasvetli ve soğuk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dreary",
+            "translation": "sıkıcı ve kasvetli",
+            "example": {
+              "quote": "It was a gray, dreary morning.",
+              "translation": "Gri ve kasvetli bir sabahtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dismal",
+            "translation": "iç karartıcı, kasvetli",
+            "example": {
+              "quote": "dismal weather",
+              "translation": "kasvetli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grim",
+            "translation": "sert, acımasız (mevsim için)",
+            "example": {
+              "quote": "a grim winter",
+              "translation": "sert ve kasvetli bir kış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "depressing",
+            "translation": "moral bozucu",
+            "example": {
+              "quote": "This rainy weather is depressing.",
+              "translation": "Bu yağmurlu hava moral bozucu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cheerless",
+            "translation": "neşesiz, soğuk",
+            "example": {
+              "quote": "a cheerless day/place",
+              "translation": "neşesiz bir gün/yer",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "miserable",
+            "translation": "berbat, sefil",
+            "example": {
+              "quote": "We've been having miserable weather.",
+              "translation": "Berbat bir hava yaşıyoruz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Bulutlu, kapalı",
+        "note": "Gökyüzünün bulutla kapalı ve güneşsiz olduğunu anlatır. cloudy en genel kelimedir, overcast gökyüzünün tamamen kapalı olduğunu söyler, leaden ve gray kurşun gibi gri bir görünümü vurgular.",
+        "words": [
+          {
+            "word": "cloudy",
+            "translation": "bulutlu",
+            "example": {
+              "quote": "Tomorrow will be cloudy and cold.",
+              "translation": "Yarın hava bulutlu ve soğuk olacak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "overcast",
+            "translation": "kapalı, bulutla kaplı",
+            "example": {
+              "quote": "The sky was overcast.",
+              "translation": "Gökyüzü kapalıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gray",
+            "translation": "gri, kasvetli",
+            "example": {
+              "quote": "It was a gray winter day.",
+              "translation": "Gri bir kış günüydü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "leaden",
+            "translation": "kurşun gibi gri",
+            "example": {
+              "quote": "a leaden sky/sea",
+              "translation": "kurşun gibi gri gökyüzü/deniz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stormy",
+            "translation": "fırtınalı",
+            "example": {
+              "quote": "a dark, stormy sky",
+              "translation": "karanlık, fırtınalı bir gökyüzü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sisli, puslu, rutubetli",
+        "note": "Görüşü azaltan sis, pus ve nemle ilgili kelimeler. foggy ve misty en yaygın olanlardır, hazy daha hafif bir buğuyu, murky koyu ve bulanık bir havayı anlatır. damp havada soğuk bir nem olduğunu söyler.",
+        "words": [
+          {
+            "word": "foggy",
+            "translation": "sisli",
+            "example": {
+              "quote": "foggy weather",
+              "translation": "sisli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "misty",
+            "translation": "puslu, hafif sisli",
+            "example": {
+              "quote": "misty weather",
+              "translation": "puslu hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hazy",
+            "translation": "puslu, buğulu",
+            "example": {
+              "quote": "hazy weather",
+              "translation": "puslu hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "murky",
+            "translation": "kapkaranlık ve sisli",
+            "example": {
+              "quote": "murky skies",
+              "translation": "kapkaranlık, kasvetli gökyüzü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "damp",
+            "translation": "rutubetli, nemli",
+            "example": {
+              "quote": "a damp spring day",
+              "translation": "nemli bir bahar günü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yağışlı",
+        "note": "Yağmur ve diğer yağış türleri. rainy ve wet genel sıfatlardır, drizzle çise çise yağan ince yağmurdur, sleet karla karışık yağmur, hail dolu demektir.",
+        "words": [
+          {
+            "word": "rainy",
+            "translation": "yağmurlu",
+            "example": {
+              "quote": "It's been rainy all day today.",
+              "translation": "Bugün bütün gün yağmurlu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wet",
+            "translation": "yağışlı, ıslak",
+            "example": {
+              "quote": "My shoes got wet when I stepped in the puddle.",
+              "translation": "Su birikintisine basınca ayakkabılarım ıslandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drizzle",
+            "translation": "çisentisi; çiselemek",
+            "example": {
+              "quote": "It was beginning to drizzle, so she pulled on her hood.",
+              "translation": "Çiselemeye başlamıştı, o da kapüşonunu çekti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sleet",
+            "translation": "karla karışık yağmur",
+            "example": {
+              "quote": "The snow turned to sleet and made driving very dangerous.",
+              "translation": "Kar karla karışık yağmura döndü ve araba kullanmayı çok tehlikeli hale getirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hail",
+            "translation": "dolu",
+            "example": {
+              "quote": "Many cars were damaged by hail during the storm.",
+              "translation": "Fırtına sırasında birçok araba dolu yüzünden hasar gördü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Soğuk, rüzgârlı, bunaltıcı",
+        "note": "Havanın bedene hissettirdiği rahatsızlık. chilly, icy ve windy soğuk ve rüzgârlı havayı, humid, muggy, sultry ve stuffy ise ağır, nemli ve bunaltıcı havayı anlatır.",
+        "words": [
+          {
+            "word": "chilly",
+            "translation": "serin, üşüten",
+            "example": {
+              "quote": "a chilly morning",
+              "translation": "serin bir sabah",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "icy",
+            "translation": "buz gibi",
+            "example": {
+              "quote": "icy weather",
+              "translation": "buz gibi hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "windy",
+            "translation": "rüzgârlı",
+            "example": {
+              "quote": "It's a windy day.",
+              "translation": "Rüzgârlı bir gün.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "humid",
+            "translation": "nemli",
+            "example": {
+              "quote": "humid weather",
+              "translation": "nemli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "muggy",
+            "translation": "boğucu, sıcak ve nemli",
+            "example": {
+              "quote": "It's very muggy out today.",
+              "translation": "Bugün dışarısı çok bunaltıcı ve nemli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sultry",
+            "translation": "bunaltıcı sıcak",
+            "example": {
+              "quote": "a sultry day",
+              "translation": "bunaltıcı sıcak bir gün",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stuffy",
+            "translation": "havasız, boğucu",
+            "example": {
+              "quote": "It's very stuffy in here.",
+              "translation": "Burası çok havasız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "sert, soğuk hava",
+    "summary": "Türkçede 'soğuk hava' ve 'sert kış' için tek bir kelime yetmez; İngilizcede soğuğun derecesine göre farklı sıfatlar kullanılır. Aşağıdaki kelimeler serinden dondurucuya doğru üç grupta toplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Serin, hafif soğuk",
+        "note": "Havanın hafif soğuk, çoğu zaman rahatsız etmeyen ya da ferahlatıcı olduğu durumlar. Sonbahar sabahları, hafif rüzgâr gibi. crisp ve brisk kuru, ferah ve canlandırıcı bir soğuğu anlatır; chilly ve nippy ise biraz daha rahatsız edicidir.",
+        "words": [
+          {
+            "word": "cool",
+            "translation": "serin",
+            "example": {
+              "quote": "a cool breeze",
+              "translation": "serin bir esinti",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chilly",
+            "translation": "soğuk, ürpertici (hafif rahatsız edici)",
+            "example": {
+              "quote": "a chilly morning",
+              "translation": "soğuk bir sabah",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nippy",
+            "translation": "ayaz, hafif keskin (günlük konuşma, İngiliz İngilizcesi)",
+            "example": {
+              "quote": "a nippy morning",
+              "translation": "ayaz bir sabah",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "brisk",
+            "translation": "ferah, canlandırıcı serinlikte",
+            "example": {
+              "quote": "brisk autumn weather",
+              "translation": "ferah sonbahar havası",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crisp",
+            "translation": "kuru ve ferah soğuk",
+            "example": {
+              "quote": "crisp winter air",
+              "translation": "kuru ve ferah kış havası",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Soğuk, keskin",
+        "note": "Açıkça soğuk olan, kışı hissettiren hava. cold en genel kelimedir. biting ve raw soğuğun vücudu 'ısırdığını' vurgular, rüzgârla birlikte sık kullanılır. frosty ve wintry kırağı ya da kış havası çağrıştırır.",
+        "words": [
+          {
+            "word": "cold",
+            "translation": "soğuk (en genel)",
+            "example": {
+              "quote": "a country with a cold climate",
+              "translation": "soğuk iklimli bir ülke",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frosty",
+            "translation": "ayaz, kırağılı",
+            "example": {
+              "quote": "a frosty night",
+              "translation": "ayazlı bir gece",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wintry",
+            "translation": "kış gibi, kışa özgü soğuk",
+            "example": {
+              "quote": "dark, wintry days",
+              "translation": "karanlık, kış gibi günler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "raw",
+            "translation": "nemli ve acı soğuk",
+            "example": {
+              "quote": "a raw winter day",
+              "translation": "nemli ve ayaz bir kış günü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "biting",
+            "translation": "keskin, yüzü yakan (soğuk, rüzgâr)",
+            "example": {
+              "quote": "a biting wind",
+              "translation": "yüzü kesen bir rüzgâr",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Dondurucu, sert",
+        "note": "Soğuğun çok şiddetli ve zor katlanılır olduğu durumlar. icy, frigid ve arctic aşırı soğuğu anlatır. bitter, harsh, severe ve brutal ise soğuktan çok kış ve iklimin sertliğini vurgular.",
+        "words": [
+          {
+            "word": "icy",
+            "translation": "buz gibi, dondurucu",
+            "example": {
+              "quote": "icy weather",
+              "translation": "dondurucu hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frigid",
+            "translation": "çok soğuk, dondurucu (resmî, güçlü)",
+            "example": {
+              "quote": "frigid air/water",
+              "translation": "dondurucu hava/su",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "arctic",
+            "translation": "kutup soğuğu gibi, buz gibi",
+            "example": {
+              "quote": "arctic temperatures",
+              "translation": "kutup soğuğu gibi sıcaklıklar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bitter",
+            "translation": "acı soğuk, kemik donduran",
+            "example": {
+              "quote": "a bitter wind",
+              "translation": "kemik donduran bir rüzgâr",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "harsh",
+            "translation": "sert, çetin (iklim, kış)",
+            "example": {
+              "quote": "We've had an extremely harsh winter.",
+              "translation": "Son derece sert bir kış geçirdik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "severe",
+            "translation": "şiddetli, ağır (hava koşulları)",
+            "example": {
+              "quote": "severe weather conditions",
+              "translation": "ağır hava koşulları",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "brutal",
+            "translation": "acımasız derecede sert",
+            "example": {
+              "quote": "brutal winter weather",
+              "translation": "acımasız kış havası",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "çok sıcak (hava)",
+    "summary": "Türkçede 'çok sıcak' ya da 'bunaltıcı sıcak' dediğimiz havayı İngilizce, sıcağın şiddetine ve nemli ya da kuru olmasına göre farklı sıfatlarla anlatır. Aşağıdaki kelimeler hava durumu için gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kavurucu, çok şiddetli sıcak",
+        "note": "Havanın ya da güneşin çok yakıcı olduğunu söylemek için. hot en genel kelimedir, diğerleri onu güçlendirir. boiling gündelik konuşmada 'kaynıyoruz' gibi abartılı kullanılır.",
+        "words": [
+          {
+            "word": "hot",
+            "translation": "sıcak (en genel)",
+            "example": {
+              "quote": "hot and humid weather",
+              "translation": "sıcak ve nemli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scorching",
+            "translation": "kavurucu",
+            "example": {
+              "quote": "several days of scorching heat",
+              "translation": "birkaç gün süren kavurucu sıcak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blazing",
+            "translation": "yakıcı, alev alev",
+            "example": {
+              "quote": "the blazing heat/sun",
+              "translation": "yakıcı sıcak/güneş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "boiling",
+            "translation": "kaynayan gibi sıcak (günlük dil)",
+            "example": {
+              "quote": "It is boiling in here.",
+              "translation": "Burası kaynıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blistering",
+            "translation": "kavuran, çok yakıcı",
+            "example": {
+              "quote": "blistering heat/sun",
+              "translation": "kavurucu sıcak/güneş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "searing",
+            "translation": "yakıcı, kavuran",
+            "example": {
+              "quote": "the searing heat of the fire",
+              "translation": "ateşin yakıcı sıcağı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scalding",
+            "translation": "haşlayıcı, kavurucu",
+            "example": {
+              "quote": "The men worked in the scalding sun.",
+              "translation": "Adamlar kavurucu güneşin altında çalıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kuru ve yakıcı sıcak",
+        "note": "Çöl, kurak toprak ya da güneşte pişmiş yerler gibi kuru sıcağı anlatır. Genellikle yazı ve iklimi tarif eder.",
+        "words": [
+          {
+            "word": "torrid",
+            "translation": "yakıcı ve kurak",
+            "example": {
+              "quote": "a torrid summer",
+              "translation": "kavurucu bir yaz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sun-baked",
+            "translation": "güneşte kavrulmuş",
+            "example": {
+              "quote": "sandy, sun-baked beaches",
+              "translation": "kumlu, güneşte kavrulmuş plajlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "parched",
+            "translation": "kurumuş, susuz kalmış (sıcaktan)",
+            "example": {
+              "quote": "parched land",
+              "translation": "kurumuş toprak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Nemli, bunaltıcı sıcak",
+        "note": "Nem yüzünden nefes almanın zorlaştığı, insanı bunaltan hava için. muggy gündelik, sultry ve stifling daha yazılı ve anlatımlı bir dildir.",
+        "words": [
+          {
+            "word": "sweltering",
+            "translation": "bunaltıcı sıcak",
+            "example": {
+              "quote": "a sweltering summer day",
+              "translation": "bunaltıcı sıcak bir yaz günü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "muggy",
+            "translation": "sıcak ve nemli, boğucu",
+            "example": {
+              "quote": "a muggy day in August",
+              "translation": "ağustosta sıcak ve nemli bir gün",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "humid",
+            "translation": "nemli (sıcak)",
+            "example": {
+              "quote": "a humid climate/day/season",
+              "translation": "nemli bir iklim/gün/mevsim",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sultry",
+            "translation": "sıcak ve nemli, bunaltıcı",
+            "example": {
+              "quote": "a sultry day",
+              "translation": "bunaltıcı sıcak bir gün",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stifling",
+            "translation": "nefes kesen, boğucu",
+            "example": {
+              "quote": "The heat was stifling.",
+              "translation": "Sıcak boğucuydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "steamy",
+            "translation": "buhar gibi sıcak ve nemli",
+            "example": {
+              "quote": "steamy [=hot and humid] weather",
+              "translation": "buhar gibi sıcak ve nemli hava",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "oppressive",
+            "translation": "bunaltıcı, ezici",
+            "example": {
+              "quote": "This region suffers from oppressive heat in the summer months.",
+              "translation": "Bu bölge yaz aylarında bunaltıcı sıcaktan muzdarip.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
   }
 ]

@@ -2689,5 +2689,2534 @@
       }
     ],
     "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "çalışkan",
+    "summary": "Türkçedeki 'çalışkan' İngilizcede kişinin nasıl çalıştığına göre değişir: çok çalışan, işini özenle yapan, azimle sürdüren ya da derslerine düşkün biri. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Çok çalışan, üretken",
+        "note": "Günlük ve en yaygın grup. hardworking en sade ve konuşma diline yakın olandır; industrious biraz daha resmî. tireless yorulmadan uzun süre çalışmayı, productive ise çalışmanın sonuç vermesini vurgular.",
+        "words": [
+          {
+            "word": "hardworking",
+            "translation": "çalışkan, çok çalışan",
+            "example": {
+              "quote": "a hardworking young woman",
+              "translation": "çalışkan genç bir kadın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "industrious",
+            "translation": "çalışkan, gayretli",
+            "example": {
+              "quote": "He is an industrious worker.",
+              "translation": "O çalışkan bir işçi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tireless",
+            "translation": "yorulmak bilmez",
+            "example": {
+              "quote": "He's a tireless worker.",
+              "translation": "O yorulmak bilmez bir çalışan.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "productive",
+            "translation": "verimli, üretken",
+            "example": {
+              "quote": "a highly productive [=successful] sales team",
+              "translation": "son derece verimli bir satış ekibi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "energetic",
+            "translation": "enerjik, hareketli",
+            "example": {
+              "quote": "The children are energetic workers.",
+              "translation": "Çocuklar enerjik çalışanlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enterprising",
+            "translation": "girişimci, atılgan",
+            "example": {
+              "quote": "As an enterprising young reporter, she covered many important stories.",
+              "translation": "Girişimci bir genç muhabir olarak birçok önemli habere imza attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Özenli, titiz, sorumluluk sahibi",
+        "note": "İşini dikkatli, doğru ve eksiksiz yapan kişiler için. Çalışkanlıktan çok 'işine özen gösteren' anlamı öne çıkar. meticulous en titiz olandır; dutiful ise üzerine düşeni yapan demektir.",
+        "words": [
+          {
+            "word": "conscientious",
+            "translation": "vicdanlı, sorumluluk sahibi, özenli",
+            "example": {
+              "quote": "She has always been a very conscientious worker.",
+              "translation": "O her zaman çok sorumluluk sahibi, özenli bir çalışan oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "assiduous",
+            "translation": "gayretli, özenle çalışan (resmî)",
+            "example": {
+              "quote": "assiduous [=diligent] students",
+              "translation": "çalışkan öğrenciler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "painstaking",
+            "translation": "titiz, büyük özenle yapılan",
+            "example": {
+              "quote": "painstaking work/research",
+              "translation": "titiz çalışma / araştırma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thorough",
+            "translation": "titiz, eksiksiz",
+            "example": {
+              "quote": "a thorough worker",
+              "translation": "titiz bir çalışan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meticulous",
+            "translation": "çok titiz, detaycı",
+            "example": {
+              "quote": "She did meticulous work.",
+              "translation": "Çok titiz bir iş çıkardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dutiful",
+            "translation": "görevini yapan, sorumluluk bilinçli",
+            "example": {
+              "quote": "the dutiful way he took care of his sick mother",
+              "translation": "hasta annesine bakarken gösterdiği görev bilinci",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Azimli, kendini işe adamış",
+        "note": "Bir işe ya da amaca bağlılığı ve pes etmemeyi anlatır. Çalışkanlığın nedenini, yani kararlılığı ve bağlılığı öne çıkarır.",
+        "words": [
+          {
+            "word": "dedicated",
+            "translation": "kendini adamış, özverili",
+            "example": {
+              "quote": "He is a dedicated teacher.",
+              "translation": "O kendini işine adamış bir öğretmen.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "committed",
+            "translation": "bağlı, kendini veren",
+            "example": {
+              "quote": "a committed environmentalist",
+              "translation": "kendini davaya vermiş bir çevreci",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "devoted",
+            "translation": "bağlı, sadık",
+            "example": {
+              "quote": "The author's devoted [=loyal, faithful] readers have been eagerly waiting for the new book.",
+              "translation": "Yazarın sadık okurları yeni kitabı sabırsızlıkla bekliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "determined",
+            "translation": "azimli, kararlı",
+            "example": {
+              "quote": "Her early failures made her even more determined to succeed.",
+              "translation": "İlk başarısızlıkları onu başarmak konusunda daha da kararlı yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "persistent",
+            "translation": "ısrarlı, pes etmeyen",
+            "example": {
+              "quote": "She has been persistent in pursuing the job.",
+              "translation": "İşin peşinden ısrarla gitti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "driven",
+            "translation": "hırslı, başarıya odaklı",
+            "example": {
+              "quote": "They are driven, successful people.",
+              "translation": "Onlar hırslı, başarılı insanlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tenacious",
+            "translation": "inatçı, pes etmeyen",
+            "example": {
+              "quote": "a tenacious effort/battle",
+              "translation": "azimli bir çaba / mücadele",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Derslerine çalışkan (öğrenci)",
+        "note": "Okuyan, ders çalışan, öğrenmeye meraklı kişiler için. Okul ve akademik bağlamda 'çalışkan öğrenci' demek istediğinde kullanılır.",
+        "words": [
+          {
+            "word": "studious",
+            "translation": "derslerine çalışkan",
+            "example": {
+              "quote": "a studious child",
+              "translation": "derslerine düşkün bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bookish",
+            "translation": "kitap kurdu",
+            "example": {
+              "quote": "Their teacher was a bookish fellow.",
+              "translation": "Öğretmenleri kitap kurdu bir adamdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scholarly",
+            "translation": "akademik, bilimsel çalışmaya meraklı",
+            "example": {
+              "quote": "She has a scholarly interest in music.",
+              "translation": "Müziğe karşı akademik bir ilgisi var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "eager",
+            "translation": "hevesli, istekli",
+            "example": {
+              "quote": "an eager student",
+              "translation": "hevesli bir öğrenci",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ambitious",
+            "translation": "hırslı, iddialı",
+            "example": {
+              "quote": "ambitious politicians/lawyers",
+              "translation": "hırslı politikacılar / avukatlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "hırslı, kararlı",
+    "summary": "Türkçede 'hırslı' ve 'kararlı' İngilizcede birkaç farklı tonla söylenir: başarıya aç olmak, hedefinden dönmemek, pes etmemek ya da inatçı olmak. Aşağıdaki kelimeler bu tonlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hırslı, başarı peşinde",
+        "note": "Başarıya, güce ya da ilerlemeye güçlü bir istek duyan kişiler için. ambitious ve driven en yaygınları; go-getter günlük konuşmada, enterprising yeni ve zor işlere girişenler için kullanılır.",
+        "words": [
+          {
+            "word": "ambitious",
+            "translation": "hırslı, iddialı",
+            "example": {
+              "quote": "The company was created by two very ambitious young men in the early 1900s.",
+              "translation": "Şirket, 1900'lerin başında iki çok hırslı genç adam tarafından kuruldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "driven",
+            "translation": "başarı için çok kararlı, hırslı",
+            "example": {
+              "quote": "They are driven, successful people.",
+              "translation": "Onlar azimli, başarılı insanlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "go-getter",
+            "translation": "girişken, çalışkan ve başarıya aç kişi",
+            "example": {
+              "quote": "She's always been a real go-getter.",
+              "translation": "O her zaman gerçek bir atılgan ve girişken biri olmuştur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enterprising",
+            "translation": "girişimci, atılgan",
+            "example": {
+              "quote": "As an enterprising young reporter, she covered many important stories.",
+              "translation": "Girişimci bir genç muhabir olarak birçok önemli haberi takip etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "focused",
+            "translation": "hedefine odaklı",
+            "example": {
+              "quote": "She's a very focused and determined young woman.",
+              "translation": "O çok odaklı ve kararlı bir genç kadın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kararlı, azimli",
+        "note": "Bir şeyi yapmaya karar verip vazgeçmeyen kişiler için. determined en genel kelimedir; resolute daha ciddi ve resmî, purposeful net bir amacı olanlar, committed ve dedicated kendini işe adayanlar için kullanılır.",
+        "words": [
+          {
+            "word": "determined",
+            "translation": "kararlı, azimli",
+            "example": {
+              "quote": "They are determined to find out the cause of the accident.",
+              "translation": "Kazanın nedenini bulmaya kararlılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "resolute",
+            "translation": "kararlı, azimli (ciddi, resmî)",
+            "example": {
+              "quote": "She is a resolute competitor.",
+              "translation": "O kararlı bir rakip.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "purposeful",
+            "translation": "amaçlı, kararlı",
+            "example": {
+              "quote": "a purposeful glance/grin",
+              "translation": "kararlı bir bakış / amaçlı bir sırıtış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "committed",
+            "translation": "kendini adamış, bağlı",
+            "example": {
+              "quote": "a committed environmentalist",
+              "translation": "kendini adamış bir çevreci",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dedicated",
+            "translation": "adanmış, işine bağlı",
+            "example": {
+              "quote": "He is a dedicated teacher.",
+              "translation": "O işine kendini adamış bir öğretmen.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Pes etmeyen, sebatkâr",
+        "note": "Zorluğa rağmen denemeyi sürdüren, tek hedefe kilitlenen kişiler için. persistent ve tenacious en yaygınları; dogged ve relentless daha güçlüdür; single-minded tek bir amaca takılmayı anlatır.",
+        "words": [
+          {
+            "word": "tenacious",
+            "translation": "pes etmeyen, azimli",
+            "example": {
+              "quote": "He is a tenacious [=persistent] negotiator/competitor.",
+              "translation": "O pes etmeyen bir müzakereci / rakip.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "persistent",
+            "translation": "ısrarlı, sebatkâr",
+            "example": {
+              "quote": "She has been persistent in pursuing the job.",
+              "translation": "O işi elde etme konusunda ısrarlı davrandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dogged",
+            "translation": "inatla sürdüren, azimli",
+            "example": {
+              "quote": "Her dogged efforts eventually paid off.",
+              "translation": "İnatçı çabaları sonunda karşılığını verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relentless",
+            "translation": "amansız, yılmaz",
+            "example": {
+              "quote": "The hunter was relentless in pursuit of his prey.",
+              "translation": "Avcı, avının peşinde yılmazdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "single-minded",
+            "translation": "tek hedefe kilitlenmiş",
+            "example": {
+              "quote": "She is very single-minded and determined to succeed.",
+              "translation": "O çok tek hedefe odaklı ve başarmaya kararlı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sarsılmaz, inatçı",
+        "note": "Fikrinden ya da yolundan dönmeyen kişiler için. steadfast, unwavering ve unyielding olumlu (sadık, sarsılmaz) kullanılır; stubborn, obstinate ve headstrong çoğu zaman olumsuz (inatçı, dik kafalı) anlam taşır.",
+        "words": [
+          {
+            "word": "steadfast",
+            "translation": "sadık, sarsılmaz",
+            "example": {
+              "quote": "He was steadfast in his support of the governor's policies.",
+              "translation": "Valinin politikalarına verdiği destekte sarsılmazdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unwavering",
+            "translation": "sarsılmaz, kararlı",
+            "example": {
+              "quote": "He has my unwavering support.",
+              "translation": "Benim sarsılmaz desteğim onunla.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unyielding",
+            "translation": "taviz vermeyen, boyun eğmeyen",
+            "example": {
+              "quote": "unyielding opposition/devotion",
+              "translation": "boyun eğmeyen muhalefet / bağlılık",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stubborn",
+            "translation": "inatçı",
+            "example": {
+              "quote": "She's wrong, but she's too stubborn to admit it.",
+              "translation": "Haksız, ama kabul edemeyecek kadar inatçı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obstinate",
+            "translation": "dik kafalı, inatçı",
+            "example": {
+              "quote": "his obstinate refusal to obey",
+              "translation": "onun itaat etmeyi inatla reddetmesi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "headstrong",
+            "translation": "dik başlı, ters",
+            "example": {
+              "quote": "The child is very headstrong.",
+              "translation": "Çocuk çok dik başlı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "tembel",
+    "summary": "Türkçede 'tembel' hem çalışmayı sevmeyen kişiyi hem de halsiz, isteksiz ya da ilgisiz birini anlatır. İngilizcede bunlar ayrı kelimelerle söylenir. Aşağıdaki kelimeler 'tembel' demek için kullanabileceğin anlamlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Çalışmayı sevmeyen, tembel (kişi)",
+        "note": "Kişinin karakterini suçlayan en doğrudan grup. lazy günlük konuşmada en yaygın olanıdır. indolent, slothful ve shiftless daha edebi ve ağır eleştiri taşır. idle ise 'işsiz güçsüz, boş duran' demektir, her zaman suçlama içermez.",
+        "words": [
+          {
+            "word": "lazy",
+            "translation": "tembel (en yaygın)",
+            "example": {
+              "quote": "a lazy child who avoided household chores",
+              "translation": "Ev işlerinden kaçan tembel bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "indolent",
+            "translation": "tembel, işten kaçan (resmi, edebi)",
+            "example": {
+              "quote": "She is indolent and irresponsible.",
+              "translation": "O tembel ve sorumsuz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slothful",
+            "translation": "tembel, uyuşuk (edebi)",
+            "example": {
+              "quote": "a slothful person",
+              "translation": "tembel bir insan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shiftless",
+            "translation": "tembel ve hırssız",
+            "example": {
+              "quote": "a lazy, shiftless person",
+              "translation": "tembel ve hırssız bir insan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "idle",
+            "translation": "işsiz güçsüz, boş gezen",
+            "example": {
+              "quote": "the idle rich [=rich people who do not have to work]",
+              "translation": "işsiz güçsüz zenginler [=çalışmak zorunda olmayan zenginler]",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unmotivated",
+            "translation": "isteksiz, motivasyonu olmayan",
+            "example": {
+              "quote": "I am/feel totally unmotivated to work today.",
+              "translation": "Bugün çalışmak için hiç isteğim yok.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Halsiz, uyuşuk, enerjisiz",
+        "note": "Karakterden çok o anki durumu anlatır: yorgunluk, sıcak, hastalık. lethargic ve listless insan için, sluggish hareket ve ekonomi için de kullanılır. languid ve torpid daha edebi ya da bilimsel kalır.",
+        "words": [
+          {
+            "word": "lethargic",
+            "translation": "halsiz, bitkin",
+            "example": {
+              "quote": "The patient is weak and lethargic.",
+              "translation": "Hasta zayıf ve halsiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "listless",
+            "translation": "isteksiz, bitkin",
+            "example": {
+              "quote": "The heat made everyone tired and listless.",
+              "translation": "Sıcak herkesi yorgun ve isteksiz yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sluggish",
+            "translation": "ağır, hantal, durgun",
+            "example": {
+              "quote": "The game picked up after a sluggish start.",
+              "translation": "Maç, ağır bir başlangıçtan sonra hareketlendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "languid",
+            "translation": "yavaş, uyuşuk, tembelce (edebi)",
+            "example": {
+              "quote": "It was a hot, languid summer day.",
+              "translation": "Sıcak, tembel geçen bir yaz günüydü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "torpid",
+            "translation": "uyuşuk, hareketsiz",
+            "example": {
+              "quote": "In winter, the frogs go into a torpid state.",
+              "translation": "Kışın kurbağalar uyuşuk bir hâle girer.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "İlgisiz, kayıtsız, pasif",
+        "note": "Tembelliğin 'umursamama' yönü. Bir konuya, ödeve ya da topluma karşı ilgi duymayan kişiyi anlatır. apathetic ve lackadaisical tutumu, passive, inactive ve inert ise hareketsizliği vurgular.",
+        "words": [
+          {
+            "word": "apathetic",
+            "translation": "ilgisiz, kayıtsız",
+            "example": {
+              "quote": "Young people are becoming increasingly apathetic.",
+              "translation": "Gençler giderek daha ilgisiz hâle geliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lackadaisical",
+            "translation": "baştan savma, gevşek",
+            "example": {
+              "quote": "His teachers did not approve of his lackadaisical approach to homework.",
+              "translation": "Öğretmenleri, ödevlere karşı baştan savma tavrını onaylamıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "passive",
+            "translation": "pasif, tepkisiz",
+            "example": {
+              "quote": "His passive acceptance of the decision surprised us.",
+              "translation": "Kararı pasif biçimde kabul etmesi bizi şaşırttı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inactive",
+            "translation": "hareketsiz, durgun",
+            "example": {
+              "quote": "Inactive people suffer higher rates of heart disease.",
+              "translation": "Hareketsiz insanlarda kalp hastalığı daha sık görülür.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inert",
+            "translation": "durgun, etkisiz",
+            "example": {
+              "quote": "How does he propose to stimulate the inert economy and create jobs?",
+              "translation": "Durgun ekonomiyi canlandırıp iş yaratmayı nasıl önerdi?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "cömert",
+    "summary": "Türkçede 'cömert' hem para ve zaman paylaşan kişiyi hem de gönlü büyük birini hem de bol bir porsiyonu ya da sofrayı anlatır. İngilizcede bunlar farklı kelimelerle söylenir. Aşağıdaki kelimeler kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Para, zaman ve yardım veren (cömert insan)",
+        "note": "Birinin elindekini başkalarıyla paylaşmasını anlatır. generous en genel olanıdır. liberal ve munificent bağış ve para için, charitable ve benevolent yardım amaçlı iş ve kişiler için, big-hearted günlük konuşmada kalbi geniş biri için kullanılır.",
+        "words": [
+          {
+            "word": "generous",
+            "translation": "cömert",
+            "example": {
+              "quote": "He was generous with both his time and his money.",
+              "translation": "Hem zamanı hem parası konusunda cömertti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "liberal",
+            "translation": "eli açık, cömert (with ile)",
+            "example": {
+              "quote": "She has always been liberal with her donations.",
+              "translation": "Bağışları konusunda hep eli açık olmuştur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "munificent",
+            "translation": "çok cömert (resmî, yüksek yazı dili)",
+            "example": {
+              "quote": "a munificent gift/donation",
+              "translation": "çok cömert bir hediye/bağış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "charitable",
+            "translation": "hayırsever, yardım amaçlı",
+            "example": {
+              "quote": "She makes a charitable donation/contribution every year.",
+              "translation": "Her yıl hayır amaçlı bir bağış yapıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "benevolent",
+            "translation": "iyiliksever, hayırsever",
+            "example": {
+              "quote": "a gift from a benevolent donor",
+              "translation": "hayırsever bir bağışçıdan gelen bir hediye",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "big-hearted",
+            "translation": "yüreği geniş, cömert ve iyi kalpli",
+            "example": {
+              "quote": "a big-hearted kid/person",
+              "translation": "yüreği geniş bir çocuk/insan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Özverili ve gönlü yüce",
+        "note": "Parayla ilgili olmak zorunda değil. Başkasını kendinden önce düşünen, büyüklük gösteren ya da konuğunu iyi ağırlayan kişiyi anlatır. magnanimous özellikle kazanan ya da güçlü tarafın karşısındakine büyüklük göstermesidir.",
+        "words": [
+          {
+            "word": "magnanimous",
+            "translation": "gönlü yüce, büyüklük gösteren",
+            "example": {
+              "quote": "The team was magnanimous in victory.",
+              "translation": "Takım zaferinde büyüklük gösterdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unselfish",
+            "translation": "bencil olmayan, fedakâr",
+            "example": {
+              "quote": "She's a very unselfish young woman.",
+              "translation": "O çok fedakâr bir genç kadın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "selfless",
+            "translation": "özverili",
+            "example": {
+              "quote": "a selfless act",
+              "translation": "özverili bir davranış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gracious",
+            "translation": "nazik ve zarif, cömertçe davranan",
+            "example": {
+              "quote": "It was very gracious of him to offer us a place to stay.",
+              "translation": "Bize kalacak yer teklif etmesi çok nazik ve cömertçe bir davranıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "noble",
+            "translation": "asil, yüce gönüllü",
+            "example": {
+              "quote": "It was noble of her to come forward with this information.",
+              "translation": "Bu bilgiyle öne çıkması asilce bir davranıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hospitable",
+            "translation": "misafirperver",
+            "example": {
+              "quote": "They were very hospitable to their guests.",
+              "translation": "Misafirlerine karşı çok misafirperverdiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Bol, bereketli, cömertçe (miktar)",
+        "note": "Kişiyi değil miktarı, sofrayı, övgüyü ya da ürünü anlatır: 'cömert porsiyon', 'bol bol teşekkür' gibi. lavish ve sumptuous gösterişli ve bol, ample ve plentiful yeterli ya da fazlasıyla var, abundant ve copious çok fazla demektir.",
+        "words": [
+          {
+            "word": "lavish",
+            "translation": "cömertçe, bol bol (övgü, harcama)",
+            "example": {
+              "quote": "She is lavish in giving praise to her employees.",
+              "translation": "Çalışanlarına övgüyü esirgemez, bol bol över.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bountiful",
+            "translation": "bereketli, bol",
+            "example": {
+              "quote": "a bountiful meal",
+              "translation": "bol ve bereketli bir yemek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sumptuous",
+            "translation": "gösterişli ve bol, şahane (yemek, sofra)",
+            "example": {
+              "quote": "a sumptuous banquet/dinner/feast",
+              "translation": "şahane bir ziyafet/akşam yemeği/şölen",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ample",
+            "translation": "fazlasıyla yeterli, bol",
+            "example": {
+              "quote": "They had ample money for the trip.",
+              "translation": "Gezi için fazlasıyla yeterli paraları vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "plentiful",
+            "translation": "bol, çok miktarda",
+            "example": {
+              "quote": "plentiful amounts of rain",
+              "translation": "bol miktarda yağmur",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abundant",
+            "translation": "bol, çok",
+            "example": {
+              "quote": "an abundant supply of food",
+              "translation": "bol miktarda yiyecek stoku",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "profuse",
+            "translation": "bol bol, taşan (teşekkür, özür)",
+            "example": {
+              "quote": "They were profuse in their thanks.",
+              "translation": "Bol bol teşekkür ettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "copious",
+            "translation": "çok miktarda, bol",
+            "example": {
+              "quote": "She sat in the front row and took copious notes during the lecture.",
+              "translation": "Ön sırada oturdu ve ders boyunca bolca not aldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "cimri",
+    "summary": "Türkçede 'cimri' hem kişiyi hem davranışı anlatır. İngilizcede ise cimri bir kişi için sıfatlar (stingy, miserly), cimri insanı adlandıran isimler (miser, skinflint) ve para harcamada aşırı tutumluluğu anlatan kelimeler ayrı ayrı kullanılır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Cimri (sıfat)",
+        "note": "Birine 'cimri' demek için en yaygın grup. stingy günlük konuşmada en sık kullanılandır; miserly ve tightfisted biraz daha güçlüdür, parsimonious ve niggardly resmî ya da yazılı dildedir. grasping ve greedy ise cimrilikten çok paraya ve mala düşkün, açgözlü insanı anlatır.",
+        "words": [
+          {
+            "word": "stingy",
+            "translation": "cimri, eli sıkı",
+            "example": {
+              "quote": "The company was too stingy to raise salaries.",
+              "translation": "Şirket maaşlara zam yapamayacak kadar cimriydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "miserly",
+            "translation": "pinti, hasis",
+            "example": {
+              "quote": "The team's miserly [=stingy, tightfisted] owner refused to pay for new equipment.",
+              "translation": "Takımın cimri sahibi yeni ekipman için para ödemeyi reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tightfisted",
+            "translation": "eli sıkı, cimri",
+            "example": {
+              "quote": "The company's tightfisted owner won't raise the workers' salaries.",
+              "translation": "Şirketin eli sıkı sahibi işçilerin maaşlarına zam yapmayacak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "parsimonious",
+            "translation": "aşırı tutumlu, cimri (resmî)",
+            "example": {
+              "quote": "The company is parsimonious [=stingy] with employee benefits.",
+              "translation": "Şirket çalışan haklarında cimri davranıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "niggardly",
+            "translation": "hasis, cimri (eski ve resmî)",
+            "example": {
+              "quote": "The story is about a niggardly [=stingy, miserly] old man who learns to share what he has with others.",
+              "translation": "Hikâye, sahip olduklarını başkalarıyla paylaşmayı öğrenen cimri yaşlı bir adamla ilgili.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grasping",
+            "translation": "paragöz, açgözlü",
+            "example": {
+              "quote": "Her grasping children fought over her property when she died.",
+              "translation": "Öldüğünde paragöz çocukları malı mülkü için kavga etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "greedy",
+            "translation": "açgözlü",
+            "example": {
+              "quote": "He was a ruthless and greedy businessman.",
+              "translation": "O, acımasız ve açgözlü bir iş adamıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Cimri kişi (isim)",
+        "note": "Cimri insanı adlandırmak için kullanılır. miser ve skinflint en klasiktir. Scrooge, Dickens'ın cimri karakterinden gelir. cheapskate ve tightwad günlük konuşmada, biraz alaycı söylenir.",
+        "words": [
+          {
+            "word": "miser",
+            "translation": "cimri, para canavarı",
+            "example": {
+              "quote": "a mean-spirited old miser",
+              "translation": "cimri, kötü huylu yaşlı bir adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "skinflint",
+            "translation": "pinti, eli sıkı kişi",
+            "example": {
+              "quote": "She is a penny-pinching skinflint.",
+              "translation": "O, her kuruşu sayan pinti biri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scrooge",
+            "translation": "cimri, tipik pinti",
+            "example": {
+              "quote": "His boss is a real Scrooge who never gives people raises.",
+              "translation": "Patronu insanlara asla zam vermeyen tam bir cimri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cheapskate",
+            "translation": "cimri, kuruşuna bakan kişi",
+            "example": {
+              "quote": "He is a cheapskate [=miser, skinflint] who almost never gives tips.",
+              "translation": "O, neredeyse hiç bahşiş vermeyen bir cimri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tightwad",
+            "translation": "eli sıkı kişi, cimri",
+            "example": {
+              "quote": "Her husband's such a tightwad that he never wants to go out to dinner.",
+              "translation": "Kocası o kadar cimri ki hiç dışarıda yemek yemek istemiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Harcamada aşırı tutumluluk",
+        "note": "Cimrilikten çok para harcama biçimini anlatır. penny-pinching olumsuzdur (her kuruşu sayan), skimpy az ve yetersiz miktar için söylenir. frugal ve thrifty ise genelde olumludur: 'tutumlu'. scrimp bir fiildir, 'idareli harcamak' demektir.",
+        "words": [
+          {
+            "word": "penny-pinching",
+            "translation": "her kuruşu sayan, kıt harcayan",
+            "example": {
+              "quote": "a penny-pinching shopper",
+              "translation": "her kuruşu sayan bir alışverişçi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frugal",
+            "translation": "tutumlu (olumlu)",
+            "example": {
+              "quote": "She's very frugal with her money.",
+              "translation": "Parası konusunda çok tutumlu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thrifty",
+            "translation": "tutumlu, idareli (olumlu)",
+            "example": {
+              "quote": "a thrifty family/shopper",
+              "translation": "tutumlu bir aile/alışverişçi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scrimp",
+            "translation": "kısıp idare etmek, kıt harcamak",
+            "example": {
+              "quote": "They scrimped and saved for their big vacation.",
+              "translation": "Büyük tatilleri için kısıp biriktirdiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "skimpy",
+            "translation": "kıt, cimrice verilmiş (miktar)",
+            "example": {
+              "quote": "a skimpy portion",
+              "translation": "cimrice bir porsiyon",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "kurnaz, açıkgöz",
+    "summary": "Türkçedeki 'kurnaz' ve 'açıkgöz' İngilizcede hem övgü hem yergi olabilir. Zekâsını işine ve yargısına iyi kullanan biri için olumlu kelimeler vardır. Başkasını kandırarak çıkar sağlayan biri için ise olumsuz kelimeler kullanılır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Olumlu: zeki, işini bilen",
+        "note": "Övgü anlamı taşır. clever ve smart günlük dilde 'zeki' demektir. shrewd, astute ve canny iş, para ve yargı konusunda isabetli karar verenler için kullanılır. streetwise zorlu şehir koşullarında hayatta kalmayı bilen kişiyi anlatır.",
+        "words": [
+          {
+            "word": "clever",
+            "translation": "zeki, akıllı",
+            "example": {
+              "quote": "Some cats are clever enough to figure out how to operate doorknobs.",
+              "translation": "Bazı kediler kapı kollarını nasıl açacaklarını çözecek kadar zekidir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "smart",
+            "translation": "akıllı, zeki",
+            "example": {
+              "quote": "He's a smart guy.",
+              "translation": "O zeki bir adam.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shrewd",
+            "translation": "açıkgöz, işini bilen",
+            "example": {
+              "quote": "She's shrewd about her investments.",
+              "translation": "Yatırımları konusunda açıkgözdür.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "astute",
+            "translation": "keskin zekâlı, durumu iyi kavrayan",
+            "example": {
+              "quote": "She made some astute observations about the movie industry.",
+              "translation": "Film endüstrisi hakkında bazı keskin gözlemlerde bulundu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "canny",
+            "translation": "açıkgöz, kurnaz (olumlu)",
+            "example": {
+              "quote": "a canny lawyer",
+              "translation": "açıkgöz bir avukat",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "streetwise",
+            "translation": "sokak zekâlı, hayatın içinden açıkgöz",
+            "example": {
+              "quote": "a smart, streetwise cop",
+              "translation": "zeki, sokak zekâlı bir polis",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Olumsuz: kurnaz, düzenbaz",
+        "note": "Genelde yergi anlamı taşır: hile, aldatma ya da kendi çıkarı için plan yapma vardır. cunning, crafty, sly ve wily 'kurnaz' demenin en yaygın yollarıdır. devious ve calculating daha ağır, güvenilmez ve çıkarcı bir tonu vardır. foxy ve slick ise kurnaz ama bazen hayranlık da uyandıran kişiler için geçer.",
+        "words": [
+          {
+            "word": "cunning",
+            "translation": "kurnaz, düzenbaz",
+            "example": {
+              "quote": "a cunning plan",
+              "translation": "kurnazca bir plan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crafty",
+            "translation": "kurnaz, sinsi",
+            "example": {
+              "quote": "a crafty schemer/plotter",
+              "translation": "kurnaz bir entrikacı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sly",
+            "translation": "sinsi kurnaz, ayyar",
+            "example": {
+              "quote": "a sly con man",
+              "translation": "kurnaz bir dolandırıcı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wily",
+            "translation": "kurt gibi, hileci",
+            "example": {
+              "quote": "She turned out to be a wily negotiator.",
+              "translation": "Kurnaz bir müzakereci olduğu ortaya çıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "artful",
+            "translation": "sinsice becerikli, ince kurnaz",
+            "example": {
+              "quote": "artful deception",
+              "translation": "ustaca bir aldatma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "devious",
+            "translation": "düzenbaz, dolambaçlı",
+            "example": {
+              "quote": "The company was accused of using devious methods to get the contract.",
+              "translation": "Şirket, sözleşmeyi almak için düzenbaz yöntemler kullanmakla suçlandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "calculating",
+            "translation": "hesapçı, çıkarcı",
+            "example": {
+              "quote": "a cold and calculating criminal",
+              "translation": "soğukkanlı ve hesapçı bir suçlu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foxy",
+            "translation": "tilki gibi kurnaz",
+            "example": {
+              "quote": "a foxy politician/strategy",
+              "translation": "tilki gibi kurnaz bir politikacı/strateji",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slick",
+            "translation": "cilalı, kurnaz (satıcı, avukat)",
+            "example": {
+              "quote": "a slick salesman",
+              "translation": "kurnaz, cilalı bir satıcı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar olumlu ve olumsuz tona göre yapıldı."
+  },
+  {
+    "tr": "kaba, saygısız",
+    "summary": "Türkçedeki 'kaba' ve 'saygısız' İngilizcede iki yöne ayrılır: karşısındakine ya da otoriteye pişkince karşı çıkan, arsız ve küstah tavırlar ile görgüsüz, bayağı ya da incitici kaba davranışlar. Aşağıdaki gruplar bu ayrıma göre sıralandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Arsız, küstah, saygısız",
+        "note": "Karşısındakine ya da otoriteye saygı göstermeyen, pişkin tavırlar. insolent, impudent ve impertinent daha ciddi ve resmîdir; cheeky, sassy ve saucy daha hafif, çoğu zaman şakacıdır. cocky kendine fazla güvenen, brazen utanmadan açıkça yapılan şeyler için kullanılır.",
+        "words": [
+          {
+            "word": "insolent",
+            "translation": "küstah, saygısız",
+            "example": {
+              "quote": "Insolent behavior will not be tolerated.",
+              "translation": "Küstah davranışa tahammül edilmeyecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "impudent",
+            "translation": "arsız, yüzsüz",
+            "example": {
+              "quote": "The boy was punished for his impudent behavior/attitude.",
+              "translation": "Çocuk arsız davranışı/tavrı yüzünden cezalandırıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "impertinent",
+            "translation": "terbiyesiz, haddini aşan",
+            "example": {
+              "quote": "She asked a few impertinent questions.",
+              "translation": "Birkaç haddini aşan soru sordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cheeky",
+            "translation": "arsız (şakacı, sempatik)",
+            "example": {
+              "quote": "a cheeky grin",
+              "translation": "arsız bir sırıtış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sassy",
+            "translation": "küstah, ukala (hafif)",
+            "example": {
+              "quote": "a sassy answer",
+              "translation": "ukala bir cevap",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "saucy",
+            "translation": "şımarık, arsızca eğlenceli",
+            "example": {
+              "quote": "saucy language",
+              "translation": "arsızca, oynak bir dil",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cocky",
+            "translation": "kendini beğenmiş, azmış",
+            "example": {
+              "quote": "Don't get too cocky about your chances of getting the job.",
+              "translation": "İşi alma şansın konusunda fazla havaya girme.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "irreverent",
+            "translation": "saygısız, densiz (ciddiye almayan)",
+            "example": {
+              "quote": "He has a delightfully irreverent sense of humor.",
+              "translation": "Çok hoş, hiçbir şeyi kutsal saymayan bir mizah anlayışı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "brazen",
+            "translation": "pişkin, utanmaz",
+            "example": {
+              "quote": "a brazen lie",
+              "translation": "utanmazca bir yalan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kaba, çekilmez, ayıp",
+        "note": "Nezaket ve görgü kurallarına uymayan, karşısındakini rahatsız eden davranış ve sözler. rude en genel kelimedir; impolite ve discourteous daha resmî ve yumuşaktır. crude, vulgar ve uncouth görgüsüz, bayağı söz ve davranışı anlatır; obnoxious çekilmez, can sıkıcı kişi için, offensive ve insulting incitici sözler için kullanılır.",
+        "words": [
+          {
+            "word": "rude",
+            "translation": "kaba, saygısız",
+            "example": {
+              "quote": "I was shocked by her rude behavior.",
+              "translation": "Kaba davranışı beni şoke etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "impolite",
+            "translation": "nezaketsiz, kaba",
+            "example": {
+              "quote": "It's impolite to talk during the performance.",
+              "translation": "Gösteri sırasında konuşmak nezaketsizliktir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discourteous",
+            "translation": "saygısız, nezaketten yoksun",
+            "example": {
+              "quote": "The waiter was discourteous to me.",
+              "translation": "Garson bana karşı nezaketsizdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "indelicate",
+            "translation": "kaba, ince düşünceden yoksun",
+            "example": {
+              "quote": "an indelicate question",
+              "translation": "densiz bir soru",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "uncouth",
+            "translation": "görgüsüz, kaba saba",
+            "example": {
+              "quote": "uncouth language/behavior",
+              "translation": "görgüsüz dil/davranış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crude",
+            "translation": "bayağı, kaba (müstehcen)",
+            "example": {
+              "quote": "They tell a lot of crude [=vulgar] jokes.",
+              "translation": "Çok sayıda bayağı fıkra anlatıyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vulgar",
+            "translation": "bayağı, görgüsüz",
+            "example": {
+              "quote": "I will not tolerate such vulgar language in my home.",
+              "translation": "Evimde böyle bayağı bir dile tahammül etmem.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obnoxious",
+            "translation": "çekilmez, sinir bozucu",
+            "example": {
+              "quote": "Some teenagers were being loud and obnoxious.",
+              "translation": "Bazı gençler gürültülü ve çekilmezdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "offensive",
+            "translation": "incitici, rahatsız edici",
+            "example": {
+              "quote": "He made some offensive remarks.",
+              "translation": "Birkaç incitici söz söyledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "insulting",
+            "translation": "hakaret edici, aşağılayıcı",
+            "example": {
+              "quote": "an insulting remark/attitude",
+              "translation": "aşağılayıcı bir söz/tutum",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "kötü niyetli, kötü kalpli",
+    "summary": "Türkçede 'kötü niyetli' ya da 'kötü kalpli' demek için İngilizcede çok sayıda kelime var; hangisini seçeceğin kötülüğün niyet mi, ahlak mı, acımasızlık mı yoksa tehdit mi olduğuna bağlıdır. Kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kötü niyetli, huysuz (niyet ve tavır)",
+        "note": "Birinin zarar verme, kırma ya da kötülük yapma isteğini anlatır. malevolent ve malicious resmî ve güçlü, spiteful ve vindictive kin ve intikam duygusunu, mean-spirited ve ill-natured ise genel huy kötülüğünü anlatır.",
+        "words": [
+          {
+            "word": "malevolent",
+            "translation": "kötü niyetli, art niyetli",
+            "example": {
+              "quote": "Her reputation has been hurt by malevolent [=malicious] gossip.",
+              "translation": "İtibarı kötü niyetli dedikodulardan zarar gördü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "malicious",
+            "translation": "kötü niyetli, zarar vermek isteyen",
+            "example": {
+              "quote": "a malicious liar",
+              "translation": "kötü niyetli bir yalancı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spiteful",
+            "translation": "kinci, hınçlı",
+            "example": {
+              "quote": "a spiteful remark",
+              "translation": "kırıcı, kinci bir söz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vindictive",
+            "translation": "intikamcı, kinci",
+            "example": {
+              "quote": "He became bitter and vindictive [=spiteful, vengeful] after his divorce.",
+              "translation": "Boşanmasından sonra acı ve intikamcı biri oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mean-spirited",
+            "translation": "kötü kalpli, hain ruhlu",
+            "example": {
+              "quote": "a mean-spirited person",
+              "translation": "kötü kalpli bir insan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ill-natured",
+            "translation": "huysuz, ters, kötü huylu",
+            "example": {
+              "quote": "an ill-natured remark",
+              "translation": "kötü niyetli, ters bir söz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Ahlaken kötü, şeytani",
+        "note": "Ahlak dışı, günahkâr ya da korkunç kötülük için kullanılır. evil ve wicked en yaygın olanlardır; nefarious, diabolical ve fiendish kötü planlar ve suçlar için, vile ise iğrenç, aşağılık davranışlar için kullanılır.",
+        "words": [
+          {
+            "word": "evil",
+            "translation": "kötü, şeytani",
+            "example": {
+              "quote": "an evil villain",
+              "translation": "şeytani bir kötü adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wicked",
+            "translation": "kötü, günahkâr",
+            "example": {
+              "quote": "a wicked act of cruelty",
+              "translation": "kötü bir zulüm eylemi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vile",
+            "translation": "aşağılık, iğrenç",
+            "example": {
+              "quote": "a vile and cowardly act",
+              "translation": "aşağılık ve korkakça bir hareket",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nefarious",
+            "translation": "alçak, ahlaksız",
+            "example": {
+              "quote": "a nefarious scheme to cheat people out of their money",
+              "translation": "insanları paralarından etmek için kurulmuş alçakça bir plan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "diabolical",
+            "translation": "şeytani",
+            "example": {
+              "quote": "a diabolical plot to overthrow the government",
+              "translation": "hükümeti devirmek için kurulmuş şeytani bir komplo",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fiendish",
+            "translation": "iblis gibi, canavarca",
+            "example": {
+              "quote": "a fiendish murderer",
+              "translation": "canavarca bir katil",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hateful",
+            "translation": "nefret dolu, nefret uyandıran",
+            "example": {
+              "quote": "hateful comments/words",
+              "translation": "nefret dolu yorumlar / sözler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Zalim, acımasız",
+        "note": "İnsanlara acımadan zarar veren kişiler ve davranışlar için kullanılır. cruel ve heartless merhametsizliği, ruthless acımasız kararlılığı, vicious şiddet ve sert saldırganlığı, nasty ise günlük konuşmada pis ve kötü davranışı anlatır.",
+        "words": [
+          {
+            "word": "cruel",
+            "translation": "zalim, acımasız",
+            "example": {
+              "quote": "a cruel dictator/tyrant",
+              "translation": "zalim bir diktatör / tiran",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vicious",
+            "translation": "gaddar, azgın",
+            "example": {
+              "quote": "a vicious attack/battle",
+              "translation": "gaddar bir saldırı / çatışma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heartless",
+            "translation": "kalpsiz, merhametsiz",
+            "example": {
+              "quote": "a heartless person/act",
+              "translation": "kalpsiz bir insan / hareket",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ruthless",
+            "translation": "acımasız, insafsız",
+            "example": {
+              "quote": "a ruthless killer",
+              "translation": "acımasız bir katil",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nasty",
+            "translation": "kötü, edepsiz, çirkin davranan",
+            "example": {
+              "quote": "That was a nasty [=cruel, mean] trick!",
+              "translation": "Bu çok kötü bir oyundu!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "venomous",
+            "translation": "zehirli dilli, zehir saçan",
+            "example": {
+              "quote": "venomous comments",
+              "translation": "zehir saçan yorumlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Uğursuz, tehditkâr, zararlı",
+        "note": "Bir kişinin görünüşü, bakışı ya da bir şeyin etkisi kötü bir şey olacağını hissettirdiğinde kullanılır. sinister ve baleful tehdit eden bir havayı, malign, malignant ve pernicious ise zararlı etkileri anlatır.",
+        "words": [
+          {
+            "word": "sinister",
+            "translation": "uğursuz, tekinsiz",
+            "example": {
+              "quote": "There was something sinister about him.",
+              "translation": "Onda uğursuz bir şey vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "baleful",
+            "translation": "tehditkâr, uğursuz",
+            "example": {
+              "quote": "He turned and gave us a baleful [=sinister] glance/glare/look.",
+              "translation": "Dönüp bize tehditkâr bir bakış attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "malign",
+            "translation": "zararlı, kötü niyetli",
+            "example": {
+              "quote": "He has used his power for malign [=malevolent] purposes.",
+              "translation": "Gücünü kötü amaçlar için kullandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "malignant",
+            "translation": "çok kötü, zararlı",
+            "example": {
+              "quote": "a powerful and malignant influence",
+              "translation": "güçlü ve zararlı bir etki",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pernicious",
+            "translation": "zararlı, sinsice yıkıcı",
+            "example": {
+              "quote": "She thinks television has a pernicious influence on our children.",
+              "translation": "Televizyonun çocuklarımız üzerinde zararlı bir etkisi olduğunu düşünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "huy, karakter, yapı",
+    "summary": "Türkçede 'huy', 'karakter' ya da 'yapı' dediğimiz şeyler İngilizcede kişinin genel mizacından tek bir özelliğine, bir şeye yatkınlığından düşünme biçimine kadar farklı kelimelerle anlatılır. Kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Huy, mizaç, genel yapı",
+        "note": "Bir kişinin genel ruh hâlini ve doğuştan gelen yapısını anlatır: 'Neşeli bir huyu var.' disposition ve temperament en yaygınlarıdır; nature ve makeup daha derindeki yapıyı, spirit içsel özü vurgular.",
+        "words": [
+          {
+            "word": "disposition",
+            "translation": "huy, mizaç",
+            "example": {
+              "quote": "He always had a cheerful/nervous disposition.",
+              "translation": "Her zaman neşeli/gergin bir huyu vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "temperament",
+            "translation": "mizaç, yaradılış",
+            "example": {
+              "quote": "She has a nervous temperament.",
+              "translation": "Gergin bir mizacı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nature",
+            "translation": "doğa, yaradılış (insanın özü)",
+            "example": {
+              "quote": "She's very competitive by nature.",
+              "translation": "O doğası gereği çok rekabetçi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "temper",
+            "translation": "huy, öfkeye yatkınlık",
+            "example": {
+              "quote": "She has a bad/hot/quick/terrible/violent temper.",
+              "translation": "Kötü/sert/çabuk parlayan bir huyu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "makeup",
+            "translation": "yapı, karakter yapısı",
+            "example": {
+              "quote": "His daring attitude toward risks is a major part of his makeup.",
+              "translation": "Riske karşı cesur tutumu, yapısının önemli bir parçası.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Karakter ve kişilik",
+        "note": "Bir insanın kendine özgü niteliklerinin bütününü ve dünyaya bakışını anlatır; attitude, outlook ve mentality düşünme biçimini gösterir. character daha çok ahlaki yapıyı ve genel havayı, personality insanı başkalarından ayıran özelliklerini, individuality ise benzersizliği vurgular.",
+        "words": [
+          {
+            "word": "character",
+            "translation": "karakter, kişilik",
+            "example": {
+              "quote": "He rarely shows his true character—that of a kind and sensitive person.",
+              "translation": "Gerçek karakterini, yani nazik ve duyarlı bir insan olduğunu nadiren gösterir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "personality",
+            "translation": "kişilik",
+            "example": {
+              "quote": "He has a very pleasant/strong personality.",
+              "translation": "Çok hoş/güçlü bir kişiliği var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "individuality",
+            "translation": "bireysellik, kendine özgülük",
+            "example": {
+              "quote": "She uses her clothing to express her individuality.",
+              "translation": "Bireyselliğini ifade etmek için kıyafetlerini kullanıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "attitude",
+            "translation": "tutum, bakış",
+            "example": {
+              "quote": "He has a positive/negative attitude about the changes.",
+              "translation": "Değişikliklere karşı olumlu/olumsuz bir tutumu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "outlook",
+            "translation": "bakış açısı, dünya görüşü",
+            "example": {
+              "quote": "her political outlook",
+              "translation": "onun siyasi bakış açısı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mentality",
+            "translation": "zihniyet",
+            "example": {
+              "quote": "He criticizes filmmakers for their blockbuster mentality.",
+              "translation": "Yönetmenleri gişe rekorcu zihniyetleri yüzünden eleştiriyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spirit",
+            "translation": "ruh, iç dünya",
+            "example": {
+              "quote": "Yoga is very healthy for both body and spirit.",
+              "translation": "Yoga hem beden hem ruh için çok sağlıklıdır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Özellik, huy (tek tek nitelikler)",
+        "note": "Kişinin tek bir yönünü ya da huyunu anlatır. trait ve characteristic nötrdür, attribute genelde olumlu niteliktir; quirk, foible ve idiosyncrasy tuhaf ya da küçük kusur sayılan huylar, streak ise bir yöndeki 'damar'dır.",
+        "words": [
+          {
+            "word": "trait",
+            "translation": "özellik, karakter özelliği",
+            "example": {
+              "quote": "Humility is an admirable trait.",
+              "translation": "Alçakgönüllülük takdire değer bir özelliktir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "characteristic",
+            "translation": "özellik, belirgin nitelik",
+            "example": {
+              "quote": "What are some of the characteristics of this breed of dog?",
+              "translation": "Bu köpek cinsinin özelliklerinden bazıları nelerdir?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "quality",
+            "translation": "nitelik, meziyet",
+            "example": {
+              "quote": "Pollution affects air/water quality.",
+              "translation": "Kirlilik hava/su kalitesini etkiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "attribute",
+            "translation": "(olumlu) nitelik, meziyet",
+            "example": {
+              "quote": "The interviewer asked me what I consider to be my best attribute.",
+              "translation": "Görüşmeci en iyi niteliğimin ne olduğunu düşündüğümü sordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "quirk",
+            "translation": "tuhaf huy, garip alışkanlık",
+            "example": {
+              "quote": "Everyone has their little quirks.",
+              "translation": "Herkesin küçük tuhaflıkları vardır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foible",
+            "translation": "küçük kusur, zaaf",
+            "example": {
+              "quote": "We all have our little foibles.",
+              "translation": "Hepimizin küçük zaafları var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "idiosyncrasy",
+            "translation": "kişiye özgü tuhaflık",
+            "example": {
+              "quote": "Her habit of using like in every sentence was just one of her idiosyncrasies.",
+              "translation": "Her cümlede 'like' kullanma alışkanlığı onun tuhaflıklarından yalnızca biriydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "streak",
+            "translation": "(huyda) damar, eğilim",
+            "example": {
+              "quote": "She has an adventurous/competitive streak in her.",
+              "translation": "İçinde maceracı/rekabetçi bir damar var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Eğilim, yatkınlık (isim)",
+        "note": "Birinin bir şeyi yapmaya doğal olarak yatkın olduğunu anlatır. tendency ve inclination günlük dilde yaygındır; propensity ve proclivity daha resmîdir ve çoğunlukla olumsuz şeyler için kullanılır; penchant ve predilection bir şeyden hoşlanmayı, bent ise doğal yeteneği vurgular.",
+        "words": [
+          {
+            "word": "tendency",
+            "translation": "eğilim, yatkınlık",
+            "example": {
+              "quote": "She has a tendency to overreact.",
+              "translation": "Aşırı tepki verme eğilimi var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inclination",
+            "translation": "eğilim, istek",
+            "example": {
+              "quote": "He's a loner by inclination.",
+              "translation": "Doğası gereği yalnız takılan biri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "propensity",
+            "translation": "(güçlü) yatkınlık, meyil",
+            "example": {
+              "quote": "She has a propensity to assume the worst.",
+              "translation": "En kötüsünü varsayma yatkınlığı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "proclivity",
+            "translation": "(genelde kötü) eğilim, meyil",
+            "example": {
+              "quote": "Why do some people have a proclivity for violence?",
+              "translation": "Bazı insanlar neden şiddete eğilimli?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "leaning",
+            "translation": "meyil, eğilim",
+            "example": {
+              "quote": "His political leanings are unknown.",
+              "translation": "Siyasi eğilimleri bilinmiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bent",
+            "translation": "yönelim, doğal eğilim",
+            "example": {
+              "quote": "students with a creative/scientific bent",
+              "translation": "yaratıcı/bilimsel yönelimi olan öğrenciler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "penchant",
+            "translation": "düşkünlük, belirgin eğilim",
+            "example": {
+              "quote": "He has a penchant for asking stupid questions.",
+              "translation": "Aptalca sorular sorma gibi bir huyu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "predilection",
+            "translation": "tercih, doğal düşkünlük",
+            "example": {
+              "quote": "She followed her own predilections.",
+              "translation": "Kendi eğilimlerinin peşinden gitti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bias",
+            "translation": "önyargılı eğilim, taraf tutma",
+            "example": {
+              "quote": "He showed a bias toward a few workers in particular.",
+              "translation": "Özellikle birkaç işçiye karşı taraflı davrandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yatkın olmak (prone to ve benzerleri)",
+        "note": "'-e yatkın, -meye meyilli' demek için sıfat kalıpları. prone to genelde olumsuz şeyler için (hata, hastalık) kullanılır; apt to ve inclined to davranış eğilimi, susceptible to ise kolay etkilenmeyi anlatır.",
+        "words": [
+          {
+            "word": "prone",
+            "translation": "yatkın, -e eğilimli",
+            "example": {
+              "quote": "He is somewhat prone to depression.",
+              "translation": "Biraz depresyona yatkın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inclined",
+            "translation": "meyilli, -mek isteyen",
+            "example": {
+              "quote": "I'm inclined to leave early, if that's OK with you.",
+              "translation": "Sizin için sakıncası yoksa erken ayrılmak istiyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apt",
+            "translation": "-e yatkın, -mesi olası",
+            "example": {
+              "quote": "Adolescents are more apt to take risks than adults are.",
+              "translation": "Ergenler yetişkinlerden daha çok risk almaya yatkındır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disposed",
+            "translation": "eğilimli, istekli",
+            "example": {
+              "quote": "Dogs that are naturally disposed toward fighting",
+              "translation": "doğası gereği kavgaya eğilimli köpekler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "susceptible",
+            "translation": "kolay etkilenen, hassas",
+            "example": {
+              "quote": "He is very susceptible to colds.",
+              "translation": "Çok kolay nezle olur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; 'prone to' ayrı bir madde olmadığı için prone olarak verildi. mindset ve predisposition Webster Learner's'ta bulunmadığı için alınmadı. Gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "titiz, derli toplu",
+    "summary": "Türkçedeki 'titiz' ve 'derli toplu', İngilizcede üç ayrı fikre ayrılır. Biri abartılı ve biraz eleştirel titizlik, biri işe gösterilen olumlu özen, biri de düzenli ve temiz olmaktır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Aşırı titiz, kuralcı, zor beğenen",
+        "note": "Bu grup titizliğin abartıldığı, biraz olumsuz ya da eleştirel anlam taşıyan halini anlatır. prim fazla ciddi ve kurallara bağlı insanlar için, fastidious, finicky ve fussy zor beğenen kişiler için, punctilious doğru davranış kurallarına takılanlar için, exacting ise çok şey bekleyen kişi ya da iş için kullanılır.",
+        "words": [
+          {
+            "word": "prim",
+            "translation": "aşırı ciddi, kuralcı, ağırbaşlı",
+            "example": {
+              "quote": "Her aunts were very prim and proper.",
+              "translation": "Teyzeleri çok ağırbaşlı ve kurallara düşkündü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fastidious",
+            "translation": "aşırı titiz, kılı kırk yaran",
+            "example": {
+              "quote": "He is fastidious about keeping the house clean.",
+              "translation": "Evi temiz tutma konusunda aşırı titizdir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "finicky",
+            "translation": "nazlı, ayrıntıya takılan, zor beğenen",
+            "example": {
+              "quote": "My teacher is finicky about grammar.",
+              "translation": "Öğretmenim dil bilgisi konusunda çok titizdir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fussy",
+            "translation": "seçici, zor beğenen, ince eleyip sık dokuyan",
+            "example": {
+              "quote": "She's always been fussy [=picky] about food.",
+              "translation": "Yemek konusunda hep seçici olmuştur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "punctilious",
+            "translation": "kurallara ve nezakete aşırı özen gösteren",
+            "example": {
+              "quote": "She's very punctilious about grammar.",
+              "translation": "Dil bilgisi konusunda çok titizdir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exacting",
+            "translation": "çok şey bekleyen, titiz, zorlu",
+            "example": {
+              "quote": "He has very exacting standards/requirements.",
+              "translation": "Çok titiz standartları ve beklentileri var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Dikkatli ve ayrıntıcı çalışan",
+        "note": "Bir işi hatasız yapmak için gösterilen olumlu titizlik. meticulous ve painstaking işin her ayrıntısına gösterilen özeni, scrupulous doğruluğa ve dürüstlüğe özeni, careful günlük dikkatli olmayı, precise kesinliği, methodical ise düzenli ve adım adım çalışmayı anlatır.",
+        "words": [
+          {
+            "word": "meticulous",
+            "translation": "çok titiz, özenli",
+            "example": {
+              "quote": "She's a meticulous researcher.",
+              "translation": "O çok titiz bir araştırmacıdır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "painstaking",
+            "translation": "büyük emek ve özenle yapılan",
+            "example": {
+              "quote": "painstaking work/research",
+              "translation": "büyük özen isteyen iş/araştırma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scrupulous",
+            "translation": "dikkatli, vicdanlı ve doğru yapmaya özen gösteren",
+            "example": {
+              "quote": "The work requires scrupulous attention to detail.",
+              "translation": "Bu iş ayrıntılara büyük bir dikkat gerektirir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "careful",
+            "translation": "dikkatli, özenli",
+            "example": {
+              "quote": "He is a careful driver.",
+              "translation": "Dikkatli bir sürücüdür.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "precise",
+            "translation": "net, kesin, tam",
+            "example": {
+              "quote": "Be sure to take precise measurements before you cut the cloth.",
+              "translation": "Kumaşı kesmeden önce ölçüleri tam olarak aldığından emin ol.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "methodical",
+            "translation": "düzenli, planlı, adım adım çalışan",
+            "example": {
+              "quote": "a methodical search",
+              "translation": "planlı ve sistemli bir arama",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Derli toplu, düzenli, tertemiz",
+        "note": "Bir yerin ya da kişinin düzenli ve temiz olması. neat ve tidy günlük konuşmada en yaygın olanlardır, orderly düzenin mantıklı olduğunu, spotless ve immaculate ise lekesiz, pırıl pırıl temizliği vurgular.",
+        "words": [
+          {
+            "word": "neat",
+            "translation": "derli toplu, düzgün",
+            "example": {
+              "quote": "He keeps his apartment neat and clean.",
+              "translation": "Dairesini derli toplu ve temiz tutar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tidy",
+            "translation": "derli toplu, toplanmış",
+            "example": {
+              "quote": "She keeps her desk tidy. [=neat]",
+              "translation": "Masasını derli toplu tutar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "orderly",
+            "translation": "düzenli, sıralı",
+            "example": {
+              "quote": "an orderly arrangement of pictures",
+              "translation": "resimlerin düzenli yerleşimi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spotless",
+            "translation": "tertemiz, lekesiz",
+            "example": {
+              "quote": "a spotless kitchen",
+              "translation": "tertemiz bir mutfak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "immaculate",
+            "translation": "pırıl pırıl, kusursuz temiz",
+            "example": {
+              "quote": "The house was always immaculate. [=spotless]",
+              "translation": "Ev her zaman pırıl pırıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "nezaket, kibarlık",
+    "summary": "Türkçedeki 'nezaket' ve 'kibarlık' İngilizcede birkaç farklı fikre bölünür: başkalarına karşı nazik davranış, görgü kuralları, kimseyi kırmadan konuşma becerisi ve kibar biri için kullanılan sıfatlar. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Nezaket, saygılı ve nazik davranış (isim)",
+        "note": "Başkalarına karşı gösterilen nazik davranışı anlatan genel isimler. courtesy ve civility en yaygınları, kindness daha sıcak ve içten. gallantry ve chivalry özellikle erkeğin kadına gösterdiği eski usul nezaketi anlatır.",
+        "words": [
+          {
+            "word": "courtesy",
+            "translation": "nezaket, kibarlık",
+            "example": {
+              "quote": "They treated us with courtesy and kindness.",
+              "translation": "Bize nezaket ve iyilikle davrandılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "civility",
+            "translation": "nezaket, medenilik (resmî, ölçülü)",
+            "example": {
+              "quote": "Everyone should be treated with civility.",
+              "translation": "Herkese nezaketle davranılmalı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "kindness",
+            "translation": "iyilik, nazik davranış",
+            "example": {
+              "quote": "You should treat your elders with kindness and respect.",
+              "translation": "Büyüklerine iyilik ve saygıyla davranmalısın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "consideration",
+            "translation": "saygı, düşünceli davranış",
+            "example": {
+              "quote": "He has no consideration for her feelings.",
+              "translation": "Onun duygularına hiç saygı göstermiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gallantry",
+            "translation": "beyefendilik, kibar ilgi (erkeğin kadına)",
+            "example": {
+              "quote": "Many women were charmed by his old-fashioned gallantry.",
+              "translation": "Birçok kadın onun eski usul beyefendiliğine hayran kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chivalry",
+            "translation": "şövalyelik, centilmenlik",
+            "example": {
+              "quote": "He paid her fare as an act of chivalry.",
+              "translation": "Bir centilmenlik göstergesi olarak onun ücretini ödedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Görgü kuralları ve incelik",
+        "note": "Toplumda doğru sayılan davranış biçimleri. etiquette yazılı olmayan kurallardır, decorum ve propriety resmî ortamda yakışık almayı anlatır. refinement ve genteel ince, kibar tavırlar içindir.",
+        "words": [
+          {
+            "word": "etiquette",
+            "translation": "görgü kuralları, adab",
+            "example": {
+              "quote": "Her failure to respond to the invitation was a serious breach of etiquette.",
+              "translation": "Davete cevap vermemesi görgü kurallarının ciddi bir ihlaliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "decorum",
+            "translation": "ağırbaşlılık, yakışık alır davranış",
+            "example": {
+              "quote": "He has no sense of decorum.",
+              "translation": "Ağırbaşlılık diye bir şey bilmiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "propriety",
+            "translation": "terbiye, toplumca uygun davranış",
+            "example": {
+              "quote": "She conducted herself with propriety.",
+              "translation": "Terbiyeli bir şekilde davrandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "refinement",
+            "translation": "incelik, zarafet",
+            "example": {
+              "quote": "a person of great refinement",
+              "translation": "çok ince ve zarif bir insan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "genteel",
+            "translation": "kibar, seçkin görgülü",
+            "example": {
+              "quote": "the genteel manners of an old southern gentleman",
+              "translation": "yaşlı bir güneyli beyefendinin kibar tavırları",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kırmadan davranmak (incelik, düşüncelilik)",
+        "note": "Karşıdakini üzmemeye ve incitmemeye dikkat eden nezaket. tact ve diplomacy zor konularda doğru söz seçmeyi, considerate ve respectful başkalarının duygularını gözetmeyi anlatır.",
+        "words": [
+          {
+            "word": "tact",
+            "translation": "incelik, kırmadan söyleme becerisi",
+            "example": {
+              "quote": "I was surprised by his lack of tact.",
+              "translation": "Nezaketsiz davranmasına şaşırdım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tactful",
+            "translation": "kibar, kırıcı olmayan",
+            "example": {
+              "quote": "It was tactful of her not to criticize me in front of my boss.",
+              "translation": "Beni patronumun yanında eleştirmemesi incelikti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "diplomacy",
+            "translation": "diplomasi, ince siyaset",
+            "example": {
+              "quote": "This is a situation that calls for tactful diplomacy.",
+              "translation": "Bu durum ince bir diplomasi gerektiriyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "considerate",
+            "translation": "düşünceli, saygılı",
+            "example": {
+              "quote": "It was very considerate of you to offer to help.",
+              "translation": "Yardım etmeyi teklif etmen çok düşünceliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "respectful",
+            "translation": "saygılı",
+            "example": {
+              "quote": "Children should be respectful of their elders.",
+              "translation": "Çocuklar büyüklerine saygılı olmalı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kibar biri için sıfatlar",
+        "note": "Birine 'kibar' ya da 'nazik' demek için. polite günlük dilde en yaygını, courteous daha resmî, civil asgari düzeyde nezaketi anlatır, gracious zarif ve cömert bir nezaket içindir.",
+        "words": [
+          {
+            "word": "polite",
+            "translation": "kibar, nazik",
+            "example": {
+              "quote": "Your children are very polite.",
+              "translation": "Çocukların çok kibar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "courteous",
+            "translation": "kibar, saygılı (resmî)",
+            "example": {
+              "quote": "The clerks were helpful and courteous.",
+              "translation": "Memurlar yardımsever ve kibardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "civil",
+            "translation": "kibar, ölçülü (en azından saygısız olmayan)",
+            "example": {
+              "quote": "It was hard to be civil when I felt so angry.",
+              "translation": "Bu kadar kızgınken kibar olmak zordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mannerly",
+            "translation": "terbiyeli, görgülü",
+            "example": {
+              "quote": "a mannerly young man",
+              "translation": "terbiyeli bir genç adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gracious",
+            "translation": "zarif ve nazik, incelikli",
+            "example": {
+              "quote": "It was very gracious of him to offer us a place to stay.",
+              "translation": "Bize kalacak yer teklif etmesi çok naziklikti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "ünlü, tanınmış",
+    "summary": "Türkçede 'ünlü' tek kelime, ama İngilizcede ünün türüne göre değişir: herkesin bildiği biri, başarısıyla saygı gören biri, efsaneye dönüşmüş ya da kötü bir şeyle tanınmış biri. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Genel olarak ünlü, herkesin bildiği",
+        "note": "En yaygın grup. famous ve well-known günlük dilde her yerde kullanılır; famed ve noted biraz daha yazı dilidir ve genelde for ile bir özelliği belirtir; popular ise çok sevilen demektir.",
+        "words": [
+          {
+            "word": "famous",
+            "translation": "ünlü (en genel)",
+            "example": {
+              "quote": "a famous entertainer/explorer/athlete/politician",
+              "translation": "ünlü bir sanatçı/kâşif/sporcu/siyasetçi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "well-known",
+            "translation": "tanınmış, bilinen",
+            "example": {
+              "quote": "a well-known writer/fact",
+              "translation": "tanınmış bir yazar / iyi bilinen bir gerçek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "famed",
+            "translation": "ünlü, şöhretli (genelde sevilen)",
+            "example": {
+              "quote": "a restaurant famed for its chili",
+              "translation": "acısıyla ünlü bir restoran",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "noted",
+            "translation": "tanınmış, adı çıkmış",
+            "example": {
+              "quote": "She is a noted scholar specializing in Latin-American literature.",
+              "translation": "Latin Amerika edebiyatında uzmanlaşmış tanınmış bir akademisyen.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "popular",
+            "translation": "popüler, çok sevilen",
+            "example": {
+              "quote": "a popular actor",
+              "translation": "popüler bir oyuncu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "renowned",
+            "translation": "üne kavuşmuş, adı yayılmış",
+            "example": {
+              "quote": "a renowned scientist",
+              "translation": "ünlü bir bilim insanı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "celebrated",
+            "translation": "ünlü, övgüyle anılan",
+            "example": {
+              "quote": "He is one of today's most celebrated young writers.",
+              "translation": "Günümüzün en ünlü genç yazarlarından biri.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Saygın, başarısıyla tanınan",
+        "note": "Resmî ve yazı dilinde, bir başarı ya da meslek yüzünden hem tanınan hem saygı gören kişiler için. eminent ve distinguished bilim insanı, doktor gibi kişilerle; illustrious kariyer ya da geçmişle sık kullanılır.",
+        "words": [
+          {
+            "word": "eminent",
+            "translation": "saygın, seçkin",
+            "example": {
+              "quote": "an eminent physician",
+              "translation": "saygın bir doktor",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "distinguished",
+            "translation": "seçkin, değerli",
+            "example": {
+              "quote": "a distinguished scientist/career",
+              "translation": "seçkin bir bilim insanı / parlak bir kariyer",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "illustrious",
+            "translation": "şanlı, parlak",
+            "example": {
+              "quote": "He has had an illustrious military career.",
+              "translation": "Şanlı bir askerî kariyeri oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "prominent",
+            "translation": "öne çıkan, önde gelen",
+            "example": {
+              "quote": "The new policy is opposed by prominent members of the faculty.",
+              "translation": "Yeni politikaya fakültenin önde gelen üyeleri karşı çıkıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "notable",
+            "translation": "kayda değer, önemli (kişi)",
+            "example": {
+              "quote": "a notable author",
+              "translation": "kayda değer bir yazar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Efsanevi ya da kötü şöhretli",
+        "note": "Hikâyelere konu olacak kadar ünlü olanlar: legendary, fabled, storied. infamous ve notorious ise kötü bir şeyle ünlü demektir; övgü değil olumsuz bir şöhreti anlatır.",
+        "words": [
+          {
+            "word": "legendary",
+            "translation": "efsanevi",
+            "example": {
+              "quote": "legendary musicians",
+              "translation": "efsanevi müzisyenler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fabled",
+            "translation": "masallara konu olmuş, ünlü",
+            "example": {
+              "quote": "She served us some of her fabled cherry pie.",
+              "translation": "Bize meşhur vişneli turtasından ikram etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "storied",
+            "translation": "hikâyelerle anılan, köklü",
+            "example": {
+              "quote": "She has a storied past/career.",
+              "translation": "Hikâyelerle dolu bir geçmişi/kariyeri var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "infamous",
+            "translation": "adı çıkmış, kötü şöhretli",
+            "example": {
+              "quote": "an infamous traitor",
+              "translation": "kötü şöhretli bir hain",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "notorious",
+            "translation": "berbat ünlü, adı çıkmış",
+            "example": {
+              "quote": "The coach is notorious for his violent outbursts.",
+              "translation": "Antrenör şiddetli öfke patlamalarıyla kötü ün yapmış.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
   }
 ]

@@ -9508,5 +9508,307 @@
       }
     ],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "commemorate": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/kəˈmeməreɪt/ · ABD /kəˈmɛməˌreɪt/",
+    "translation": "anmak, anısını yaşatmak · anısına (tören vb.) düzenlemek · anıt olmak",
+    "definition": "to exist or be done in order to remind people of (an important event or person from the past); to do something special in order to remember and honor (an important event or person from the past).",
+    "grammar": "commemorates, commemorated, commemorating · geçişli fiil: commemorate + nesne (olay, kişi, yıldönümü) · sık kullanım: commemorate the anniversary of …, be commemorated by/with …, a plaque/statue/stamp commemorating … · isim hali: commemoration (in commemoration of …)",
+    "forms": [
+      {
+        "word": "commemoration",
+        "kind": "isim",
+        "translation": "anma, anma töreni"
+      },
+      {
+        "word": "commemorative",
+        "kind": "sıfat",
+        "translation": "anma amaçlı, hatıra niteliğinde (commemorative stamp: anma pulu)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Anıt olmak",
+        "words": [
+          "memorialize",
+          "monumentalize"
+        ],
+        "note": "Bir şeyin kalıcı bir anıt ya da yapıyla hatırlanması; commemorate daha geniş olup tören ve anma eylemini de kapsar."
+      },
+      {
+        "label": "Tören ve uygulamayla anmak",
+        "words": [
+          "celebrate",
+          "keep",
+          "observe"
+        ],
+        "note": "Bir günü ya da olayı usulüne uygun biçimde kutlamak veya yerine getirmek; commemorate ise geçmişte olanı hatırlamaya vurgu yapar."
+      },
+      {
+        "label": "Saygı göstermek",
+        "words": [
+          "honor",
+          "remember",
+          "solemnize",
+          "consecrate",
+          "glorify"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: anmanın saygı ve ciddiyet yönünü gösterir."
+      }
+    ],
+    "antonyms": [
+      "forget",
+      "ignore",
+      "disregard",
+      "neglect"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Unutmak, görmezden gelmek",
+        "words": [
+          "blow off",
+          "disregard",
+          "forget",
+          "ignore",
+          "neglect",
+          "overlook"
+        ],
+        "note": "Webster'ın yakın zıtları: anılması gereken günü ya da olayı hiç anmamak."
+      },
+      {
+        "label": "Hiçe saymak",
+        "words": [
+          "disgrace",
+          "dishonor"
+        ],
+        "note": "Anmanın tersi olarak onuru zedelemek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "commemorate the anniversary",
+        "translation": "yıldönümünü anmak"
+      },
+      {
+        "phrase": "commemorate events",
+        "translation": "olayları anmak"
+      },
+      {
+        "phrase": "commemorate the life of",
+        "translation": "…-in hayatını anmak"
+      },
+      {
+        "phrase": "commemorate the founding",
+        "translation": "kuruluşu anmak"
+      },
+      {
+        "phrase": "commemorate a battle",
+        "translation": "bir savaşı anmak"
+      },
+      {
+        "phrase": "commemorate with a ceremony",
+        "translation": "törenle anmak"
+      },
+      {
+        "phrase": "a plaque commemorating",
+        "translation": "…-i anan bir plaket"
+      },
+      {
+        "phrase": "in order to commemorate",
+        "translation": "anmak amacıyla"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The festival commemorates the town's founding.",
+        "translation": "Festival, kasabanın kuruluşunu anıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The plaque commemorates the battle that took place here 200 years ago.",
+        "translation": "Plaket, 200 yıl önce burada yaşanan savaşı anıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Each year on this date we commemorate our ancestors with a special ceremony.",
+        "translation": "Her yıl bu tarihte atalarımızı özel bir törenle anarız.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "All of the director's films will be shown to commemorate [=observe] the 50th anniversary of his death.",
+        "translation": "Yönetmenin ölümünün 50. yıldönümünü anmak için tüm filmleri gösterilecek.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a stone obelisk commemorates the Battle of Bunker Hill",
+        "translation": "taştan bir dikilitaş Bunker Hill Savaşı'nı anıyor",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "let's commemorate Martin Luther King Day with readings of some of Dr. King's speeches",
+        "translation": "Martin Luther King Günü'nü, Dr. King'in bazı konuşmalarını okuyarak analım",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "If we wanted to conceal the noble action this purse commemorates, we should not expose it thus to view.",
+        "translation": "Bu kesenin anısını yaşattığı asil davranışı gizlemek isteseydik, onu böyle ortada bırakmazdık.",
+        "source": "Alexandre Dumas · The Count of Monte Cristo",
+        "url": "https://www.gutenberg.org/ebooks/1184"
+      },
+      {
+        "quote": "Micawber, to commemorate that eventful occasion.",
+        "translation": "Micawber, o olaylı günün anısına.",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Let's take this last night as a souvenir / To commemorate our love",
+        "translation": "Bu son geceyi bir hatıra olarak alalım, aşkımızın anısına.",
+        "source": "Victoria Monét · Good Bye · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Recalling the happiness is how I'll commemorate",
+        "translation": "Mutluluğu hatırlamak, onu anma biçimim olacak.",
+        "source": "Kali Uchis · All of the Good · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "porch": {
+    "kind": "noun",
+    "unit": "Ev ve çevre",
+    "ipa": "/pɔːtʃ/ · ABD /pɔɚtʃ/",
+    "translation": "(isim) veranda, sundurma, giriş sahanlığı, kapı önündeki çatılı bölüm",
+    "definition": "US: a structure attached to the entrance of a building that has a roof and that may or may not have walls. British: an entrance to a building that has a separate roof.",
+    "grammar": "sayılabilir isim: a porch, two porches · çoğul: porches · sık kullanım: on the porch, front/back porch, porch light, porch swing · ABD'de evin önündeki oturulabilen çatılı alan; İngiliz İngilizcesinde daha çok küçük giriş bölümü (kilise ya da ev girişi)",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Veranda türleri",
+        "words": [
+          "gallery",
+          "lanai",
+          "piazza",
+          "stoop",
+          "veranda"
+        ],
+        "note": "Evin girişindeki çatılı ya da açık alanlar; porch bunların en genel, günlük olanıdır. stoop daha çok açık basamaklı giriştir."
+      },
+      {
+        "label": "İlgili yapılar",
+        "words": [
+          "portico",
+          "sunporch",
+          "sunroom",
+          "solarium",
+          "sleeping porch"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: sütunlu giriş (portico) ya da camlı güneşlik gibi porch'a benzeyen yapılar."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "front porch",
+        "translation": "ön veranda"
+      },
+      {
+        "phrase": "back porch",
+        "translation": "arka veranda"
+      },
+      {
+        "phrase": "screened porch",
+        "translation": "sineklikli veranda"
+      },
+      {
+        "phrase": "enclosed porch",
+        "translation": "kapalı veranda"
+      },
+      {
+        "phrase": "covered porch",
+        "translation": "çatılı veranda"
+      },
+      {
+        "phrase": "porch light",
+        "translation": "veranda lambası"
+      },
+      {
+        "phrase": "porch swing",
+        "translation": "veranda salıncağı"
+      },
+      {
+        "phrase": "porch steps",
+        "translation": "veranda basamakları"
+      },
+      {
+        "phrase": "porch railing",
+        "translation": "veranda korkuluğu"
+      },
+      {
+        "phrase": "sit on the porch",
+        "translation": "verandada oturmak"
+      },
+      {
+        "phrase": "church porch",
+        "translation": "kilise girişi"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The house has a large front/back porch.",
+        "translation": "Evin geniş bir ön/arka verandası var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "an enclosed porch [=a porch that has walls]",
+        "translation": "kapalı bir veranda (duvarları olan veranda)",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "vacationers relaxing on the inn's spacious front porch",
+        "translation": "hanın geniş ön verandasında dinlenen tatilciler",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Every window and door was fastened and locked, and I returned baffled to the porch.",
+        "translation": "Her pencere ve kapı sürgülenmiş, kilitlenmişti; şaşkın bir halde verandaya döndüm.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "When I rallied, which I soon did, he walked gently with me up the path to the porch.",
+        "translation": "Kendimi toparladığımda, ki çabuk oldu, benimle birlikte yavaşça patikadan verandaya yürüdü.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "‘Hold your noise!’ cried a terrible voice, as a man started up from among the graves at the side of the church porch.",
+        "translation": "‘Sesini kes!’ diye bağırdı korkunç bir ses; kilise girişinin yanındaki mezarların arasından bir adam fırlamıştı.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I'll leave the porch light on",
+        "translation": "Veranda ışığını açık bırakacağım.",
+        "source": "Noah Kahan · Porch Light · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Let's just sit on this porch swing",
+        "translation": "Hadi şu veranda salıncağında oturalım.",
+        "source": "Muscadine Bloodline · Porch Swing Angel · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, örnekler ve eş anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

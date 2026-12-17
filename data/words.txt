@@ -48,3 +48,5 @@ vigor
 tenacity
 defiant
 gregarious
+commemorate
+porch

@@ -267,3 +267,9 @@ progress { width: 100%; accent-color: var(--ink); }
 .secondary { border: 1px solid var(--ink); background: var(--white); color: var(--ink); border-radius: 3px; padding: 13px 20px; font-weight: 700; min-height: 46px; }
 .secondary:hover { background: var(--mint); }
 .butter { background: var(--butter); }
+.blanks { font-size: 1.25rem; letter-spacing: .04em; font-family: ui-monospace, Menlo, Consolas, monospace; font-weight: 700; margin: 6px 0 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.spell-form { display: flex; gap: 8px; margin-bottom: 8px; }
+.spell-form input { flex: 1; min-width: 0; padding: 8px 10px; font: inherit; font-size: 1.1rem; border: 2px solid var(--ink); background: var(--paper); }
+.quiz-panel .secondary { margin-bottom: 8px; }
+.spell-form input { flex: 1 1 8em; width: auto; }
+.spell-form .answer { flex: 0 0 auto; width: auto; }

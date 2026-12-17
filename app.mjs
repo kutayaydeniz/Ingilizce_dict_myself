@@ -145,7 +145,7 @@ function start(words, grammar, synonyms, lookalikes) {
     return { batch, after: { order, position, round } };
   }
 
-  function quizCard(title, key, entries, back, backLabel) {
+  function quizCard(title, key, entries, back, backLabel, play = cycleQuiz) {
     if (entries.length < 2) return '';
     const state = quizState(key, entries.map(entry => entry.word));
     const total = Math.ceil(state.order.length / QUIZ_SIZE);
@@ -156,7 +156,7 @@ function start(words, grammar, synonyms, lookalikes) {
         el('h2', {}, title),
         el('p', { class: 'quiz-progress' }, 'Quiz ' + number + ' / ' + total + ' · Tur ' + (done ? state.round + 1 : state.round)
           + ' · ' + Math.min(QUIZ_SIZE, entries.length) + ' yeni kelime')),
-      button('Quizi başlat', () => cycleQuiz(key, entries, back, backLabel)));
+      button('Quizi başlat', () => play(key, entries, back, backLabel)));
   }
 
   function cycleQuiz(key, entries, back, backLabel) {
@@ -171,6 +171,93 @@ function start(words, grammar, synonyms, lookalikes) {
   function repeatQuiz(key, entries, chosen, back, backLabel) {
     playQuiz(buildQuiz(chosen, entries), back, backLabel, 'Sıradaki quiz', () => cycleQuiz(key, entries, back, backLabel),
       undefined, ['Quizi tekrar et', () => repeatQuiz(key, entries, chosen, back, backLabel)]);
+  }
+
+
+  // Eş anlamlılar quiz: the topic group and Turkish meaning are shown, the learner types the word (first letter given).
+  function spellEntries(topic) {
+    const seen = new Set();
+    return topic.groups.flatMap(group => group.words.map(item => ({ word: item.word, label: group.label, hint: item.translation })))
+      .filter(entry => !seen.has(entry.word) && seen.add(entry.word));
+  }
+
+  function spellCycle(key, entries, back, backLabel) {
+    const { batch, after } = nextQuiz(quizState(key, entries.map(entry => entry.word)));
+    const byWord = new Map(entries.map(entry => [entry.word, entry]));
+    const chosen = batch.map(word => byWord.get(word));
+    playSpell(shuffle(chosen), back, backLabel, () => spellCycle(key, entries, back, backLabel),
+      () => localStorage.setItem(key, JSON.stringify(after)), ['Quizi tekrar et', () => spellRepeat(key, entries, chosen, back, backLabel)]);
+  }
+
+  function spellRepeat(key, entries, chosen, back, backLabel) {
+    playSpell(shuffle(chosen), back, backLabel, () => spellCycle(key, entries, back, backLabel),
+      undefined, ['Quizi tekrar et', () => spellRepeat(key, entries, chosen, back, backLabel)]);
+  }
+
+  function playSpell(questions, back, backLabel, again, onDone, extra) {
+    let position = 0;
+    let correct = 0;
+    const missed = [];
+
+    function displayQuestion() {
+      const entry = questions[position];
+      const finalQuestion = position === questions.length - 1;
+      const feedback = el('p', { role: 'status', class: 'feedback', tabindex: '-1' });
+      const next = button(finalQuestion ? 'Sonucu gör' : 'Sonraki soru', () => {
+        position++;
+        if (finalQuestion) {
+          onDone?.();
+          result();
+        }
+        else displayQuestion();
+      });
+      next.hidden = true;
+      const blanks = [...entry.word].map((letter, i) => i === 0 ? letter : /[a-z]/i.test(letter) ? '_' : letter === ' ' ? '\u2003' : letter).join(' ');
+      const first = entry.word[0];
+      const input = el('input', { autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': 'İngilizce cevap', lang: 'en' });
+      input.value = first;
+      const check = el('button', { type: 'submit', class: 'answer' }, 'Kontrol et');
+      const reveal = button('Cevabı göster', () => grade(null), 'secondary');
+
+      function grade(value) {
+        const given = value === null ? '' : normalize(value);
+        const right = given === normalize(entry.word) || given === normalize(entry.word.slice(1));
+        if (right) correct++;
+        else missed.push(entry);
+        input.disabled = check.disabled = reveal.disabled = true;
+        feedback.textContent = right ? 'Doğru!' : 'Doğru cevap: ' + entry.word;
+        feedback.classList.add(right ? 'correct' : 'incorrect');
+        next.hidden = false;
+        feedback.focus();
+      }
+
+      const form = el('form', { class: 'spell-form' }, input, check);
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!input.disabled) grade(input.value);
+      });
+      const hint = entry.hint.replace(new RegExp(entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '…');
+      show(heading('Kelime quizi', 'Soru ' + (position + 1) + ' / ' + questions.length, back, backLabel),
+        el('section', { class: 'quiz-panel' },
+          el('progress', { value: position + 1, max: questions.length, 'aria-label': 'Quiz ilerlemesi' }),
+          el('p', { class: 'muted' }, entry.label),
+          el('h2', { class: 'prompt', lang: 'tr' }, hint),
+          el('p', { class: 'blanks', lang: 'en', 'aria-label': entry.word.length + ' harfli, ilk harf ' + first }, blanks),
+          form, reveal, feedback, next));
+      input.focus();
+      input.setSelectionRange(input.value.length, input.value.length);
+    }
+
+    function result() {
+      show(heading('Quiz tamamlandı', correct + ' / ' + questions.length + ' doğru', back, backLabel),
+        ...(missed.length ? [el('h2', {}, 'Tekrar edilecek kelimeler'),
+          el('ul', { class: 'rows' }, ...missed.map(entry => el('li', {}, el('span', { class: 'row' },
+            el('strong', { lang: 'en' }, entry.word), el('span', {}, entry.hint)))))] : []),
+        el('div', { class: 'result-actions' },
+          ...(extra ? [button(extra[0], extra[1], 'secondary')] : []), button('Sıradaki quiz', again)));
+    }
+
+    displayQuestion();
   }
 
   function lookalikeList() {
@@ -272,6 +359,7 @@ function start(words, grammar, synonyms, lookalikes) {
     const total = topic.groups.reduce((sum, group) => sum + group.words.length, 0);
     const known = new Map(words.filter(entry => entry.definition).map(entry => [normalize(entry.word), entry]));
     show(heading(topic.tr, total + ' İngilizce kelime', synonymList, 'Eş anlamlılar'),
+      quizCard('Kelime quizi', 'wordroom.synonyms.' + topic.tr, spellEntries(topic), () => synonymTopic(topic), topic.tr, spellCycle),
       el('article', { class: 'entry synonyms' },
         el('p', { class: 'summary' }, topic.summary),
         ...topic.groups.map(group => el('section', { class: 'rule' },

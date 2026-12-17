@@ -12097,5 +12097,2602 @@
       }
     ],
     "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "hata, yanlış, kusur",
+    "summary": "Türkçede 'hata' bir dikkatsizlik de olabilir, ciddi bir gaf da, bir nesnedeki kusur da, iki rakam arasındaki tutarsızlık da. İngilizce bunların her biri için ayrı kelime kullanır. Aşağıdaki kelimeler hatanın büyüklüğüne ve türüne göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Küçük hata, dikkatsizlik",
+        "note": "Günlük hayattaki küçük, çoğu zaman önemsiz hatalar: dalgınlık, gözden kaçırma, yazım yanlışı. Çoğu birinin kısa süreli dikkatsizliğinden doğar ve kolayca düzeltilir.",
+        "words": [
+          {
+            "word": "slip",
+            "translation": "küçük hata, pot kırma (dikkatsizlik)",
+            "example": {
+              "quote": "Their performance was very good except for a few minor slips.",
+              "translation": "Performansları birkaç küçük hata dışında çok iyiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lapse",
+            "translation": "anlık dalgınlık, dikkat kaybı",
+            "example": {
+              "quote": "He blamed the error on a minor mental lapse.",
+              "translation": "Hatayı küçük bir zihinsel dalgınlığa bağladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "oversight",
+            "translation": "gözden kaçırma",
+            "example": {
+              "quote": "The error was a simple oversight.",
+              "translation": "Hata basit bir gözden kaçırmaydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "goof",
+            "translation": "aptalca küçük hata (günlük dil)",
+            "example": {
+              "quote": "I made a major goof.",
+              "translation": "Büyük bir aptalca hata yaptım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "boo-boo",
+            "translation": "ufak gaf, yanlışlık (günlük dil)",
+            "example": {
+              "quote": "I made a slight boo-boo when I added up the numbers.",
+              "translation": "Sayıları toplarken küçük bir hata yaptım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "typo",
+            "translation": "yazım hatası (daktilo/klavye)",
+            "example": {
+              "quote": "I spotted three typos on the menu.",
+              "translation": "Menüde üç yazım hatası fark ettim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "misprint",
+            "translation": "baskı hatası",
+            "example": {
+              "quote": "a book with many misprints",
+              "translation": "baskı hatası çok olan bir kitap",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "peccadillo",
+            "translation": "önemsiz kusur, hafif kabahat",
+            "example": {
+              "quote": "a politician's sexual peccadillos",
+              "translation": "bir politikacının cinsel kaçamakları, küçük kusurları",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Ciddi, utandırıcı veya genel hata",
+        "note": "Daha ağır, sonuçları olan ya da herkesin önünde utandıran hatalar. mistake ve error her bağlamda kullanılan genel kelimelerdir; blunder aptalca/dikkatsiz büyük hata; gaffe, faux pas ve blooper sosyal ya da kamusal ortamdaki utandırıcı hatadır; howler komik derecede saçma hatadır.",
+        "words": [
+          {
+            "word": "mistake",
+            "translation": "hata, yanlış (en genel)",
+            "example": {
+              "quote": "a costly/serious/bad mistake",
+              "translation": "pahalıya mal olan / ciddi / kötü bir hata",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "error",
+            "translation": "hata, yanlış (resmî, teknik)",
+            "example": {
+              "quote": "I made an error in my calculations.",
+              "translation": "Hesaplamalarımda bir hata yaptım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blunder",
+            "translation": "büyük gaf, ciddi hata",
+            "example": {
+              "quote": "The accident was the result of a series of blunders.",
+              "translation": "Kaza bir dizi büyük hatanın sonucuydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "misstep",
+            "translation": "yanlış adım, stratejik hata",
+            "example": {
+              "quote": "Their decision to relocate the company was a major misstep.",
+              "translation": "Şirketi taşıma kararları büyük bir yanlış adımdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gaffe",
+            "translation": "gaf (sosyal ortamda)",
+            "example": {
+              "quote": "He realized that he had committed/made an awful/embarrassing gaffe when he mispronounced her name.",
+              "translation": "Adını yanlış telaffuz ettiğinde korkunç, utandırıcı bir gaf yaptığını fark etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "faux pas",
+            "translation": "densizlik, adaba aykırı hata",
+            "example": {
+              "quote": "Arriving too early would be a serious/major faux pas.",
+              "translation": "Çok erken gelmek ciddi bir densizlik olurdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blooper",
+            "translation": "herkesin önünde yapılan utandırıcı hata",
+            "example": {
+              "quote": "The politician's blooper was shown on every TV channel.",
+              "translation": "Politikacının gafı her televizyon kanalında gösterildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "howler",
+            "translation": "komik, saçma hata",
+            "example": {
+              "quote": "The article was full of howlers.",
+              "translation": "Makale saçma hatalarla doluydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kusur, eksiklik, arıza",
+        "note": "Hatanın kendisi değil, bir nesnenin, planın ya da kişinin yetersiz yanı. defect ve flaw nesnelerdeki kusurdur; fault ve shortcoming daha çok karakter ya da planın zayıf yönüdür; blemish yüzeydeki leke ya da itibardaki lekedir; glitch ve bug bilgisayar/makine kaynaklı teknik hatadır.",
+        "words": [
+          {
+            "word": "defect",
+            "translation": "kusur, bozukluk",
+            "example": {
+              "quote": "They examine their products for defects.",
+              "translation": "Ürünlerini kusurlara karşı inceliyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flaw",
+            "translation": "kusur, çatlak, zayıf nokta",
+            "example": {
+              "quote": "There are a few flaws in your argument.",
+              "translation": "Savunmanda birkaç kusur var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fault",
+            "translation": "kusur, zayıf yön",
+            "example": {
+              "quote": "Lack of courage is his worst fault.",
+              "translation": "Cesaret eksikliği onun en büyük kusurudur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blemish",
+            "translation": "leke, kusur (görünüş ya da itibar)",
+            "example": {
+              "quote": "The table had a few scratches and minor blemishes.",
+              "translation": "Masada birkaç çizik ve küçük leke vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "imperfection",
+            "translation": "kusur, kusursuz olmama",
+            "example": {
+              "quote": "He detected several imperfections in the surface of the jewel.",
+              "translation": "Mücevherin yüzeyinde birkaç kusur fark etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shortcoming",
+            "translation": "eksik yön, yetersizlik",
+            "example": {
+              "quote": "Her lack of attention to detail is her biggest shortcoming.",
+              "translation": "Ayrıntılara dikkat etmemesi onun en büyük eksiğidir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deficiency",
+            "translation": "eksiklik, yetersizlik",
+            "example": {
+              "quote": "There are several deficiencies in his plan.",
+              "translation": "Planında birkaç eksiklik var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "glitch",
+            "translation": "küçük teknik aksaklık",
+            "example": {
+              "quote": "A technical glitch caused a temporary shutdown.",
+              "translation": "Teknik bir aksaklık geçici kapanmaya yol açtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bug",
+            "translation": "yazılım hatası",
+            "example": {
+              "quote": "We found/detected a bug [=glitch] in the program.",
+              "translation": "Programda bir hata (bug) bulduk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tutarsızlık, doğru olmama",
+        "note": "Iki şey arasında uyuşmayan yerler: rakamlar, ifadeler, anlatılar. Resmî ve yazılı dilde, kontrol/inceleme bağlamında sık kullanılır.",
+        "words": [
+          {
+            "word": "discrepancy",
+            "translation": "tutarsızlık, uyuşmazlık",
+            "example": {
+              "quote": "There were discrepancies between their accounts of the accident.",
+              "translation": "Kazayla ilgili anlatımları arasında tutarsızlıklar vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inconsistency",
+            "translation": "tutarsızlık, çelişki",
+            "example": {
+              "quote": "We noted a major inconsistency in his story.",
+              "translation": "Hikâyesinde büyük bir tutarsızlık fark ettik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inaccuracy",
+            "translation": "yanlışlık, doğru olmayan bilgi",
+            "example": {
+              "quote": "The text is filled with inaccuracies.",
+              "translation": "Metin yanlışlıklarla dolu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fallacy",
+            "translation": "yanılgı, yanlış inanış",
+            "example": {
+              "quote": "It's a fallacy (to believe) that the Earth is flat.",
+              "translation": "Dünyanın düz olduğuna inanmak bir yanılgıdır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disparity",
+            "translation": "fark, eşitsizlik",
+            "example": {
+              "quote": "There is a great disparity between (the) rich and (the) poor in this country.",
+              "translation": "Bu ülkede zengin ile yoksul arasında büyük bir uçurum var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mismatch",
+            "translation": "uyumsuzluk",
+            "example": {
+              "quote": "a mismatch between supply and demand",
+              "translation": "arz ile talep arasındaki uyumsuzluk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "boşuna, faydasız, anlamsız",
+    "summary": "Türkçede 'boşuna', 'faydasız' ya da 'anlamsız' dediğimiz durumlar İngilizcede ayrı kelimelerle anlatılır: sonuç vermeyen bir çaba, amacı olmayan bir şey ya da hiçbir değeri olmayan bir nesne. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Çaba sonuç vermiyor (boşa giden uğraş)",
+        "note": "Bir deneme, çaba ya da girişim istenen sonucu getirmediğinde kullanılır. futile ve fruitless yazıda çok yaygındır; vain ve unavailing daha edebi ve resmîdir; ineffective bir yöntemin, ilacın ya da kişinin etkisiz olmasını anlatır.",
+        "words": [
+          {
+            "word": "vain",
+            "translation": "boşuna, nafile",
+            "example": {
+              "quote": "They made a vain attempt to escape.",
+              "translation": "Kaçmak için boşuna bir girişimde bulundular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "futile",
+            "translation": "boşuna, nafile, sonuçsuz",
+            "example": {
+              "quote": "All our efforts proved futile.",
+              "translation": "Bütün çabalarımız boşa çıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fruitless",
+            "translation": "sonuçsuz, verimsiz",
+            "example": {
+              "quote": "They made a fruitless attempt to find a solution.",
+              "translation": "Bir çözüm bulmak için sonuçsuz bir girişimde bulundular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unavailing",
+            "translation": "nafile, işe yaramayan (resmî)",
+            "example": {
+              "quote": "unavailing arguments/efforts",
+              "translation": "nafile tartışmalar / çabalar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unproductive",
+            "translation": "verimsiz, sonuç getirmeyen",
+            "example": {
+              "quote": "The talks were unproductive.",
+              "translation": "Görüşmelerden verim alınamadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ineffective",
+            "translation": "etkisiz, işe yaramayan",
+            "example": {
+              "quote": "The treatment was ineffective against the disease.",
+              "translation": "Tedavi hastalığa karşı etkisiz kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abortive",
+            "translation": "yarım kalan, başarısız",
+            "example": {
+              "quote": "He made several abortive attempts to escape.",
+              "translation": "Kaçmak için birkaç başarısız girişimde bulundu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Amaçsız, anlamsız",
+        "note": "Bir şeyin bir nedeni, amacı ya da anlamı olmadığında kullanılır. pointless günlük konuşmada en yaygın olanıdır; senseless özellikle anlamsız şiddet ve ölümler için; vacuous boş, derinliksiz sözler için; groundless korku ve suçlamaların dayanaksız olduğunu söyler.",
+        "words": [
+          {
+            "word": "pointless",
+            "translation": "anlamsız, boşuna",
+            "example": {
+              "quote": "It's pointless to argue with her.",
+              "translation": "Onunla tartışmak boşuna.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meaningless",
+            "translation": "anlamsız, içi boş",
+            "example": {
+              "quote": "The movie was filled with meaningless violence.",
+              "translation": "Film anlamsız şiddetle doluydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "senseless",
+            "translation": "mantıksız, nedensiz, anlamsız",
+            "example": {
+              "quote": "senseless acts of violence",
+              "translation": "anlamsız şiddet eylemleri",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "aimless",
+            "translation": "amaçsız, hedefsiz",
+            "example": {
+              "quote": "an aimless conversation",
+              "translation": "amaçsız bir sohbet",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "purposeless",
+            "translation": "amaçsız, nedensiz",
+            "example": {
+              "quote": "purposeless suffering",
+              "translation": "nedensiz acı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vacuous",
+            "translation": "boş, içeriksiz",
+            "example": {
+              "quote": "vacuous comments/remarks",
+              "translation": "içi boş yorumlar / sözler",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "idle",
+            "translation": "boş, değeri olmayan (söylenti, tahmin)",
+            "example": {
+              "quote": "There has been a lot of idle speculation about what might happen, but no one really knows.",
+              "translation": "Ne olabileceği hakkında çok boş tahmin yürütüldü ama kimse gerçekten bilmiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "groundless",
+            "translation": "asılsız, dayanaksız",
+            "example": {
+              "quote": "The charges against him were (completely) groundless.",
+              "translation": "Ona yöneltilen suçlamalar (tamamen) asılsızdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Değersiz, işe yaramaz, umutsuz",
+        "note": "Bir şeyin ya da kişinin yararı, değeri ya da kurtuluş ihtimali olmadığında kullanılır. useless işlevsizliği, worthless değersizliği, hopeless ise umudun ya da düzelme ihtimalinin kalmadığını vurgular.",
+        "words": [
+          {
+            "word": "useless",
+            "translation": "işe yaramaz, yararsız",
+            "example": {
+              "quote": "The tent is useless in wet conditions.",
+              "translation": "Çadır ıslak koşullarda işe yaramıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "worthless",
+            "translation": "değersiz, hiçbir işe yaramaz",
+            "example": {
+              "quote": "This land is worthless for agriculture.",
+              "translation": "Bu arazi tarım için değersiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "valueless",
+            "translation": "değersiz, kıymetsiz",
+            "example": {
+              "quote": "No one's life is valueless.",
+              "translation": "Hiç kimsenin hayatı değersiz değildir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unprofitable",
+            "translation": "yararsız, verimsiz",
+            "example": {
+              "quote": "an unprofitable discussion",
+              "translation": "verimsiz bir tartışma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hopeless",
+            "translation": "umutsuz, çaresiz",
+            "example": {
+              "quote": "a hopeless situation",
+              "translation": "umutsuz bir durum",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "az, yetersiz, kıt",
+    "summary": "Türkçede 'az', 'yetersiz' ya da 'kıt' derken İngilizce kelime, neyin az olduğuna ve ne kadar eleştirel konuştuğuna göre değişir: cüzi bir miktar, ihtiyacı karşılamayan bir durum ya da seyrek ve sınırlı bir şey. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Çok az, cüzi miktar",
+        "note": "Bir şeyin miktarı beklenenden çok az olduğunda kullanılır. measly ve paltry küçümseyici, 'sadece bu kadar mı' tonundadır; scant ve skimpy daha nötr ya da eleştireldir; minimal ve negligible ise resmî, yansız bir dille 'ihmal edilecek kadar az' der.",
+        "words": [
+          {
+            "word": "scant",
+            "translation": "çok az, yok denecek kadar",
+            "example": {
+              "quote": "She paid scant attention to the facts.",
+              "translation": "Gerçeklere çok az dikkat gösterdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meager",
+            "translation": "yetersiz, cılız (maaş, yemek, hasat)",
+            "example": {
+              "quote": "We'll have to do the best we can with this year's meager harvest.",
+              "translation": "Bu yılın cılız hasadıyla elimizden gelenin en iyisini yapmak zorunda kalacağız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "paltry",
+            "translation": "cüzi, komik derecede az",
+            "example": {
+              "quote": "Sales have increased by a paltry two percent.",
+              "translation": "Satışlar sadece yüzde iki gibi cüzi bir oranda arttı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "measly",
+            "translation": "beş para etmez, hasis (konuşma dili)",
+            "example": {
+              "quote": "He left a measly dime for a tip.",
+              "translation": "Bahşiş olarak beş para etmez bir on sent bıraktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "skimpy",
+            "translation": "kıt, cimri ölçülü",
+            "example": {
+              "quote": "a skimpy portion",
+              "translation": "kıt bir porsiyon",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scanty",
+            "translation": "az, kıt",
+            "example": {
+              "quote": "scanty data",
+              "translation": "kıt veri",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "minimal",
+            "translation": "asgari, çok az",
+            "example": {
+              "quote": "The storm caused minimal damage.",
+              "translation": "Fırtına çok az hasara yol açtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "negligible",
+            "translation": "ihmal edilebilir",
+            "example": {
+              "quote": "The price difference was negligible.",
+              "translation": "Fiyat farkı ihmal edilebilir düzeydeydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yetersiz, eksik",
+        "note": "Bir şey ihtiyacı karşılamadığında, 'yeterli değil' demek için kullanılır. insufficient ve inadequate resmî yazıda yaygındır; deficient ve lacking bir niteliğin ya da maddenin eksik olduğunu belirtir (deficient in / lacking in); wanting daha edebî ve eski bir kullanımdır.",
+        "words": [
+          {
+            "word": "inadequate",
+            "translation": "yetersiz",
+            "example": {
+              "quote": "These supplies are inadequate to meet our needs.",
+              "translation": "Bu malzemeler ihtiyaçlarımızı karşılamaya yetersiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "insufficient",
+            "translation": "yetersiz (kanıt, gelir)",
+            "example": {
+              "quote": "The case was thrown out because of insufficient evidence.",
+              "translation": "Dava yetersiz delil nedeniyle düşürüldü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deficient",
+            "translation": "eksik, noksan",
+            "example": {
+              "quote": "a diet deficient in certain vitamins",
+              "translation": "bazı vitaminler bakımından eksik bir beslenme",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lacking",
+            "translation": "eksik, bulunmayan",
+            "example": {
+              "quote": "Evidence that supports his claims is lacking.",
+              "translation": "İddialarını destekleyen kanıt eksik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wanting",
+            "translation": "yetersiz, eksik (edebî)",
+            "example": {
+              "quote": "They were wanting in common sense.",
+              "translation": "Sağduyudan yoksundular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "short",
+            "translation": "kıt, yetersiz kalan",
+            "example": {
+              "quote": "Time is running short.",
+              "translation": "Zaman daralıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "poor",
+            "translation": "fakir, yetersiz",
+            "example": {
+              "quote": "She has a poor vocabulary.",
+              "translation": "Kelime dağarcığı yetersiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Seyrek, kıt, sınırlı",
+        "note": "Bir şeyin yaygın ya da bol olmadığını, dağınık, sınırlı ya da zayıf olduğunu anlatır. sparse seyrek (veri, bitki örtüsü); scarce bulunması zor (kaynak, yiyecek); limited sınırlı; slim ve slight ihtimal gibi şeylerin zayıf olduğunu söyler; thin ve sketchy ise bilgi ya da ayrıntının az olması için de kullanılır.",
+        "words": [
+          {
+            "word": "sparse",
+            "translation": "seyrek, az",
+            "example": {
+              "quote": "Reliable data is sparse.",
+              "translation": "Güvenilir veri az.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scarce",
+            "translation": "kıt, az bulunan",
+            "example": {
+              "quote": "Food was getting scarce during the drought.",
+              "translation": "Kuraklık sırasında yiyecek kıtlaşıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "limited",
+            "translation": "sınırlı",
+            "example": {
+              "quote": "Our country has very limited resources.",
+              "translation": "Ülkemizin kaynakları çok sınırlı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slim",
+            "translation": "zayıf (ihtimal), düşük",
+            "example": {
+              "quote": "They have only a slim chance of winning.",
+              "translation": "Kazanma şansları çok zayıf.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slight",
+            "translation": "hafif, zayıf",
+            "example": {
+              "quote": "There is a slight chance of rain.",
+              "translation": "Hafif bir yağmur ihtimali var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thin",
+            "translation": "seyrekleşen, azalan",
+            "example": {
+              "quote": "The trees thinned as we climbed higher.",
+              "translation": "Yükseğe çıktıkça ağaçlar seyrekleşti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sketchy",
+            "translation": "eksik, ayrıntısız",
+            "example": {
+              "quote": "The details about the accident are still a little sketchy.",
+              "translation": "Kazayla ilgili ayrıntılar hâlâ biraz eksik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "şiddetli, ateşli, hararetli",
+    "summary": "Türkçedeki 'şiddetli', 'ateşli' ve 'hararetli' İngilizcede neyin şiddetli olduğuna göre ayrılır: tutkulu bir inanç, fiziksel vahşilik ya da kızışmış bir tartışma. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Duygusal ateşlilik (tutku, inanç, bağlılık)",
+        "note": "Güçlü duygu ve inançla bir şeyi savunmak, sevmek ya da istemek için. Çoğunlukla olumlu ve resmî/yazılı dilde; vehement daha sert, öfkeye yakındır.",
+        "words": [
+          {
+            "word": "vehement",
+            "translation": "sert ve coşkulu, hararetli (çoğu kez öfkeli)",
+            "example": {
+              "quote": "He issued a vehement denial of the accusation.",
+              "translation": "Suçlamaya sert bir yalanlama yayımladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fervent",
+            "translation": "ateşli, hararetli, içten",
+            "example": {
+              "quote": "They entered a fervent debate over the death penalty.",
+              "translation": "İdam cezası üzerine hararetli bir tartışmaya girdiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "passionate",
+            "translation": "tutkulu, ateşli",
+            "example": {
+              "quote": "He gave a passionate speech on tax reform.",
+              "translation": "Vergi reformu üzerine tutkulu bir konuşma yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ardent",
+            "translation": "ateşli, gönülden bağlı",
+            "example": {
+              "quote": "She is an ardent believer in her religion.",
+              "translation": "Dinine ateşle bağlı bir inanan.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "zealous",
+            "translation": "gayretli, bağlılıkla destekleyen",
+            "example": {
+              "quote": "She was one of the president's most zealous supporters.",
+              "translation": "Başkanın en gayretli destekçilerinden biriydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "impassioned",
+            "translation": "duygu yüklü, yürekten",
+            "example": {
+              "quote": "Her lawyer made an impassioned argument in her defense.",
+              "translation": "Avukatı onun savunmasında duygu dolu bir savunma yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "burning",
+            "translation": "yakıcı, içten içe yanan (arzu, nefret)",
+            "example": {
+              "quote": "his burning desire to succeed",
+              "translation": "başarılı olma yönündeki yakıcı arzusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Şiddet ve vahşilik",
+        "note": "Fiziksel güç, saldırganlık ve acımasızlıkla ilgili; savaş, hayvan, saldırı ve suç anlatılırken kullanılır. fierce en hafifi, savage ve vicious en sertleridir.",
+        "words": [
+          {
+            "word": "fierce",
+            "translation": "çetin, azgın, hırçın",
+            "example": {
+              "quote": "He was killed in a fierce battle.",
+              "translation": "Çetin bir savaşta öldürüldü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ferocious",
+            "translation": "yırtıcı, kudurmuş gibi, çok sert",
+            "example": {
+              "quote": "A ferocious wind swept the beach.",
+              "translation": "Şiddetli bir rüzgâr kumsalı süpürdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "violent",
+            "translation": "şiddet içeren, şiddetli",
+            "example": {
+              "quote": "They witnessed a violent struggle between police and protesters.",
+              "translation": "Polis ile protestocular arasındaki şiddetli bir çatışmaya tanık oldular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vicious",
+            "translation": "gaddar, acımasız ve tehlikeli",
+            "example": {
+              "quote": "a vicious dog",
+              "translation": "azgın, saldırgan bir köpek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "savage",
+            "translation": "vahşi, acımasız",
+            "example": {
+              "quote": "He was the victim of a savage attack/beating.",
+              "translation": "Vahşi bir saldırının/dayağın kurbanı oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kızışmış, öfkeli ve yoğun (tartışma, duygu, tempo)",
+        "note": "Tartışmanın kızışması, öfkenin patlaması, aşırı yoğun duygu ya da tempo için. heated ve furious tartışma/öfke; frenzied ve feverish telaşlı, kontrolsüz coşku; intense ve fiery güç ve yoğunluk vurgular.",
+        "words": [
+          {
+            "word": "heated",
+            "translation": "kızışmış, gergin (tartışma)",
+            "example": {
+              "quote": "Their conversation quickly became heated.",
+              "translation": "Konuşmaları çabucak kızıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "furious",
+            "translation": "öfkeden deliye dönmüş; çok hızlı/şiddetli",
+            "example": {
+              "quote": "I was furious with them for printing the story.",
+              "translation": "Haberi bastıkları için onlara çok öfkelendim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "raging",
+            "translation": "kudurmuş, çok şiddetli",
+            "example": {
+              "quote": "a raging storm",
+              "translation": "azgın bir fırtına",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frenzied",
+            "translation": "çılgınca, çılgın gibi",
+            "example": {
+              "quote": "The screams of the fans grew more frenzied as the concert progressed.",
+              "translation": "Konser ilerledikçe hayranların çığlıkları daha çılgınca oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "feverish",
+            "translation": "hummalı, ateşli telaş",
+            "example": {
+              "quote": "We waited for the announcement with feverish anticipation.",
+              "translation": "Duyuruyu hummalı bir heyecanla bekledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fiery",
+            "translation": "ateşli, alevli (konuşma, mizaç)",
+            "example": {
+              "quote": "a fiery speech/sermon",
+              "translation": "ateşli bir konuşma/vaaz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "intense",
+            "translation": "yoğun, çok güçlü",
+            "example": {
+              "quote": "School reform is a subject of intense debate.",
+              "translation": "Okul reformu yoğun tartışılan bir konudur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "ciddi, içten, vakur",
+    "summary": "Türkçedeki 'ciddi' hem bir tavrı (ağırbaşlı, gülümsemeyen) hem de içtenliği (samimi, yürekten) anlatabilir. Aşağıdaki kelimeler üç gruba ayrıldı: ciddi ve ağırbaşlı olanlar, sakin, ölçülü ve sert olanlar, bir de içten ve samimi olanlar. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Ciddi, ağırbaşlı (tavır, durum, ortam)",
+        "note": "Bir kişinin tavrını ya da bir olayın havasını anlatır. serious en genel ve günlük olandır; solemn ve somber hüzünlü, ağır bir hava için, grave çok ciddi durumlar için, sober ölçülü ve abartısız tavır için, dignified ise ciddi ama saygın duruş için kullanılır.",
+        "words": [
+          {
+            "word": "serious",
+            "translation": "ciddi, önemli (en genel)",
+            "example": {
+              "quote": "Crime is a serious problem in this neighborhood.",
+              "translation": "Bu mahallede suç ciddi bir sorun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "solemn",
+            "translation": "ciddi, resmî ve ağırbaşlı (tören, anma)",
+            "example": {
+              "quote": "He wore a very solemn expression on his face.",
+              "translation": "Yüzünde çok ciddi bir ifade vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grave",
+            "translation": "ağır, vahim, ciddi",
+            "example": {
+              "quote": "This violation of school rules is a grave matter.",
+              "translation": "Okul kurallarının bu ihlali ciddi bir mesele.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sober",
+            "translation": "ciddi, ölçülü, ağırbaşlı",
+            "example": {
+              "quote": "He is a sober, hardworking farmer.",
+              "translation": "O ağırbaşlı, çalışkan bir çiftçi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "somber",
+            "translation": "kasvetli, hüzünlü ve ciddi",
+            "example": {
+              "quote": "Her death put us in a somber mood.",
+              "translation": "Ölümü bizi hüzünlü, kasvetli bir ruh haline soktu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dignified",
+            "translation": "vakur, ağırbaşlı, saygın",
+            "example": {
+              "quote": "She has a kind but dignified manner.",
+              "translation": "Nazik ama vakur bir tavrı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sakin, ölçülü, sert (mesafeli ciddiyet)",
+        "note": "Gülmeyen, mesafeli ya da heyecansız ciddiyet. sedate ve staid sakin, gösterişsiz ve biraz eski kafalı; stern, austere ve unsmiling ise soğuk, sert ve yaklaşılmaz bir havayı anlatır.",
+        "words": [
+          {
+            "word": "sedate",
+            "translation": "sakin, ağırbaşlı, telaşsız",
+            "example": {
+              "quote": "We walked the beach at a sedate pace.",
+              "translation": "Sahilde telaşsız, ağır bir adımla yürüdük.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "staid",
+            "translation": "ağırbaşlı, ciddi ve sıkıcı, eski kafalı",
+            "example": {
+              "quote": "a staid and solemn businessman",
+              "translation": "ağırbaşlı ve ciddi bir iş adamı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stern",
+            "translation": "sert, ciddi, haşin",
+            "example": {
+              "quote": "He gave me a stern look.",
+              "translation": "Bana sert bir bakış attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "austere",
+            "translation": "sert, katı, yaklaşılmaz",
+            "example": {
+              "quote": "Her father was an austere [=stern, unapproachable] figure.",
+              "translation": "Babası sert, yaklaşılmaz bir kişiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unsmiling",
+            "translation": "gülmeyen, asık suratlı",
+            "example": {
+              "quote": "an unsmiling woman",
+              "translation": "gülmeyen, asık suratlı bir kadın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "İçten, samimi, yürekten",
+        "note": "Duyguların gerçek olduğunu vurgular. sincere ve genuine en yaygın olanlardır; heartfelt özellikle teşekkür, taziye ve tebrik gibi duygusal sözlerle, earnest ciddi ve gayretli içtenlikle, candid açık sözlülükle, honest dürüstlükle, wholehearted tereddütsüz destekle kullanılır.",
+        "words": [
+          {
+            "word": "sincere",
+            "translation": "içten, samimi",
+            "example": {
+              "quote": "Her apology was sincere.",
+              "translation": "Özrü içtendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "genuine",
+            "translation": "gerçek, sahici, içten",
+            "example": {
+              "quote": "genuine emotions",
+              "translation": "gerçek, sahici duygular",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heartfelt",
+            "translation": "yürekten, derin ve içten",
+            "example": {
+              "quote": "You have our heartfelt thanks/sympathy/congratulations.",
+              "translation": "Yürekten teşekkürlerimiz, başsağlığımız ve tebriklerimiz sizinle.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "earnest",
+            "translation": "ciddi ve içten, gayretli",
+            "example": {
+              "quote": "an earnest plea for help",
+              "translation": "içten, ciddi bir yardım çağrısı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wholehearted",
+            "translation": "candan, tereddütsüz",
+            "example": {
+              "quote": "The judges gave us their wholehearted approval.",
+              "translation": "Jüri bize candan, tereddütsüz onayını verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "candid",
+            "translation": "açık sözlü, dobra, samimi",
+            "example": {
+              "quote": "She gave us her candid opinion on the matter.",
+              "translation": "Konuyla ilgili bize açık yüreklilikle fikrini söyledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "honest",
+            "translation": "dürüst, içten",
+            "example": {
+              "quote": "Just give me an honest answer.",
+              "translation": "Bana sadece dürüst bir cevap ver.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "inceleme, soruşturma, araştırma",
+    "summary": "Türkçede 'inceleme', 'soruşturma' ve 'araştırma' İngilizcede bağlama göre ayrılır: polis ve mahkeme resmî soruşturma yapar, bir mühendis ya da doktor dikkatle inceler, bir bilim insanı ise veriyi analiz eder ve araştırır. Aşağıdaki kelimeler bu üç kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Resmî soruşturma",
+        "note": "Polis, mahkeme, kurul ya da devlet kurumlarının yaptığı resmî araştırmalar için. inquest ölüm nedeni soruşturmasıdır, interrogate sorgulamadır, audit mali denetimdir. inquisition ise sert, baskıcı sorgulamayı anlatır.",
+        "words": [
+          {
+            "word": "inquiry",
+            "translation": "soruşturma, resmî inceleme",
+            "example": {
+              "quote": "The police are conducting an inquiry into the circumstances of his death.",
+              "translation": "Polis, onun ölümüne yol açan koşullar hakkında soruşturma yürütüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "probe",
+            "translation": "soruşturma (haberlerde sık kullanılır)",
+            "example": {
+              "quote": "The FBI probe did not produce any new evidence.",
+              "translation": "FBI soruşturması yeni bir delil ortaya çıkarmadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "investigate",
+            "translation": "soruşturmak, araştırıp aydınlatmak",
+            "example": {
+              "quote": "The police are still investigating the murder.",
+              "translation": "Polis cinayeti hâlâ soruşturuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inquest",
+            "translation": "ölüm soruşturması (adli tahkikat)",
+            "example": {
+              "quote": "The court has ordered an inquest into his death.",
+              "translation": "Mahkeme, onun ölümüyle ilgili bir soruşturma açılmasına karar verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "interrogate",
+            "translation": "sorguya çekmek",
+            "example": {
+              "quote": "The suspect was interrogated by the police for several hours.",
+              "translation": "Şüpheli polis tarafından saatlerce sorguya çekildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "audit",
+            "translation": "mali denetim, teftiş",
+            "example": {
+              "quote": "The audit showed that the company had misled investors.",
+              "translation": "Denetim, şirketin yatırımcıları yanılttığını gösterdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inquisition",
+            "translation": "sert, baskıcı sorgulama",
+            "example": {
+              "quote": "His political enemies were conducting an inquisition into the details of his personal life.",
+              "translation": "Siyasi düşmanları onun özel hayatının ayrıntılarını acımasızca sorguluyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Dikkatli inceleme ve kontrol",
+        "note": "Bir şeye yakından bakıp kusur, hata ya da sorun aramak için. inspection ve examination gündelik ve resmî kullanımda yaygındır, scrutiny eleştirel ve çok titiz bakıştır, check ve scan daha hızlı ve hafiftir, checkup sağlık veya makine kontrolüdür.",
+        "words": [
+          {
+            "word": "scrutiny",
+            "translation": "çok titiz, eleştirel inceleme",
+            "example": {
+              "quote": "Their behavior is under scrutiny again.",
+              "translation": "Davranışları yine mercek altında.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inspection",
+            "translation": "denetim, muayene, yakından bakış",
+            "example": {
+              "quote": "On closer inspection, the painting proved to be a fake.",
+              "translation": "Daha yakından bakıldığında tablonun sahte olduğu anlaşıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inspect",
+            "translation": "denetlemek, yakından incelemek",
+            "example": {
+              "quote": "After the storm, we went outside to inspect the damage.",
+              "translation": "Fırtınadan sonra hasarı incelemek için dışarı çıktık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "examination",
+            "translation": "inceleme, muayene",
+            "example": {
+              "quote": "The victim's clothes were sent to the lab for examination.",
+              "translation": "Kurbanın kıyafetleri incelenmek üzere laboratuvara gönderildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "examine",
+            "translation": "incelemek, muayene etmek",
+            "example": {
+              "quote": "The police examined the evidence carefully.",
+              "translation": "Polis delilleri dikkatle inceledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "check",
+            "translation": "kontrol (etmek)",
+            "example": {
+              "quote": "I gave the ingredients list a quick check to see if the cereal contained any sugar.",
+              "translation": "Gevrekte şeker olup olmadığını görmek için içindekiler listesine hızlıca göz attım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "checkup",
+            "translation": "genel kontrol, sağlık muayenesi",
+            "example": {
+              "quote": "She goes for a checkup every year.",
+              "translation": "Her yıl genel kontrole gidiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scan",
+            "translation": "tarama, göz gezdirme",
+            "example": {
+              "quote": "She gave the list a quick scan.",
+              "translation": "Listeye hızlıca göz gezdirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "review",
+            "translation": "gözden geçirme, inceleme",
+            "example": {
+              "quote": "The ruling will be reviewed by the Supreme Court.",
+              "translation": "Karar Yargıtay tarafından incelenecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Analiz, araştırma ve değerlendirme",
+        "note": "Bilgi toplamak, bir konuyu çözümlemek ya da bir şeyin değerini yargılamak için. analysis parçalara ayırarak çözümler, research yeni bilgi arar, survey çok sayıda kişiden veya geniş bir alandan bilgi toplar, assessment ve appraisal değer biçmedir.",
+        "words": [
+          {
+            "word": "analysis",
+            "translation": "analiz, çözümleme",
+            "example": {
+              "quote": "It's a problem that requires careful analysis.",
+              "translation": "Dikkatli bir analiz gerektiren bir sorun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "analyze",
+            "translation": "analiz etmek, çözümlemek",
+            "example": {
+              "quote": "Researchers are busy analyzing the results of the study.",
+              "translation": "Araştırmacılar çalışmanın sonuçlarını analiz etmekle meşgul.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "study",
+            "translation": "inceleme, çalışma, öğrenim",
+            "example": {
+              "quote": "Their habits make an interesting study.",
+              "translation": "Alışkanlıkları ilginç bir inceleme konusu oluşturuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "research",
+            "translation": "araştırma",
+            "example": {
+              "quote": "She conducts research into the causes of Alzheimer's disease.",
+              "translation": "Alzheimer hastalığının nedenleri üzerine araştırma yürütüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "survey",
+            "translation": "anket, genel inceleme",
+            "example": {
+              "quote": "A survey of recent corporate layoffs reveals a new trend in business management.",
+              "translation": "Son dönemdeki toplu işten çıkarmalar üzerine yapılan inceleme, iş yönetiminde yeni bir eğilim ortaya koyuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exploration",
+            "translation": "keşif, ayrıntılı araştırma",
+            "example": {
+              "quote": "a topic for scholarly exploration",
+              "translation": "akademik araştırmaya konu olabilecek bir başlık",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "evaluate",
+            "translation": "değerlendirmek",
+            "example": {
+              "quote": "We need to evaluate our options.",
+              "translation": "Seçeneklerimizi değerlendirmemiz gerekiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "assessment",
+            "translation": "değerlendirme",
+            "example": {
+              "quote": "It's a difficult problem that requires careful assessment.",
+              "translation": "Dikkatli bir değerlendirme gerektiren zor bir sorun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "appraisal",
+            "translation": "değer biçme, değerlendirme",
+            "example": {
+              "quote": "I made a quick appraisal of the situation and decided to leave right away.",
+              "translation": "Durumu hızlıca değerlendirdim ve hemen ayrılmaya karar verdim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "önemsiz, ufak tefek",
+    "summary": "Türkçedeki 'önemsiz' ya da 'ufak tefek' İngilizcede ne kastedildiğine göre değişir: önemi olmayan bir mesele, ölçüsü ya da etkisi küçük bir şey, ya da küçümseyerek söylenen cüzi bir miktar. Aşağıdaki kelimeler bu üç kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Önemsiz, değersiz (genel)",
+        "note": "'Önemsiz' demenin en yaygın yolu. trivial ve unimportant nötr ve her ortamda kullanılır; immaterial daha çok hukuk ve resmî dilde, picayune ise biraz küçümseyici ve eski tarzdır. trifle bu gruptaki tek isimdir: 'ufak tefek şey, bayağı önemsiz mesele'.",
+        "words": [
+          {
+            "word": "trivial",
+            "translation": "önemsiz, ufak tefek",
+            "example": {
+              "quote": "a trivial sum of money",
+              "translation": "önemsiz bir para miktarı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unimportant",
+            "translation": "önemsiz, önemi olmayan",
+            "example": {
+              "quote": "She played a relatively unimportant role in the movie.",
+              "translation": "Filmde nispeten önemsiz bir rol oynadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "insignificant",
+            "translation": "önemsiz, kayda değer olmayan",
+            "example": {
+              "quote": "They lost an insignificant amount of money.",
+              "translation": "Önemsiz bir miktar para kaybettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inconsequential",
+            "translation": "sonucu olmayan, önemsiz",
+            "example": {
+              "quote": "His opinion is inconsequential.",
+              "translation": "Onun fikri önemsiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "immaterial",
+            "translation": "önemsiz, konuyla ilgisiz (hukuk dili)",
+            "example": {
+              "quote": "Whether or not he intended to cause problems is immaterial.",
+              "translation": "Soruna yol açmak isteyip istemediğinin önemi yok.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trifling",
+            "translation": "değersiz, ufak tefek",
+            "example": {
+              "quote": "a trifling sum of money",
+              "translation": "önemsiz bir miktar para",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "picayune",
+            "translation": "değersiz, ufak tefek (hafif küçümseyici)",
+            "example": {
+              "quote": "They argued over the most picayune details.",
+              "translation": "En ufak tefek ayrıntılar üzerinde tartıştılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trifle",
+            "translation": "ufak tefek şey, önemsiz mesele (isim)",
+            "example": {
+              "quote": "There's no reason to argue over such trifles.",
+              "translation": "Böyle ufak tefek şeyler yüzünden tartışmak için bir neden yok.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Küçük, az, hafif (miktar ve derece)",
+        "note": "Bir şeyin ölçüsü, miktarı ya da etkisi küçük olduğunda kullanılır. slight ve minor hafif ve nötrdür; negligible ve minute 'hesaba katılmayacak kadar küçük' demektir; nominal özellikle ücret ve bedel için 'sembolik' anlamındadır; marginal 'çok az, sınırda' der.",
+        "words": [
+          {
+            "word": "minor",
+            "translation": "küçük, ikincil, önemsiz",
+            "example": {
+              "quote": "I'm not worried about minor details.",
+              "translation": "Küçük ayrıntılar konusunda endişelenmiyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slight",
+            "translation": "hafif, ufak",
+            "example": {
+              "quote": "There is a slight chance of rain.",
+              "translation": "Hafif bir yağmur ihtimali var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "small",
+            "translation": "küçük, az",
+            "example": {
+              "quote": "a small glass of soda",
+              "translation": "küçük bir bardak gazoz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "negligible",
+            "translation": "ihmal edilebilir, çok küçük",
+            "example": {
+              "quote": "The price difference was negligible.",
+              "translation": "Fiyat farkı ihmal edilebilecek kadardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "minute",
+            "translation": "çok küçük, ufacık",
+            "example": {
+              "quote": "The test detected minute amounts of contamination.",
+              "translation": "Test çok küçük miktarlarda kirlenme tespit etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "marginal",
+            "translation": "çok az, önemsiz düzeyde",
+            "example": {
+              "quote": "There has been only a marginal improvement in her condition.",
+              "translation": "Durumunda yalnızca çok az bir iyileşme oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nominal",
+            "translation": "sembolik, çok düşük (ücret)",
+            "example": {
+              "quote": "They charge a nominal fee for the service.",
+              "translation": "Hizmet için sembolik bir ücret alıyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Cüzi, yetersiz, küçümsenecek (olumsuz ton)",
+        "note": "Miktarın azlığını ya da değersizliğini küçümseyerek, hayal kırıklığıyla söylerken kullanılır (maaş, zam, bahşiş gibi). measly ve piddling konuşma dilindedir; petty ise ufak tefek, bazen de 'küçük hesaplı, ufak şeylere takılan' anlamı taşır.",
+        "words": [
+          {
+            "word": "paltry",
+            "translation": "cüzi, komik derecede az",
+            "example": {
+              "quote": "Sales have increased by a paltry two percent.",
+              "translation": "Satışlar yalnızca cüzi bir yüzde ikilik artış gösterdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "measly",
+            "translation": "beş para etmez, çok az",
+            "example": {
+              "quote": "She complained about being given such a measly raise.",
+              "translation": "Kendisine verilen bu kadar cüzi zamdan yakındı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meager",
+            "translation": "yetersiz, kıt",
+            "example": {
+              "quote": "meager wages",
+              "translation": "yetersiz ücret",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "piddling",
+            "translation": "ufak tefek, değersiz (konuşma dili)",
+            "example": {
+              "quote": "He was paid a piddling amount of money.",
+              "translation": "Ona değersiz denecek kadar az para ödendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "petty",
+            "translation": "ufak tefek, önemsiz (bazen küçük hesaplı)",
+            "example": {
+              "quote": "Let's not waste time arguing over petty details.",
+              "translation": "Ufak tefek ayrıntılar üzerinde tartışarak zaman kaybetmeyelim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "canlı, enerjik, hareketli",
+    "summary": "Türkçedeki 'canlı, enerjik, hareketli' İngilizcede kimin ya da neyin canlı olduğuna göre değişir: neşeli bir ruh hali, enerji dolu ve dinç bir insan ya da hızlı ve hararetli bir tartışma, yürüyüş, üslup. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Neşeli, cıvıl cıvıl (ruh hali ve mizaç)",
+        "note": "Kişinin ya da bir şeyin havasını anlatır: neşeli, canlı, hayat dolu. bubbly, perky ve chipper samimi ve konuşma diline yakındır; exuberant en coşkulu olanıdır; vivacious genellikle çekici bir canlılık için, özellikle kadınlar için kullanılır.",
+        "words": [
+          {
+            "word": "bubbly",
+            "translation": "neşeli, cıvıl cıvıl",
+            "example": {
+              "quote": "She is pretty, bubbly, and smart.",
+              "translation": "Güzel, neşeli ve zeki.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vivacious",
+            "translation": "canlı, hayat dolu (çekici bir canlılık)",
+            "example": {
+              "quote": "She has a vivacious personality.",
+              "translation": "Hayat dolu bir kişiliği var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "perky",
+            "translation": "şen, ışıl ışıl",
+            "example": {
+              "quote": "a perky teenager",
+              "translation": "şen şakrak bir genç",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chipper",
+            "translation": "keyfi yerinde, neşeli",
+            "example": {
+              "quote": "My, you're looking chipper this morning.",
+              "translation": "Aman, bu sabah keyfin yerinde görünüyorsun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exuberant",
+            "translation": "coşkulu, taşan neşeyle dolu",
+            "example": {
+              "quote": "His exuberant personality makes him fun to be around.",
+              "translation": "Coşkulu kişiliği onunla birlikte olmayı eğlenceli kılıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jaunty",
+            "translation": "havalı ve neşeli, özgüvenli",
+            "example": {
+              "quote": "a jaunty greeting",
+              "translation": "neşeli ve özgüvenli bir selamlama",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "buoyant",
+            "translation": "keyifli, morali yüksek",
+            "example": {
+              "quote": "The actors were buoyant as they prepared for the evening's performance.",
+              "translation": "Oyuncular akşamki gösteriye hazırlanırken keyifliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Enerji dolu, hareketli, dinç (insan, çocuk, hayvan)",
+        "note": "Çok enerjisi olan ve sürekli hareket eden kişiler için. energetic ve active en yalın olanlardır; lively ve high-spirited çocuk ve hayvanlar için çok yaygındır; sprightly ve spry özellikle yaşlı ama dinç insanlar için, peppy ise konuşma dilinde kullanılır.",
+        "words": [
+          {
+            "word": "energetic",
+            "translation": "enerjik",
+            "example": {
+              "quote": "She has an energetic personality.",
+              "translation": "Enerjik bir kişiliği var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "active",
+            "translation": "hareketli, aktif",
+            "example": {
+              "quote": "Cats are most active [=energetic, lively] at night.",
+              "translation": "Kediler en çok geceleri hareketlidir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lively",
+            "translation": "canlı, hareketli",
+            "example": {
+              "quote": "a very lively puppy",
+              "translation": "çok hareketli bir köpek yavrusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "high-spirited",
+            "translation": "coşkulu, şen şakrak",
+            "example": {
+              "quote": "a high-spirited group of school children",
+              "translation": "şen şakrak bir grup okul çocuğu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dynamic",
+            "translation": "dinamik, enerji dolu",
+            "example": {
+              "quote": "a dynamic [=enthusiastic] speaker",
+              "translation": "dinamik, hevesli bir konuşmacı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sprightly",
+            "translation": "dinç, hareketli (yaşlılar için)",
+            "example": {
+              "quote": "a sprightly old woman of 80",
+              "translation": "80 yaşında dinç bir yaşlı kadın",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spry",
+            "translation": "dinç, çevik (yaşlılar için)",
+            "example": {
+              "quote": "She's 64 and still as spry as she was at 30.",
+              "translation": "64 yaşında ve hâlâ 30 yaşındaki kadar dinç.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "peppy",
+            "translation": "enerjik, şevkli",
+            "example": {
+              "quote": "At 75 years old, he is as peppy as ever.",
+              "translation": "75 yaşında ve her zamanki gibi enerjik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Canlı, tempolu (tartışma, yürüyüş, müzik, üslup)",
+        "note": "İnsandan çok bir eylemin, konuşmanın ya da ifadenin canlı ve hızlı olduğunu anlatır. brisk tempolu ve çevik, spirited ve animated hararetli tartışma, vigorous güçlü ve gayretli, zesty ve breezy neşeli bir üslup, sparkling parlak ve zekice, zippy hızlı ve şık için kullanılır.",
+        "words": [
+          {
+            "word": "brisk",
+            "translation": "tempolu, hızlı",
+            "example": {
+              "quote": "They went for a brisk walk in the woods.",
+              "translation": "Ormanda tempolu bir yürüyüşe çıktılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spirited",
+            "translation": "hararetli, canlı",
+            "example": {
+              "quote": "We had a spirited [=lively] discussion.",
+              "translation": "Hararetli bir tartışma yaptık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "animated",
+            "translation": "canlı, hareketlenmiş",
+            "example": {
+              "quote": "After dinner, the discussion got more animated.",
+              "translation": "Yemekten sonra tartışma daha da canlandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vigorous",
+            "translation": "güçlü, gayretli",
+            "example": {
+              "quote": "a vigorous argument/debate",
+              "translation": "hararetli bir tartışma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "zesty",
+            "translation": "capcanlı, tadı tuzu olan",
+            "example": {
+              "quote": "zesty humor",
+              "translation": "capcanlı bir mizah",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "breezy",
+            "translation": "rahat ve canlı (üslup)",
+            "example": {
+              "quote": "I enjoy the author's breezy style.",
+              "translation": "Yazarın rahat ve canlı üslubundan hoşlanıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sparkling",
+            "translation": "parlak, ışıltılı (zekice)",
+            "example": {
+              "quote": "sparkling wit",
+              "translation": "ışıltılı bir zekâ",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "zippy",
+            "translation": "hızlı, capcanlı",
+            "example": {
+              "quote": "a zippy little car",
+              "translation": "hızlı, capcanlı küçük bir araba",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "ayrıntılı, detaylı, kapsamlı",
+    "summary": "Türkçede 'ayrıntılı' ya da 'kapsamlı' dediğimizde bazen işin en ince ayrıntıya kadar yapılmasını, bazen her şeyi içine almasını, bazen de çok parçalı ve karmaşık olmasını kastederiz. İngilizce bunları ayrı kelimelerle söyler. Aşağıdaki kelimeler bu üç kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Ayrıntılı, titiz (en ince ayrıntıya kadar)",
+        "note": "Bir rapor, anlatım ya da iş ayrıntıya girdiğinde kullanılır. detailed ve in-depth genel ve nötrdür. thorough, meticulous ve painstaking işi yapan kişinin özenini de anlatır; painstaking emek ve zahmeti, meticulous aşırı dikkati vurgular. minute çok küçük ayrıntıya inmeyi anlatır ve biraz resmîdir.",
+        "words": [
+          {
+            "word": "detailed",
+            "translation": "ayrıntılı, detaylı",
+            "example": {
+              "quote": "We need a more detailed comparison of the available options.",
+              "translation": "Eldeki seçeneklerin daha ayrıntılı bir karşılaştırmasına ihtiyacımız var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "in-depth",
+            "translation": "derinlemesine, ayrıntılı",
+            "example": {
+              "quote": "This film takes an in-depth look at life on the farm.",
+              "translation": "Bu film çiftlikteki hayata derinlemesine bir bakış sunuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thorough",
+            "translation": "etraflı, eksiksiz, titiz",
+            "example": {
+              "quote": "a thorough investigation/search",
+              "translation": "etraflı bir soruşturma/arama",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meticulous",
+            "translation": "titiz, çok dikkatli",
+            "example": {
+              "quote": "He described the scene in meticulous detail.",
+              "translation": "Sahneyi en ince ayrıntısına kadar anlattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "painstaking",
+            "translation": "büyük emekle yapılmış, özenli",
+            "example": {
+              "quote": "The book describes the election process in painstaking detail.",
+              "translation": "Kitap seçim sürecini büyük bir titizlikle, ayrıntısıyla anlatıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "minute",
+            "translation": "çok ince, en küçük ayrıntıya kadar",
+            "example": {
+              "quote": "She told him what happened in minute detail.",
+              "translation": "Ona olanları en ince ayrıntısına kadar anlattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kapsamlı (her şeyi içine alan)",
+        "note": "Bir liste, araştırma ya da kapsam çok şeyi veya her şeyi içine aldığında kullanılır. comprehensive ve extensive en yaygınlarıdır; exhaustive hiçbir ihtimali dışarıda bırakmayan çok kapsamlı çalışmalar için, all-inclusive ve complete her şeyin dahil olduğu durumlar için kullanılır.",
+        "words": [
+          {
+            "word": "comprehensive",
+            "translation": "kapsamlı, geniş çaplı",
+            "example": {
+              "quote": "a comprehensive list",
+              "translation": "kapsamlı bir liste",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "extensive",
+            "translation": "geniş, kapsamlı, yaygın",
+            "example": {
+              "quote": "an extensive [=comprehensive] reading list",
+              "translation": "kapsamlı bir okuma listesi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exhaustive",
+            "translation": "her yönüyle kapsayan, çok etraflı",
+            "example": {
+              "quote": "The list was long but not exhaustive.",
+              "translation": "Liste uzundu ama her şeyi kapsamıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "complete",
+            "translation": "eksiksiz, tam",
+            "example": {
+              "quote": "a complete [=entire; whole] set of encyclopedias",
+              "translation": "eksiksiz bir ansiklopedi seti",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "full",
+            "translation": "tam, eksiksiz",
+            "example": {
+              "quote": "We bought a full set of dishes.",
+              "translation": "Eksiksiz bir yemek takımı aldık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wide-ranging",
+            "translation": "geniş kapsamlı, çok yönlü",
+            "example": {
+              "quote": "She had wide-ranging interests.",
+              "translation": "Çok çeşitli ilgi alanları vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "all-inclusive",
+            "translation": "her şey dahil",
+            "example": {
+              "quote": "The resort is all-inclusive so you don't worry about money while you're there.",
+              "translation": "Tatil köyü her şey dahil olduğu için orada paranı düşünmek zorunda kalmıyorsun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Karmaşık, ince işlenmiş",
+        "note": "Çok parçalı, iç içe geçmiş ya da özenle tasarlanmış şeyler için kullanılır. elaborate ve intricate emekle işlenmiş plan, süs ve desenleri anlatır. complex ve involved düz anlamıyla karmaşık demektir; convoluted dolambaçlı ve anlaşılması zor, multifaceted ise çok yönlü anlamına gelir.",
+        "words": [
+          {
+            "word": "elaborate",
+            "translation": "ayrıntılı ve özenle hazırlanmış, ince işlenmiş",
+            "example": {
+              "quote": "They made elaborate preparations for his visit.",
+              "translation": "Onun ziyareti için ayrıntılı hazırlıklar yaptılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "intricate",
+            "translation": "girift, ince ayrıntılı, karmaşık",
+            "example": {
+              "quote": "The movie has an intricate plot.",
+              "translation": "Filmin karmaşık, girift bir konusu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "complex",
+            "translation": "karmaşık, çok parçalı",
+            "example": {
+              "quote": "The situation is more complex than you realize.",
+              "translation": "Durum fark ettiğinden daha karmaşık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "involved",
+            "translation": "karmaşık, dolambaçlı",
+            "example": {
+              "quote": "The instructions for assembling the toy are very involved.",
+              "translation": "Oyuncağı monte etme talimatları çok karmaşık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "convoluted",
+            "translation": "dolambaçlı, anlaşılması zor",
+            "example": {
+              "quote": "a convoluted plot",
+              "translation": "dolambaçlı bir olay örgüsü",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "multifaceted",
+            "translation": "çok yönlü",
+            "example": {
+              "quote": "a multifaceted approach to health care",
+              "translation": "sağlık hizmetlerine çok yönlü bir yaklaşım",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "koku (kötü ve güzel kokular)",
+    "summary": "Türkçede 'koku' hem güzel hem kötü şeyler için kullanılır. İngilizcede ise hangi kokudan söz ettiğine göre farklı kelimeler seçilir: pis bir koku için stench, güzel bir koku için aroma, keskin bir koku için pungent. Kelimelere dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kötü koku",
+        "note": "Hoş olmayan, rahatsız edici kokular. stench, reek ve putrid çok güçlü ve iğrenç kokular için; smelly ve stinky günlük ve daha hafif, pong ise İngiliz İngilizcesinde konuşma dilidir. foul ve fetid yazılı dilde daha resmî durur.",
+        "words": [
+          {
+            "word": "stench",
+            "translation": "pis koku, kokuşmuşluk",
+            "example": {
+              "quote": "the stench of rotting meat",
+              "translation": "çürüyen etin pis kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stink",
+            "translation": "pis koku (isim) / kötü kokmak (fiil)",
+            "example": {
+              "quote": "the stink of garbage",
+              "translation": "çöpün pis kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reek",
+            "translation": "kötü kokmak, pis kokmak",
+            "example": {
+              "quote": "The room reeked of smoke.",
+              "translation": "Oda duman kokuyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pong",
+            "translation": "kötü koku (İngiliz, konuşma dili)",
+            "example": {
+              "quote": "the pong of stale cigarette smoke",
+              "translation": "bayat sigara dumanının kötü kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foul",
+            "translation": "pis, iğrenç (koku, nefes)",
+            "example": {
+              "quote": "the foul odor of rotten eggs",
+              "translation": "çürük yumurtaların iğrenç kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fetid",
+            "translation": "pis kokulu, genelde çürümeden gelen",
+            "example": {
+              "quote": "the fetid odor of rotting vegetables",
+              "translation": "çürüyen sebzelerin pis kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "putrid",
+            "translation": "çürümüş, çürük kokulu",
+            "example": {
+              "quote": "a putrid odor/smell/stench",
+              "translation": "çürümüş bir koku",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "malodorous",
+            "translation": "kötü kokulu (resmî)",
+            "example": {
+              "quote": "a malodorous [=smelly] mixture of chemicals",
+              "translation": "kötü kokulu bir kimyasal karışım",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "smelly",
+            "translation": "kötü kokulu (günlük dil)",
+            "example": {
+              "quote": "smelly sneakers",
+              "translation": "kötü kokan spor ayakkabılar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stinky",
+            "translation": "pis kokulu (günlük dil)",
+            "example": {
+              "quote": "Move your stinky feet!",
+              "translation": "Pis kokan ayaklarını çek!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Keskin, ekşi ya da bayat koku",
+        "note": "Burnu yakan, genzi tırmalayan ya da yiyecek ve kapalı odalarda oluşan bayat kokular. pungent ve acrid keskin ve yakıcıdır; musty küf ve rutubet, rancid bozulmuş yağ, sour ekşimiş süt gibi kokular içindir.",
+        "words": [
+          {
+            "word": "pungent",
+            "translation": "keskin kokulu",
+            "example": {
+              "quote": "a pungent aroma/odor",
+              "translation": "keskin bir koku",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "acrid",
+            "translation": "genzi yakan, acı (duman, kimyasal)",
+            "example": {
+              "quote": "Thick, acrid smoke rose from the factory.",
+              "translation": "Fabrikadan kalın, genzi yakan bir duman yükseldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "musty",
+            "translation": "küf kokulu, rutubetli",
+            "example": {
+              "quote": "a dark and musty basement",
+              "translation": "karanlık ve küf kokulu bir bodrum",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rancid",
+            "translation": "kokmuş, acımış (yağ, yiyecek)",
+            "example": {
+              "quote": "rancid butter",
+              "translation": "acımış tereyağı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sour",
+            "translation": "ekşimiş (süt, yiyecek kokusu)",
+            "example": {
+              "quote": "The cream smells sour.",
+              "translation": "Krema ekşi kokuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fishy",
+            "translation": "balık kokulu",
+            "example": {
+              "quote": "a fishy odor/taste",
+              "translation": "balık kokusu / tadı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heady",
+            "translation": "baş döndüren, keskin (şarap, koku)",
+            "example": {
+              "quote": "a heady wine/aroma",
+              "translation": "baş döndüren bir şarap / koku",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "redolent",
+            "translation": "kokusu yoğun, kokuyla dolu",
+            "example": {
+              "quote": "a room redolent of spices",
+              "translation": "baharat kokusuyla dolu bir oda",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Güzel koku",
+        "note": "Hoş, tatlı kokular. aroma yiyecek ve içecek için, fragrance ve perfume çiçek ve parfüm için, bouquet şarap ve çiçek için kullanılır. fragrant, aromatic ve scented ise kokusu güzel olan şeyi anlatan sıfatlardır.",
+        "words": [
+          {
+            "word": "aroma",
+            "translation": "hoş koku (yemek, kahve, şarap)",
+            "example": {
+              "quote": "the aroma of fresh-baked bread",
+              "translation": "taze pişmiş ekmeğin kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fragrance",
+            "translation": "hoş koku, parfüm",
+            "example": {
+              "quote": "a flower with a lovely fragrance",
+              "translation": "güzel kokulu bir çiçek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scent",
+            "translation": "hoş koku (çiçek, parfüm)",
+            "example": {
+              "quote": "The flower has a wonderful scent.",
+              "translation": "Çiçeğin harika bir kokusu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "perfume",
+            "translation": "koku, parfüm",
+            "example": {
+              "quote": "The perfume [=fragrance, scent] of lilies filled the room.",
+              "translation": "Zambakların kokusu odayı doldurdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bouquet",
+            "translation": "koku (şarap, çiçek)",
+            "example": {
+              "quote": "The wine has a lovely bouquet.",
+              "translation": "Şarabın güzel bir kokusu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fragrant",
+            "translation": "güzel kokulu",
+            "example": {
+              "quote": "a fragrant flower",
+              "translation": "güzel kokulu bir çiçek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "aromatic",
+            "translation": "aromatik, hoş kokulu",
+            "example": {
+              "quote": "aromatic herbs/oils",
+              "translation": "aromatik otlar / yağlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scented",
+            "translation": "kokulu, parfümlü",
+            "example": {
+              "quote": "a pine-scented candle",
+              "translation": "çam kokulu bir mum",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "smell",
+            "translation": "koku",
+            "example": {
+              "quote": "the distinctive smell of onions",
+              "translation": "soğanın kendine özgü kokusu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "odor",
+            "translation": "koku (daha resmî)",
+            "example": {
+              "quote": "The cheese has a strong odor.",
+              "translation": "Peynirin güçlü bir kokusu var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "whiff",
+            "translation": "hafif koku, çarpan koku",
+            "example": {
+              "quote": "I got/caught a whiff of new paint when I entered the room.",
+              "translation": "Odaya girince yeni boyanın hafif bir kokusunu aldım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sniff",
+            "translation": "koklama, koklamak",
+            "example": {
+              "quote": "He took a big sniff [=whiff] of the soup.",
+              "translation": "Çorbayı uzun uzun kokladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "tehlikeli",
+    "summary": "Türkçedeki 'tehlikeli' İngilizcede neyin tehlikeli olduğuna göre değişir: bir yol, bir hastalık, bir kimyasal, bir plan ya da uğursuz bir gökyüzü. Aşağıdaki kelimeler kullanım alanına ve şiddetine göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Genel tehlike (günlük dil)",
+        "note": "Günlük konuşmada bir şeyin zarar verebileceğini söylemenin en yaygın yolları. dangerous ve unsafe düz ve nötrdür; risky, dicey, chancy ve iffy kötü sonuç olasılığını, hairy ise gergin ve stresli anları anlatır. precarious dengesiz, sağlam olmayan durumlar içindir.",
+        "words": [
+          {
+            "word": "dangerous",
+            "translation": "tehlikeli (en genel)",
+            "example": {
+              "quote": "The city can be a dangerous place to live.",
+              "translation": "Şehir yaşamak için tehlikeli bir yer olabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unsafe",
+            "translation": "güvenli olmayan, tehlikeli",
+            "example": {
+              "quote": "This intersection is unsafe for pedestrians.",
+              "translation": "Bu kavşak yayalar için tehlikeli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "risky",
+            "translation": "riskli",
+            "example": {
+              "quote": "Her plan is too risky.",
+              "translation": "Planı fazla riskli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dicey",
+            "translation": "riskli, tehlikeli (günlük, konuşma dili)",
+            "example": {
+              "quote": "Starting a business can be quite a dicey proposition.",
+              "translation": "Bir iş kurmak oldukça riskli bir girişim olabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chancy",
+            "translation": "şansa bağlı, riskli",
+            "example": {
+              "quote": "Opening a new restaurant can be chancy.",
+              "translation": "Yeni bir restoran açmak riskli olabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "iffy",
+            "translation": "belirsiz, güvenilmez, riskli (konuşma dili)",
+            "example": {
+              "quote": "I'm hoping to play golf tomorrow, but the weather looks a bit iffy. [=there's a chance that the weather will be bad]",
+              "translation": "Yarın golf oynamayı umuyorum ama hava biraz güvenilmez görünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hairy",
+            "translation": "tüyler ürpertici, gergin ve tehlikeli (konuşma dili)",
+            "example": {
+              "quote": "The taxi ride got a little hairy.",
+              "translation": "Taksi yolculuğu biraz tehlikeli ve gergin bir hâle geldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "precarious",
+            "translation": "tehlikeli derecede dengesiz, sağlam olmayan",
+            "example": {
+              "quote": "The government is in a precarious position. [=a dangerous position that must be dealt with carefully]",
+              "translation": "Hükûmet tehlikeli, dengesiz bir durumda.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Resmî ve yazılı dil",
+        "note": "Haber, rapor, güvenlik uyarısı ve bilimsel yazılarda sık geçen kelimeler. hazardous ve perilous nötr-resmî; harmful, damaging, injurious ve deleterious ise bir şeyin sağlığa ya da çevreye zarar vermesini anlatır (injurious ve deleterious daha yazılıdır).",
+        "words": [
+          {
+            "word": "hazardous",
+            "translation": "tehlikeli, riskli (özellikle madde ve iş için)",
+            "example": {
+              "quote": "Smoking can be hazardous to your health.",
+              "translation": "Sigara içmek sağlığınız için tehlikeli olabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "perilous",
+            "translation": "çok tehlikeli (yazılı, edebî)",
+            "example": {
+              "quote": "a perilous journey across the mountains",
+              "translation": "dağlar boyunca yapılan tehlikeli bir yolculuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "harmful",
+            "translation": "zararlı",
+            "example": {
+              "quote": "These conditions can be harmful to plant/animal life.",
+              "translation": "Bu koşullar bitki ve hayvan yaşamı için zararlı olabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "damaging",
+            "translation": "zarar verici",
+            "example": {
+              "quote": "The storm may produce damaging winds.",
+              "translation": "Fırtına zarar verici rüzgârlar çıkarabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "injurious",
+            "translation": "zararlı, yaralayıcı (resmî)",
+            "example": {
+              "quote": "behavior injurious to others",
+              "translation": "başkalarına zarar veren davranış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deleterious",
+            "translation": "zararlı (bilimsel, resmî)",
+            "example": {
+              "quote": "The chemical is deleterious to the environment.",
+              "translation": "Kimyasal çevreye zararlı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sinsi ve zehirli tehlike",
+        "note": "Hemen fark edilmeyen ya da vücuda zehir gibi etki eden tehlikeler. insidious ve pernicious yavaş yavaş, fark edilmeden zarar verir; noxious, toxic ve poisonous kimyasal ya da zehirli maddeleri anlatır.",
+        "words": [
+          {
+            "word": "insidious",
+            "translation": "sinsi (yavaş ve fark edilmeden zarar veren)",
+            "example": {
+              "quote": "Most people with this insidious disease have no idea that they are infected.",
+              "translation": "Bu sinsi hastalığa yakalanan çoğu kişi enfekte olduğunu bilmez.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pernicious",
+            "translation": "yıkıcı, sinsi biçimde zararlı",
+            "example": {
+              "quote": "She thinks television has a pernicious influence on our children.",
+              "translation": "Televizyonun çocuklarımız üzerinde sinsi biçimde zararlı bir etkisi olduğunu düşünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "noxious",
+            "translation": "zehirli, sağlığa zararlı (gaz, atık)",
+            "example": {
+              "quote": "noxious fumes/waste",
+              "translation": "zehirli dumanlar / atıklar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "toxic",
+            "translation": "zehirli, toksik",
+            "example": {
+              "quote": "The fumes from that chemical are highly toxic.",
+              "translation": "O kimyasalın dumanları çok zehirli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "poisonous",
+            "translation": "zehirli (yenince ya da dokununca)",
+            "example": {
+              "quote": "poisonous mushrooms",
+              "translation": "zehirli mantarlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Ölümcül",
+        "note": "Ölüme yol açabilen şeyler için. deadly en yaygınıdır; lethal silah, doz gibi teknik bağlamlarda; fatal kaza ve hastalıkta, ölümle sonuçlanan durumda; mortal yara ve darbe için; life-threatening hayati tehlike anlamındadır.",
+        "words": [
+          {
+            "word": "deadly",
+            "translation": "ölümcül",
+            "example": {
+              "quote": "the world's most deadly snake",
+              "translation": "dünyanın en ölümcül yılanı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lethal",
+            "translation": "öldürücü",
+            "example": {
+              "quote": "a potentially lethal dose of a drug",
+              "translation": "bir ilacın öldürücü olabilecek dozu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fatal",
+            "translation": "ölümcül, ölümle sonuçlanan",
+            "example": {
+              "quote": "a disease that is often fatal",
+              "translation": "sıklıkla ölümcül olan bir hastalık",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mortal",
+            "translation": "ölümcül (yara, darbe)",
+            "example": {
+              "quote": "He suffered a mortal wound in the battle.",
+              "translation": "Savaşta ölümcül bir yara aldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "life-threatening",
+            "translation": "hayati tehlike taşıyan",
+            "example": {
+              "quote": "The injury wasn't life-threatening.",
+              "translation": "Yaralanma hayati tehlike taşımıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tehdit eden, uğursuz",
+        "note": "Kötü bir şeyin olacağını sezdiren ya da tehlikeyi hissettiren şeyler için. ominous ve sinister uğursuz görünümü, baleful kötülük saçan bakışı, volatile her an patlayabilecek durumu, treacherous aldatıcı ve tehlikeli arazi ya da güvenilmez kişiyi anlatır.",
+        "words": [
+          {
+            "word": "ominous",
+            "translation": "uğursuz, kötü bir şeyin habercisi",
+            "example": {
+              "quote": "ominous clouds",
+              "translation": "uğursuz bulutlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sinister",
+            "translation": "uğursuz, kötü niyetli görünen",
+            "example": {
+              "quote": "sinister black clouds",
+              "translation": "uğursuz kara bulutlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "baleful",
+            "translation": "kötülük saçan, tehditkâr",
+            "example": {
+              "quote": "He turned and gave us a baleful [=sinister] glance/glare/look.",
+              "translation": "Döndü ve bize tehditkâr bir bakış fırlattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "volatile",
+            "translation": "patlamaya hazır, değişken ve tehlikeli",
+            "example": {
+              "quote": "The protests are increasing, creating a volatile situation in the capital.",
+              "translation": "Protestolar artıyor ve başkentte patlamaya hazır bir durum yaratıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "treacherous",
+            "translation": "tehlikeli ve aldatıcı; güvenilmez",
+            "example": {
+              "quote": "They were not prepared to hike over such treacherous terrain.",
+              "translation": "Böyle tehlikeli bir arazide yürüyüşe hazırlıklı değillerdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
   }
 ]

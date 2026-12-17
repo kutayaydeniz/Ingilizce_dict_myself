@@ -5218,5 +5218,3649 @@
       }
     ],
     "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "cesur, yiğit",
+    "summary": "Türkçedeki 'cesur' ve 'yiğit', İngilizcede üslup ve tona göre değişen birçok kelimeyle karşılanır. Edebî ve kahramanlık anlatılarına özgü kelimeler, her yerde kullanılan genel kelimeler ve günlük dildeki atak kelimeler aşağıda ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Yiğit, edebî ve yüksek üslup",
+        "note": "Kahramanlık anlatılarında, tarihî ve edebî metinlerde geçen, biraz eski ve ağır kelimeler. Günlük konuşmada nadiren kullanılır; savaşçı, kâşif, şövalye gibi kişileri över.",
+        "words": [
+          {
+            "word": "gallant",
+            "translation": "yiğit, kahraman (şövalyece)",
+            "example": {
+              "quote": "The defenders of the fort made a gallant stand.",
+              "translation": "Kalenin savunucuları yiğitçe direndi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "valiant",
+            "translation": "yiğit, kahramanca",
+            "example": {
+              "quote": "Despite their valiant efforts, they lost the game.",
+              "translation": "Yiğitçe çabalarına rağmen maçı kaybettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "doughty",
+            "translation": "yiğit, gözü pek ve azimli (eski)",
+            "example": {
+              "quote": "a doughty fighter",
+              "translation": "gözü pek bir savaşçı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "indomitable",
+            "translation": "yenilmez, boyun eğmez",
+            "example": {
+              "quote": "Her spirit was indomitable.",
+              "translation": "Ruhu yenilmezdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dauntless",
+            "translation": "yılmaz, korkusuz",
+            "example": {
+              "quote": "dauntless heroes",
+              "translation": "yılmaz kahramanlar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "intrepid",
+            "translation": "korkusuz, gözü pek (kâşif için)",
+            "example": {
+              "quote": "an intrepid explorer",
+              "translation": "korkusuz bir kâşif",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stouthearted",
+            "translation": "yürekli, cesur ve kararlı",
+            "example": {
+              "quote": "a stouthearted soldier",
+              "translation": "yürekli bir asker",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lionhearted",
+            "translation": "aslan yürekli",
+            "example": {
+              "quote": "a lionhearted hero",
+              "translation": "aslan yürekli bir kahraman",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "undaunted",
+            "translation": "yılmayan, gözü yıldırılmamış",
+            "example": {
+              "quote": "The firefighters were undaunted by the dangerous conditions they faced.",
+              "translation": "İtfaiyeciler karşılaştıkları tehlikeli koşullar karşısında yılmadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Genel kullanım, her ortamda",
+        "note": "'Cesur' demenin en yaygın ve nötr yolları. Yazıda da konuşmada da kullanılır; tehlikeye karşı korkusuzluğu ya da risk almayı anlatır.",
+        "words": [
+          {
+            "word": "brave",
+            "translation": "cesur, korkusuz",
+            "example": {
+              "quote": "He was a brave soldier.",
+              "translation": "Cesur bir askerdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "courageous",
+            "translation": "cesur, yürekli",
+            "example": {
+              "quote": "She was a courageous woman who wasn't afraid to support unpopular causes.",
+              "translation": "Sevilmeyen davaları desteklemekten korkmayan cesur bir kadındı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fearless",
+            "translation": "korkusuz",
+            "example": {
+              "quote": "a fearless warrior",
+              "translation": "korkusuz bir savaşçı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bold",
+            "translation": "gözü pek, cüretkâr",
+            "example": {
+              "quote": "The area was settled by bold pioneers.",
+              "translation": "Bölgeye gözü pek öncüler yerleşti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heroic",
+            "translation": "kahramanca",
+            "example": {
+              "quote": "The soldiers received medals for their heroic actions.",
+              "translation": "Askerler kahramanca davranışları için madalya aldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "daring",
+            "translation": "cüretkâr, atılgan",
+            "example": {
+              "quote": "a daring plan to steal the famous painting",
+              "translation": "ünlü tabloyu çalmaya yönelik cüretkâr bir plan",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "audacious",
+            "translation": "pervasız, çok cüretkâr",
+            "example": {
+              "quote": "They have audacious plans for the new school.",
+              "translation": "Yeni okul için cüretkâr planları var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unafraid",
+            "translation": "korkmayan",
+            "example": {
+              "quote": "He is unafraid of failure.",
+              "translation": "Başarısızlıktan korkmuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Günlük dil, cesur ve hırçın",
+        "note": "Konuşma dilinde, özellikle kişilik tanımlarında ve karakterleri över ya da sever bir tonla kullanılır. Genelde 'sert, atak, pes etmeyen' havası taşır.",
+        "words": [
+          {
+            "word": "gutsy",
+            "translation": "cesur, yüreği olan",
+            "example": {
+              "quote": "That was a very gutsy decision.",
+              "translation": "Bu çok cesurca bir karardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spunky",
+            "translation": "cesur ve canlı, ateşli",
+            "example": {
+              "quote": "a spunky little girl",
+              "translation": "cesur ve ateşli küçük bir kız",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "plucky",
+            "translation": "gözü pek, yılmayan",
+            "example": {
+              "quote": "a plucky young man",
+              "translation": "gözü pek bir genç adam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "feisty",
+            "translation": "atak, kavgacı ve cesur",
+            "example": {
+              "quote": "Even her opponents admire her feisty spirit.",
+              "translation": "Rakipleri bile onun atak ruhuna hayran.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "game",
+            "translation": "gözü pek, her şeye hazır",
+            "example": {
+              "quote": "They were game for anything.",
+              "translation": "Her şeye hazırlardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "korkak",
+    "summary": "Türkçedeki 'korkak' İngilizcede ne demek istediğine göre değişir: birini aşağılamak, karakterini anlatmak ya da o anki korkusunu söylemek için ayrı kelimeler kullanılır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Korkak, yüreksiz (aşağılayıcı)",
+        "note": "Birine 'korkak' diye çıkışırken ya da davranışını eleştirirken kullanılır. craven ve lily-livered edebi ve ağır, chicken ve yellow konuşma dilinde, gutless ve spineless ise 'omurgasız, cesareti olmayan' tonunda sert eleştiridir.",
+        "words": [
+          {
+            "word": "cowardly",
+            "translation": "korkak, ödlek (en genel)",
+            "example": {
+              "quote": "She made a cowardly decision to go along with the group.",
+              "translation": "Gruba uymak gibi korkakça bir karar verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "craven",
+            "translation": "alçakça korkak, ödlek (ağır, yazı dili)",
+            "example": {
+              "quote": "a craven decision",
+              "translation": "korkakça bir karar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spineless",
+            "translation": "omurgasız, cesaretsiz",
+            "example": {
+              "quote": "a spineless coward",
+              "translation": "omurgasız bir korkak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gutless",
+            "translation": "yüreksiz, korkak",
+            "example": {
+              "quote": "a gutless wimp",
+              "translation": "yüreksiz bir korkak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lily-livered",
+            "translation": "ödlek, tavşan yürekli (eski tarz)",
+            "example": {
+              "quote": "He considers his political enemies a bunch of lily-livered hypocrites.",
+              "translation": "Siyasi düşmanlarını bir sürü korkak ikiyüzlü olarak görüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "yellow",
+            "translation": "korkak (konuşma dili)",
+            "example": {
+              "quote": "He was too yellow to stand up and fight.",
+              "translation": "Ayağa kalkıp savaşamayacak kadar korkaktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chicken",
+            "translation": "korkak, tavuk yürekli (konuşma dili)",
+            "example": {
+              "quote": "He's too chicken [=cowardly] to stand up to them.",
+              "translation": "Onlara karşı durmak için fazla korkak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fainthearted",
+            "translation": "yüreksiz, cesareti az",
+            "example": {
+              "quote": "She gave him a fainthearted response.",
+              "translation": "Ona çekingen, cesaretsiz bir cevap verdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çekingen, ürkek (kişilik)",
+        "note": "Karakteri gereği çekinen, kolay ürken ya da sesini çıkarmayan insanlar için kullanılır. Hakaret değil, daha yumuşak bir tanımlamadır; shy ve bashful özellikle yabancılar karşısındaki utangaçlığı anlatır.",
+        "words": [
+          {
+            "word": "timid",
+            "translation": "çekingen, ürkek",
+            "example": {
+              "quote": "He gave her a timid smile.",
+              "translation": "Ona çekingen bir gülümseme gönderdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "timorous",
+            "translation": "ürkek, korkak yapılı (edebi)",
+            "example": {
+              "quote": "He spoke with a timorous voice.",
+              "translation": "Ürkek bir sesle konuştu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shy",
+            "translation": "utangaç, çekingen",
+            "example": {
+              "quote": "She was too shy to ask for help.",
+              "translation": "Yardım isteyemeyecek kadar utangaçtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bashful",
+            "translation": "utangaç, mahcup",
+            "example": {
+              "quote": "She was very bashful [=shy] as a child.",
+              "translation": "Çocukken çok utangaçtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "meek",
+            "translation": "uysal, ses çıkarmayan",
+            "example": {
+              "quote": "a meek child dominated by his brothers",
+              "translation": "kardeşlerinin baskısı altındaki uysal bir çocuk",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Korkmuş, tedirgin (o anki durum)",
+        "note": "Kişiliği değil, belirli bir andaki ya da bir şey karşısındaki korku halini anlatır. afraid ve scared en yaygın olanlardır; nervous ve apprehensive daha çok gelecekteki bir şey için duyulan endişedir.",
+        "words": [
+          {
+            "word": "afraid",
+            "translation": "korkmuş, korkan",
+            "example": {
+              "quote": "He's afraid of snakes.",
+              "translation": "Yılanlardan korkar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scared",
+            "translation": "korkmuş, ürkmüş (konuşma dili)",
+            "example": {
+              "quote": "The rabbit looked scared.",
+              "translation": "Tavşan korkmuş görünüyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fearful",
+            "translation": "korku dolu, korkan",
+            "example": {
+              "quote": "He was fearful of being left behind.",
+              "translation": "Geride kalmaktan korkuyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nervous",
+            "translation": "gergin, tedirgin",
+            "example": {
+              "quote": "She is/feels nervous about her job interview.",
+              "translation": "İş görüşmesi konusunda gergin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apprehensive",
+            "translation": "tedirgin, kaygılı",
+            "example": {
+              "quote": "She gave me an apprehensive [=anxious] look.",
+              "translation": "Bana kaygılı bir bakış attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "skittish",
+            "translation": "ürkek, kolay ürken",
+            "example": {
+              "quote": "a skittish horse",
+              "translation": "ürkek bir at",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "cesareti kırılmak, moralini bozmak",
+    "summary": "Türkçede 'cesareti kırılmak' ya da 'moralini bozmak' hem birinin yıldırılmasını hem de ortaya çıkan üzgün ruh hâlini anlatır. İngilizcede bu, fiil mi sıfat mı, hafif mi derin mi olduğuna göre değişir. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Cesaretini kırmak, yıldırmak (fiil)",
+        "note": "Birinin cesaretini, morelini ya da kararlılığını kıran şeyi anlatan fiiller. daunt, intimidate, unnerve ve cow korkutarak yıldırır; discourage, dishearten ve demoralize umut ve şevki kırar; deter ise vazgeçirir.",
+        "words": [
+          {
+            "word": "daunt",
+            "translation": "yıldırmak, gözünü korkutmak",
+            "example": {
+              "quote": "She was not daunted by the difficult task.",
+              "translation": "Zor görev onu yıldırmadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discourage",
+            "translation": "cesaretini kırmak, şevkini kaçırmak",
+            "example": {
+              "quote": "Try not to let losing discourage you.",
+              "translation": "Kaybetmenin cesaretini kırmasına izin vermemeye çalış.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dishearten",
+            "translation": "cesaretini kırmak, umudunu kırmak",
+            "example": {
+              "quote": "The conflict between their families disheartened them.",
+              "translation": "Ailelerinin arasındaki anlaşmazlık onların cesaretini kırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "demoralize",
+            "translation": "moralini bozmak",
+            "example": {
+              "quote": "They demoralized [=discouraged, disheartened] the other team by scoring three goals in a row.",
+              "translation": "Üst üste üç gol atarak diğer takımın moralini bozdular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "intimidate",
+            "translation": "gözünü korkutmak, ürkütmek",
+            "example": {
+              "quote": "You shouldn't allow his reputation to intimidate you.",
+              "translation": "Şöhretinin seni korkutmasına izin vermemelisin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unnerve",
+            "translation": "sinirlerini bozmak, tedirgin etmek",
+            "example": {
+              "quote": "She was unnerved by his strange manner.",
+              "translation": "Onun tuhaf tavrı sinirlerini bozdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cow",
+            "translation": "korkutup sindirmek",
+            "example": {
+              "quote": "They were cowed into silence by threats.",
+              "translation": "Tehditlerle korkutulup susturuldular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deter",
+            "translation": "caydırmak, vazgeçirmek",
+            "example": {
+              "quote": "Some potential buyers will be deterred by the price.",
+              "translation": "Bazı olası alıcılar fiyat yüzünden vazgeçecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Cesareti kırık, morali bozuk (sıfat)",
+        "note": "Hayal kırıklığı ya da başarısızlık sonrası şevki ve umudu azalmış kişiyi anlatır. Çoğu zaman 'be/feel/get + kelime' biçiminde kullanılır. deflated daha gündelik, 'havası sönmüş' gibidir.",
+        "words": [
+          {
+            "word": "dispirited",
+            "translation": "morali bozuk, cesareti kırık",
+            "example": {
+              "quote": "The loss left the team dispirited.",
+              "translation": "Yenilgi takımın morelini bozdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disheartened",
+            "translation": "cesareti kırılmış, umudu kırılmış",
+            "example": {
+              "quote": "I was disheartened by the news.",
+              "translation": "Haberle cesaretim kırıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discouraged",
+            "translation": "cesareti kırılmış, şevki kaçmış",
+            "example": {
+              "quote": "We were discouraged by their lack of enthusiasm.",
+              "translation": "Onların isteksizliği yüzünden şevkimiz kaçtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deflated",
+            "translation": "havası sönmüş, morali çökmüş",
+            "example": {
+              "quote": "The harsh criticism left him utterly deflated.",
+              "translation": "Sert eleştiri onu tamamen çökertti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disappointed",
+            "translation": "hayal kırıklığına uğramış",
+            "example": {
+              "quote": "Disappointed fans slowly left the ballpark.",
+              "translation": "Hayal kırıklığına uğramış taraftarlar stadyumdan yavaşça ayrıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disillusioned",
+            "translation": "hayal kırıklığına uğramış, ümidi kırılmış",
+            "example": {
+              "quote": "She became more and more disillusioned with politics.",
+              "translation": "Siyasetten giderek daha çok soğudu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Üzgün, çökmüş, umutsuz",
+        "note": "Moralin bozulmasının ardından gelen üzüntü hâli. dejected, crestfallen ve downcast başarısızlık sonrası yüzün düştüğü anı anlatır; despondent ve disconsolate daha derin, umutsuz bir üzüntüdür; glum daha hafif ve gündeliktir.",
+        "words": [
+          {
+            "word": "dejected",
+            "translation": "üzgün, morali bozuk",
+            "example": {
+              "quote": "The dejected players left the field.",
+              "translation": "Morali bozuk oyuncular sahadan ayrıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crestfallen",
+            "translation": "yüzü düşmüş, hayal kırıklığına uğramış",
+            "example": {
+              "quote": "After losing its last game, the team was crestfallen.",
+              "translation": "Son maçı kaybettikten sonra takımın yüzü düşmüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downhearted",
+            "translation": "kederli, morali bozuk",
+            "example": {
+              "quote": "Everyone was downhearted [=sad, depressed] about the decision to close the factory.",
+              "translation": "Fabrikayı kapatma kararı herkesi üzdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downcast",
+            "translation": "kederli, başı önünde",
+            "example": {
+              "quote": "I've never seen her looking so downcast.",
+              "translation": "Onu hiç bu kadar kederli görmemiştim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "despondent",
+            "translation": "umutsuz, ümitsiz",
+            "example": {
+              "quote": "She is despondent over losing her job.",
+              "translation": "İşini kaybettiği için umutsuz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disconsolate",
+            "translation": "avuntusuz, çok üzgün",
+            "example": {
+              "quote": "Campaign workers grew increasingly disconsolate as the results came in.",
+              "translation": "Sonuçlar geldikçe kampanya çalışanları giderek daha çok üzüldü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "glum",
+            "translation": "asık suratlı, somurtkan",
+            "example": {
+              "quote": "There's no need to look so glum—things will get better soon.",
+              "translation": "Bu kadar asık suratlı olmana gerek yok, işler yakında düzelecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "depressed",
+            "translation": "üzgün, bunalmış",
+            "example": {
+              "quote": "I've been feeling a little depressed [=(informally) down, blue] lately.",
+              "translation": "Son zamanlarda kendimi biraz bunalmış hissediyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Moral bozan, yıldıran şey",
+        "note": "Cesareti ya da morali kıran durum, haber ve görevleri anlatır. daunting korkutacak kadar zor bir iş içindir; discouraging ve gloomy kötü haber ve sonuç içindir; dampen ve depress neşeyi ya da şevki azaltır.",
+        "words": [
+          {
+            "word": "daunting",
+            "translation": "göz korkutucu, yıldırıcı",
+            "example": {
+              "quote": "Few things are more daunting than having to speak in front of a large crowd.",
+              "translation": "Kalabalık önünde konuşmak zorunda kalmaktan daha göz korkutucu az şey vardır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discouraging",
+            "translation": "moral bozucu, ümit kırıcı",
+            "example": {
+              "quote": "The latest test results were very discouraging.",
+              "translation": "Son test sonuçları çok moral bozucuydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downbeat",
+            "translation": "kederli, karamsar",
+            "example": {
+              "quote": "Many will be surprised by the movie's unusually downbeat ending.",
+              "translation": "Birçok kişi filmin alışılmadık derecede karamsar sonuna şaşıracak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gloomy",
+            "translation": "kasvetli, ümit vermeyen",
+            "example": {
+              "quote": "The news continues to be gloomy.",
+              "translation": "Haberler kasvetli olmaya devam ediyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "depress",
+            "translation": "moralini bozmak, canını sıkmak",
+            "example": {
+              "quote": "The news seemed to depress him a little.",
+              "translation": "Haber onun morelini biraz bozmuş gibiydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dampen",
+            "translation": "şevkini kırmak, neşesini azaltmak",
+            "example": {
+              "quote": "We wouldn't let the bad weather dampen our excitement.",
+              "translation": "Kötü havanın heyecanımızı azaltmasına izin vermezdik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dismay",
+            "translation": "hayal kırıklığına uğratmak, üzmek",
+            "example": {
+              "quote": "Her choice of career dismays her parents.",
+              "translation": "Meslek seçimi ailesini üzüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "kaygı, endişe",
+    "summary": "Türkçede 'kaygı' ya da 'endişe' demek için İngilizcede yoğunluğa ve kelimenin türüne göre farklı seçenekler var. Aşağıdaki kelimeler hafif bir tedirginlikten yoğun korkuya ve kaygı bozukluğuna kadar uzanır. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif endişe (sıfatlar)",
+        "note": "Günlük konuşmada en sık kullanılan, görece hafif ve kontrollü endişe sıfatları. worried ve concerned en yaygınlarıdır; concerned daha resmî ve ölçülüdür. uneasy, troubled ve fretful içten içe huzursuzluğu, apprehensive ise gelecekteki kötü bir şeyden çekinmeyi anlatır.",
+        "words": [
+          {
+            "word": "worried",
+            "translation": "endişeli",
+            "example": {
+              "quote": "She's always worried about money.",
+              "translation": "Her zaman parayla ilgili endişeli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "concerned",
+            "translation": "kaygılı, endişeli (daha resmî)",
+            "example": {
+              "quote": "Voters are deeply concerned about the economy.",
+              "translation": "Seçmenler ekonomiden derin kaygı duyuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "uneasy",
+            "translation": "tedirgin, huzursuz",
+            "example": {
+              "quote": "I'm (feeling) uneasy about/with the change.",
+              "translation": "Bu değişiklik konusunda tedirginim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "troubled",
+            "translation": "dertli, tasalı",
+            "example": {
+              "quote": "She seemed troubled about something.",
+              "translation": "Bir şey yüzünden tasalı görünüyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fretful",
+            "translation": "huzursuz, kıvranan",
+            "example": {
+              "quote": "He fell into a fretful sleep.",
+              "translation": "Huzursuz bir uykuya daldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apprehensive",
+            "translation": "çekingen, içine kurt düşmüş",
+            "example": {
+              "quote": "He was quite apprehensive about the surgery.",
+              "translation": "Ameliyat konusunda epey çekinceliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yoğun kaygı ve gerginlik (sıfatlar)",
+        "note": "Kaygının bedene ve davranışa yansıdığı, daha güçlü sıfatlar. anxious ve nervous bir olayı beklerken duyulan kaygıdır; jittery, edgy ve tense gergin, diken üstünde olma halini anlatır; afraid ise doğrudan korkudur.",
+        "words": [
+          {
+            "word": "anxious",
+            "translation": "kaygılı",
+            "example": {
+              "quote": "People are anxious about the future.",
+              "translation": "İnsanlar gelecek konusunda kaygılı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nervous",
+            "translation": "gergin, sinirli, heyecanlı",
+            "example": {
+              "quote": "She is/feels nervous about her job interview.",
+              "translation": "İş görüşmesi yüzünden gergin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jittery",
+            "translation": "tedirgin, diken üstünde",
+            "example": {
+              "quote": "I always get/feel jittery when I have to give a speech.",
+              "translation": "Konuşma yapmam gerektiğinde hep tedirgin olurum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "edgy",
+            "translation": "gergin, diken üstünde",
+            "example": {
+              "quote": "Too much coffee makes me edgy.",
+              "translation": "Fazla kahve beni geriyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tense",
+            "translation": "gergin",
+            "example": {
+              "quote": "Why are you so tense?",
+              "translation": "Neden bu kadar gerginsin?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "afraid",
+            "translation": "korkmuş",
+            "example": {
+              "quote": "He's afraid of snakes.",
+              "translation": "Yılanlardan korkuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kaygı ve korku (isimler)",
+        "note": "'Kaygı, endişe' anlamındaki isimler. worry gündelik ve en yaygın olanıdır; unease belirsiz bir huzursuzluk, anxiety uzun süren ya da klinik kaygı, fear korku, dread ise ileride olacak şeyden duyulan güçlü korkudur.",
+        "words": [
+          {
+            "word": "worry",
+            "translation": "endişe, kaygı",
+            "example": {
+              "quote": "His mother's health is a constant source of worry.",
+              "translation": "Annesinin sağlığı sürekli bir endişe kaynağı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unease",
+            "translation": "huzursuzluk, tedirginlik",
+            "example": {
+              "quote": "A feeling of unease came over her.",
+              "translation": "Üzerine bir huzursuzluk çöktü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "anxiety",
+            "translation": "kaygı",
+            "example": {
+              "quote": "She suffers from chronic/acute anxiety.",
+              "translation": "Kronik/akut kaygıdan muzdarip.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fear",
+            "translation": "korku, kaygı",
+            "example": {
+              "quote": "She lived in fear of being caught.",
+              "translation": "Yakalanma korkusuyla yaşadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dread",
+            "translation": "korkulu bekleyiş, dehşet",
+            "example": {
+              "quote": "The news about the war fills me with dread.",
+              "translation": "Savaş haberleri beni dehşetle dolduruyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin yoğunluğuna ve türüne göre yapıldı."
+  },
+  {
+    "tr": "telaş, panik, heyecanlı",
+    "summary": "Türkçede 'telaş', 'panik' ve 'heyecanlı' İngilizcede tek bir kelimeyle karşılanmaz. Kişinin halini mi (frantic, flustered), korkunun kendisini mi (panic, alarm), ortamdaki karmaşayı mı (commotion, chaos) yoksa güzel ya da kötü heyecanı mı (excited, nervous) anlattığına göre kelime değişir. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Telaşlı, paniklemiş kişi (sıfat)",
+        "note": "Bir insanın o anki halini anlatır: korkudan ya da endişeden ne yapacağını bilemeyen, kendini kaybetmiş kişi. frantic ve hysterical en güçlüleri, flustered ve jumpy daha hafiftir.",
+        "words": [
+          {
+            "word": "frantic",
+            "translation": "telaşlı, çılgına dönmüş",
+            "example": {
+              "quote": "The girl was frantic with fear/worry.",
+              "translation": "Kız korku/endişeden çılgına dönmüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flustered",
+            "translation": "telaşlanmış, şaşkına dönmüş",
+            "example": {
+              "quote": "He was too flustered to speak.",
+              "translation": "Telaştan konuşamıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hysterical",
+            "translation": "histerik, kontrolünü kaybetmiş",
+            "example": {
+              "quote": "By the time the police arrived, the victim had become hysterical.",
+              "translation": "Polis geldiğinde mağdur histerik hale gelmişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "distraught",
+            "translation": "perişan, kendini kaybetmiş",
+            "example": {
+              "quote": "She was distraught over the death of her partner.",
+              "translation": "Eşinin ölümü karşısında perişan haldeydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "overwrought",
+            "translation": "aşırı gergin, sinirleri bozulmuş",
+            "example": {
+              "quote": "The witness became overwrought as she described the crime.",
+              "translation": "Tanık suçu anlatırken aşırı gerginleşti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jumpy",
+            "translation": "tedirgin, ürkek, diken üstünde",
+            "example": {
+              "quote": "trying to calm jumpy passengers",
+              "translation": "tedirgin yolcuları sakinleştirmeye çalışmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stressed",
+            "translation": "stresli, gergin",
+            "example": {
+              "quote": "He was feeling pretty stressed about the deadline.",
+              "translation": "Son teslim tarihi yüzünden epey stresliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Panik, korku ve şok (isim)",
+        "note": "Telaşın kendisini ya da ani korkuyu anlatır. panic ve alarm günlük konuşmada en sık geçenlerdir; consternation ve dismay şaşkınlıkla karışık endişedir, terror en şiddetlisidir.",
+        "words": [
+          {
+            "word": "panic",
+            "translation": "panik",
+            "example": {
+              "quote": "The crowd was in a state of panic.",
+              "translation": "Kalabalık panik halindeydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "alarm",
+            "translation": "telaş, korku (aniden gelen endişe)",
+            "example": {
+              "quote": "I didn't mean to alarm you.",
+              "translation": "Seni telaşlandırmak istemedim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hysteria",
+            "translation": "histeri, kontrolsüz panik",
+            "example": {
+              "quote": "A few of the children began to scream, and soon they were all caught up in the hysteria.",
+              "translation": "Birkaç çocuk çığlık atmaya başladı ve çok geçmeden hepsi histeriye kapıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "consternation",
+            "translation": "şaşkınlık ve telaş",
+            "example": {
+              "quote": "They stared at each other in consternation [=dismay], not knowing what to do.",
+              "translation": "Ne yapacaklarını bilemeden şaşkınlık ve telaşla birbirlerine baktılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dismay",
+            "translation": "dehşet karışımı hayal kırıklığı, telaş",
+            "example": {
+              "quote": "They watched in dismay as the house burned.",
+              "translation": "Ev yanarken büyük bir telaş ve üzüntüyle izlediler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "terror",
+            "translation": "dehşet, çok şiddetli korku",
+            "example": {
+              "quote": "The sound of guns being fired fills me with terror.",
+              "translation": "Silah sesleri beni dehşete düşürüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scare",
+            "translation": "ani korku, ürkme",
+            "example": {
+              "quote": "You gave me (quite) a scare.",
+              "translation": "Beni epey korkuttun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tizzy",
+            "translation": "telaş, heyecan (günlük, 'in a tizzy')",
+            "example": {
+              "quote": "She's always getting in/into a tizzy over minor things.",
+              "translation": "Küçük şeyler yüzünden hep telaşa kapılıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dither",
+            "translation": "telaş, tedirginlik ('in a dither')",
+            "example": {
+              "quote": "They're in a dither over what to do next.",
+              "translation": "Bundan sonra ne yapacakları konusunda telaş içindeler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Heyecanlı, gergin, tedirgin",
+        "note": "'Heyecanlı' hem güzel hem kötü anlamda olabilir. excited, thrilled ve eager olumlu heyecandır. nervous, anxious, tense, edgy, uneasy, jittery ve apprehensive ise sıkıntılı, gergin bekleyiş içindir.",
+        "words": [
+          {
+            "word": "excited",
+            "translation": "heyecanlı",
+            "example": {
+              "quote": "They were excited about/over the trip.",
+              "translation": "Gezi konusunda heyecanlıydılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thrilled",
+            "translation": "çok heyecanlı ve mutlu",
+            "example": {
+              "quote": "I'm so thrilled to see you.",
+              "translation": "Seni gördüğüme çok sevindim, çok heyecanlıyım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "eager",
+            "translation": "hevesli, sabırsızlıkla bekleyen",
+            "example": {
+              "quote": "an eager student",
+              "translation": "hevesli bir öğrenci",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nervous",
+            "translation": "gergin, tedirgin (heyecandan)",
+            "example": {
+              "quote": "She is/feels nervous about her job interview.",
+              "translation": "İş görüşmesi konusunda gergin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "anxious",
+            "translation": "endişeli, kaygılı",
+            "example": {
+              "quote": "People are anxious about the future.",
+              "translation": "İnsanlar gelecek konusunda endişeli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tense",
+            "translation": "gergin, rahatlayamayan",
+            "example": {
+              "quote": "She was feeling pretty tense.",
+              "translation": "Oldukça gergindi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "edgy",
+            "translation": "sinirli, diken üstünde",
+            "example": {
+              "quote": "Too much coffee makes me edgy.",
+              "translation": "Çok kahve beni sinirli yapıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "uneasy",
+            "translation": "tedirgin, huzursuz",
+            "example": {
+              "quote": "I'm (feeling) uneasy about/with the change.",
+              "translation": "Değişiklik konusunda tedirginim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jittery",
+            "translation": "ürkek, titrek, çok gergin",
+            "example": {
+              "quote": "I always get/feel jittery when I have to give a speech.",
+              "translation": "Konuşma yapmam gerektiğinde hep çok gerginleşirim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apprehensive",
+            "translation": "kaygılı, içine kurt düşmüş",
+            "example": {
+              "quote": "She gave me an apprehensive [=anxious] look.",
+              "translation": "Bana kaygılı bir bakış attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "restless",
+            "translation": "huzursuz, yerinde duramayan",
+            "example": {
+              "quote": "The audience was becoming restless.",
+              "translation": "Seyirci huzursuzlanıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Gürültülü karmaşa, kalabalık telaşı",
+        "note": "Bir ortamdaki gürültülü, kontrolsüz telaşı anlatır. commotion ve uproar günlük dilde yaygındır. bedlam ve pandemonium en şiddetli, hubbub ve hullabaloo daha hafif ve günlük kullanımlıdır.",
+        "words": [
+          {
+            "word": "commotion",
+            "translation": "kargaşa, yaygara",
+            "example": {
+              "quote": "There was a sudden commotion when the actress entered the restaurant.",
+              "translation": "Aktris restorana girince ani bir kargaşa çıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "uproar",
+            "translation": "gürültü patırtı, büyük tepki",
+            "example": {
+              "quote": "The proposal caused an uproar.",
+              "translation": "Teklif büyük bir gürültü kopardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tumult",
+            "translation": "gürültülü karışıklık",
+            "example": {
+              "quote": "We had to shout to be heard over the tumult.",
+              "translation": "Karışıklıkta sesimizi duyurmak için bağırmak zorunda kaldık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bedlam",
+            "translation": "tam bir kaos, curcuna",
+            "example": {
+              "quote": "The park had never had so many visitors at one time. It was total/complete bedlam.",
+              "translation": "Parka hiç bu kadar çok ziyaretçi bir arada gelmemişti. Tam bir curcunaydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pandemonium",
+            "translation": "büyük panik ve kargaşa",
+            "example": {
+              "quote": "Pandemonium erupted in the courtroom when the verdict was announced.",
+              "translation": "Karar açıklanınca mahkeme salonunda büyük bir kargaşa koptu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hubbub",
+            "translation": "gürültü, hengâme",
+            "example": {
+              "quote": "All the hubbub in the airport made it hard to hear the flight announcements.",
+              "translation": "Havalimanındaki hengâme uçuş anonslarını duymayı zorlaştırıyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hullabaloo",
+            "translation": "gürültü patırtı, olay",
+            "example": {
+              "quote": "The announcement caused quite a hullabaloo.",
+              "translation": "Duyuru epey bir gürültü patırtıya yol açtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Telaşlı hareketlilik, karışıklık",
+        "note": "Panikten çok 'her şeyin karıştığı, herkesin koşuşturduğu' durumu anlatır. frenzy ve chaos yoğun ve kontrolsüz; flurry, bustle ve fuss daha hafif telaşlardır; turmoil ve upheaval ise duygusal ya da toplumsal altüst oluştur.",
+        "words": [
+          {
+            "word": "frenzy",
+            "translation": "çılgınca telaş, coşku",
+            "example": {
+              "quote": "the buying frenzy just before Christmas",
+              "translation": "Noelden hemen önceki alışveriş çılgınlığı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chaos",
+            "translation": "kaos, düzensizlik",
+            "example": {
+              "quote": "The loss of electricity caused chaos throughout the city.",
+              "translation": "Elektrik kesintisi şehrin her yerinde kaosa yol açtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "turmoil",
+            "translation": "karmaşa, altüst oluş",
+            "example": {
+              "quote": "emotional turmoil",
+              "translation": "duygusal karmaşa",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "upheaval",
+            "translation": "altüst oluş, sarsıntı",
+            "example": {
+              "quote": "the emotional upheaval of divorce",
+              "translation": "boşanmanın yarattığı duygusal altüst oluş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "flurry",
+            "translation": "ani telaş, kısa süreli hareketlilik",
+            "example": {
+              "quote": "There was a flurry of requests for more information.",
+              "translation": "Daha fazla bilgi isteyen bir sürü talep aniden yağdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bustle",
+            "translation": "koşuşturma, telaş",
+            "example": {
+              "quote": "The countryside seems very quiet after the hustle and bustle of the city.",
+              "translation": "Şehrin koşuşturmasından sonra kırsal çok sessiz görünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fuss",
+            "translation": "gereksiz telaş, yaygara",
+            "example": {
+              "quote": "What is all the fuss about?",
+              "translation": "Bu kadar yaygara niye?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stir",
+            "translation": "heyecan, ses getiren kıpırdanma",
+            "example": {
+              "quote": "His comments have caused quite a stir.",
+              "translation": "Yorumları epey ses getirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ado",
+            "translation": "gereksiz telaş, gürültü",
+            "example": {
+              "quote": "The controversy turned out to be much ado about nothing.",
+              "translation": "Tartışma, hiç yoktan çıkarılmış büyük bir telaşmış.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hectic",
+            "translation": "koşuşturmalı, yoğun",
+            "example": {
+              "quote": "We both had hectic days at work.",
+              "translation": "İkimizin de işte koşuşturmalı günleri oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "üzgün, hüzünlü",
+    "summary": "Türkçede 'üzgün' ya da 'hüzünlü' demek İngilizcede ne kadar üzgün olduğuna ve nasıl göründüğüne göre değişir: hafif bir keyifsizlik, kasvetli bir ruh hali, moral bozukluğu ya da büyük bir yas. Aşağıdaki kelimeler yoğunluğa göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif üzgünlük (günlük konuşma)",
+        "note": "Günlük hayatta en sık kullanılanlar. sad ve unhappy nötr, blue ve glum daha konuşma dilinde; downcast ve downhearted yüzde/ruh halinde görünen hafif çöküklüğü anlatır.",
+        "words": [
+          {
+            "word": "sad",
+            "translation": "üzgün, hüzünlü (en genel)",
+            "example": {
+              "quote": "Have you heard the sad news about his wife's illness?",
+              "translation": "Karısının hastalığıyla ilgili üzücü haberi duydun mu?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unhappy",
+            "translation": "mutsuz, üzgün",
+            "example": {
+              "quote": "I can see that he's unhappy, but I don't know why.",
+              "translation": "Mutsuz olduğunu görebiliyorum ama nedenini bilmiyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blue",
+            "translation": "keyfi kaçık, canı sıkkın (konuşma dili)",
+            "example": {
+              "quote": "Are you feeling blue?",
+              "translation": "Canın sıkkın mı?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "glum",
+            "translation": "asık suratlı, somurtkan üzgün",
+            "example": {
+              "quote": "There's no need to look so glum—things will get better soon.",
+              "translation": "Bu kadar asık suratlı olmana gerek yok, işler yakında düzelecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downcast",
+            "translation": "başı önünde, morali bozuk",
+            "example": {
+              "quote": "There were a lot of downcast faces in the crowd.",
+              "translation": "Kalabalıkta pek çok somurtuk, üzgün yüz vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downhearted",
+            "translation": "morali bozuk, kırgın",
+            "example": {
+              "quote": "Everyone was downhearted about the decision to close the factory.",
+              "translation": "Fabrikayı kapatma kararı herkesin moralini bozdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "depressed",
+            "translation": "bunalmış, depresif (ruh hali)",
+            "example": {
+              "quote": "The rainy weather had her feeling lonely and depressed.",
+              "translation": "Yağmurlu hava onu yalnız ve bunalmış hissettirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Hüzünlü, kasvetli havası olan",
+        "note": "Duygudan çok bir ruh halini, ses tonunu ya da ortamı anlatır; şarkı, bakış, yüz ifadesi ve havayı tarif ederken kullanılır. Biraz edebi ve ağırbaşlıdır.",
+        "words": [
+          {
+            "word": "melancholy",
+            "translation": "hüzünlü, melankolik",
+            "example": {
+              "quote": "She was in a melancholy mood.",
+              "translation": "Melankolik bir ruh halindeydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gloomy",
+            "translation": "kasvetli, karamsar",
+            "example": {
+              "quote": "I've never seen you looking so gloomy.",
+              "translation": "Seni hiç bu kadar kasvetli görmemiştim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "somber",
+            "translation": "ağırbaşlı hüzünlü, kasvetli",
+            "example": {
+              "quote": "Her death put us in a somber mood.",
+              "translation": "Ölümü hepimizi hüzünlü, ağırbaşlı bir ruh haline soktu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mournful",
+            "translation": "yaslı, acılı (ses, bakış)",
+            "example": {
+              "quote": "a mournful song/occasion",
+              "translation": "hüzünlü bir şarkı / yas dolu bir vesile",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "doleful",
+            "translation": "kederli, ağlamaklı",
+            "example": {
+              "quote": "The girl had a doleful look/expression on her face.",
+              "translation": "Kızın yüzünde kederli bir bakış/ifade vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sorrowful",
+            "translation": "kederli, acı dolu",
+            "example": {
+              "quote": "a sorrowful goodbye",
+              "translation": "hüzünlü bir veda",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "morose",
+            "translation": "suskun ve hüzünlü, hırçın somurtkan",
+            "example": {
+              "quote": "He became morose and withdrawn and would not talk to anyone.",
+              "translation": "İçine kapanıp somurtkan biri oldu ve kimseyle konuşmadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "woeful",
+            "translation": "acıklı, dertli",
+            "example": {
+              "quote": "The puppy had woeful eyes.",
+              "translation": "Yavru köpeğin gözleri hüzünlü ve acıklıydı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Morali bozuk, umutsuz",
+        "note": "Bir başarısızlık, kayıp ya da umutsuzluk yüzünden gelen üzüntü. despondent ve forlorn umudu kaybetmeyi, miserable ise bunaltıcı mutsuzluğu vurgular.",
+        "words": [
+          {
+            "word": "dejected",
+            "translation": "hayal kırıklığıyla morali bozulmuş",
+            "example": {
+              "quote": "The dejected players left the field.",
+              "translation": "Morali bozuk oyuncular sahayı terk etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crestfallen",
+            "translation": "hayal kırıklığına uğramış, yüzü düşmüş",
+            "example": {
+              "quote": "After losing its last game, the team was crestfallen.",
+              "translation": "Son maçı da kaybedince takımın yüzü düştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "despondent",
+            "translation": "umutsuz, ümidi kırılmış",
+            "example": {
+              "quote": "She is despondent over losing her job.",
+              "translation": "İşini kaybettiği için umutsuz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forlorn",
+            "translation": "kimsesiz, yalnız ve çaresiz",
+            "example": {
+              "quote": "a forlorn old widow",
+              "translation": "kimsesiz, çaresiz yaşlı bir dul",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "miserable",
+            "translation": "perişan, çok mutsuz",
+            "example": {
+              "quote": "He felt lonely and miserable after his divorce.",
+              "translation": "Boşanmasından sonra kendini yalnız ve perişan hissetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "woebegone",
+            "translation": "bitkin ve kederli görünen",
+            "example": {
+              "quote": "His face had a woebegone expression.",
+              "translation": "Yüzünde bitkin, kederli bir ifade vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disconsolate",
+            "translation": "avuntusuz, çok üzgün",
+            "example": {
+              "quote": "Campaign workers grew increasingly disconsolate as the results came in.",
+              "translation": "Sonuçlar geldikçe kampanya çalışanlarının üzüntüsü giderek arttı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok derin, ağır acı",
+        "note": "Ölüm, ayrılık ya da büyük bir felaket gibi sebeplerle yaşanan çok güçlü üzüntü. Gündelik 'üzgünüm' demek için fazla ağırdır.",
+        "words": [
+          {
+            "word": "heartbroken",
+            "translation": "kalbi kırık",
+            "example": {
+              "quote": "She is heartbroken that things turned out so badly.",
+              "translation": "İşlerin bu kadar kötü sonuçlanmasına çok üzülüp kalbi kırıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heartsick",
+            "translation": "içi yanan, derin üzüntülü",
+            "example": {
+              "quote": "I was heartsick to learn of their divorce.",
+              "translation": "Boşandıklarını öğrenince içim yandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grief-stricken",
+            "translation": "yası ağır, acıya gömülmüş",
+            "example": {
+              "quote": "The death of his son has left him grief-stricken.",
+              "translation": "Oğlunun ölümü onu acıya gömdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inconsolable",
+            "translation": "teselli edilemez",
+            "example": {
+              "quote": "She was inconsolable when she learned that he had died.",
+              "translation": "Onun öldüğünü öğrenince avutulamaz hale geldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "desolate",
+            "translation": "yıkılmış, yapayalnız ve acı içinde",
+            "example": {
+              "quote": "desolate parents grieving over the death of their son",
+              "translation": "oğullarının ölümünün yasını tutan, yıkılmış anne babalar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wretched",
+            "translation": "zavallı, perişan",
+            "example": {
+              "quote": "I don't know what's wrong with her, but she looks wretched.",
+              "translation": "Neyi var bilmiyorum ama perişan görünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bereft",
+            "translation": "yakınını kaybetmiş, yas içinde",
+            "example": {
+              "quote": "the young soldier's bereft mother",
+              "translation": "genç askerin yası içindeki annesi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "yas tutmak, pişmanlık",
+    "summary": "Türkçede 'yas tutmak' ve 'pişmanlık' duyguları İngilizcede ayrı kelimelerle anlatılır. Aşağıdaki kelimeler iki gruba ayrıldı: biri kaybın ve acının, diğeri yapılan bir şeye duyulan pişmanlığın kelimeleri. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Yas ve acı (kayıp, keder)",
+        "note": "Birinin ölümü ya da bir kayıp karşısındaki üzüntü için. mourn ve grieve fiil olarak yas tutmayı anlatır; grief, sorrow, anguish ve woe duygunun kendisidir, anguish en şiddetlisidir. bereaved ve bereavement yakın kaybı için, mournful ve sorrowful hüzünlü görünüm içindir.",
+        "words": [
+          {
+            "word": "mourn",
+            "translation": "yas tutmak, ölümüne üzülmek",
+            "example": {
+              "quote": "She is still mourning her husband, who died last year.",
+              "translation": "Geçen yıl ölen kocasının yasını hâlâ tutuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grieve",
+            "translation": "yas tutmak, derin üzüntü duymak",
+            "example": {
+              "quote": "People need time to grieve after the death of a family member.",
+              "translation": "İnsanların bir aile üyesinin ölümünden sonra yas tutmak için zamana ihtiyacı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lament",
+            "translation": "yakınmak, hayıflanmak; ağıt",
+            "example": {
+              "quote": "She lamented over the loss of her best friend.",
+              "translation": "En yakın arkadaşını kaybettiği için hayıflandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grief",
+            "translation": "büyük acı, keder",
+            "example": {
+              "quote": "She was overcome with/by grief.",
+              "translation": "Kedere boğuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sorrow",
+            "translation": "keder, hüzün",
+            "example": {
+              "quote": "I felt sorrow at/over the death of my friend.",
+              "translation": "Arkadaşımın ölümüne üzüldüm.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bereaved",
+            "translation": "yakınını kaybetmiş, yaslı",
+            "example": {
+              "quote": "the bereaved parents/families of the victims",
+              "translation": "kurbanların yakınlarını kaybetmiş anne babaları ve aileleri",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bereavement",
+            "translation": "yakın kaybı, yas dönemi",
+            "example": {
+              "quote": "a period of bereavement",
+              "translation": "yas dönemi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mournful",
+            "translation": "hüzünlü, yaslı",
+            "example": {
+              "quote": "a mournful face",
+              "translation": "hüzünlü bir yüz",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sorrowful",
+            "translation": "kederli, üzgün",
+            "example": {
+              "quote": "a sorrowful goodbye",
+              "translation": "hüzünlü bir veda",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "anguish",
+            "translation": "şiddetli acı, ıstırap",
+            "example": {
+              "quote": "He experienced the anguish of divorce after 10 years of marriage.",
+              "translation": "10 yıllık evliliğin ardından boşanmanın acısını yaşadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "woe",
+            "translation": "dert, keder",
+            "example": {
+              "quote": "She listened to his tale of woe.",
+              "translation": "Onun dertli hikâyesini dinledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Pişmanlık (yapılan hata)",
+        "note": "Yapılan ya da yapılmayan bir şey için duyulan üzüntü. regret en genel ve günlük olanıdır; remorse, contrition ve repent suçluluk ve tövbe tonu taşır, daha resmî ya da dinîdir. rue edebî, apologetic ve ashamed ise özür ve utanç yönünü vurgular.",
+        "words": [
+          {
+            "word": "regret",
+            "translation": "pişmanlık duymak; pişmanlık",
+            "example": {
+              "quote": "I deeply regret what I said.",
+              "translation": "Söylediğim şey için derinden pişmanım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "remorse",
+            "translation": "vicdan azabı, pişmanlık",
+            "example": {
+              "quote": "I could forgive him for what he did if he showed some remorse.",
+              "translation": "Biraz pişmanlık gösterseydi yaptığı şey için onu affedebilirdim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "repent",
+            "translation": "tövbe etmek, pişman olmak",
+            "example": {
+              "quote": "The preacher told us that we would be forgiven for our sins if we repented.",
+              "translation": "Vaiz, tövbe edersek günahlarımızın bağışlanacağını söyledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "contrition",
+            "translation": "pişmanlık, nedamet",
+            "example": {
+              "quote": "Were her tears a true sign of contrition?",
+              "translation": "Gözyaşları gerçek bir pişmanlığın işareti miydi?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "penitent",
+            "translation": "pişman, tövbekâr",
+            "example": {
+              "quote": "a penitent gesture",
+              "translation": "pişmanlık dolu bir hareket",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rue",
+            "translation": "pişman olmak, hayıflanmak",
+            "example": {
+              "quote": "He must be ruing his decision now.",
+              "translation": "Şimdi kararına pişman olmuş olmalı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apologetic",
+            "translation": "özür dileyen, pişmanlık belirten",
+            "example": {
+              "quote": "an apologetic smile",
+              "translation": "özür dileyen bir gülümseme",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ashamed",
+            "translation": "utanan, mahcup",
+            "example": {
+              "quote": "She was ashamed that she hit her brother.",
+              "translation": "Kardeşine vurduğu için utandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "umutsuzluk, çaresizlik",
+    "summary": "Türkçedeki 'umutsuzluk' ve 'çaresizlik' İngilizcede hem umut kaybını, hem elinden bir şey gelmemeyi, hem de bunun yarattığı derin acıyı anlatan farklı kelimelerle karşılanır. Aşağıdaki gruplar anlam ve kullanım yerine göre ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Umudunu kaybetmiş (umutsuzluk)",
+        "note": "En doğrudan karşılık. despair ve desperation umudun tamamen tükendiği duyguyu anlatır; hopeless ve despairing kişiyi ya da durumu tanımlar; desperate çaresizlikten çıkan sert bir tavrı da anlatabilir.",
+        "words": [
+          {
+            "word": "despair",
+            "translation": "umutsuzluk",
+            "example": {
+              "quote": "She finally gave up in despair.",
+              "translation": "Sonunda umutsuzluk içinde pes etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "desperation",
+            "translation": "umutsuzluk, çaresizlik",
+            "example": {
+              "quote": "She felt overcome by desperation.",
+              "translation": "Umutsuzluğa kapıldığını hissetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hopeless",
+            "translation": "umutsuz",
+            "example": {
+              "quote": "He felt confused and hopeless after losing his job.",
+              "translation": "İşini kaybettikten sonra kendini şaşkın ve umutsuz hissetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "despairing",
+            "translation": "umut kesmiş, ümitsiz",
+            "example": {
+              "quote": "a despairing cry/look",
+              "translation": "umutsuz bir çığlık/bakış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "desperate",
+            "translation": "umutsuz, çaresiz",
+            "example": {
+              "quote": "As the supply of food ran out, people became desperate.",
+              "translation": "Yiyecek stokları tükenince insanlar çaresiz kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bleak",
+            "translation": "umutsuz, karanlık (gelecek)",
+            "example": {
+              "quote": "The future looks bleak.",
+              "translation": "Gelecek umut vermiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Elinden bir şey gelmeyen (çaresizlik)",
+        "note": "Bir şey yapamama, korunmasız ya da yenik hissetme. helpless ve powerless en yaygınlarıdır; defeated yenilmiş hissetmeyi, resigned kabullenip pes etmeyi anlatır.",
+        "words": [
+          {
+            "word": "helpless",
+            "translation": "çaresiz, aciz",
+            "example": {
+              "quote": "I feel helpless. Isn't there anything I can do?",
+              "translation": "Çaresiz hissediyorum. Yapabileceğim hiçbir şey yok mu?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "powerless",
+            "translation": "güçsüz, elinden bir şey gelmeyen",
+            "example": {
+              "quote": "She felt powerless lying in the hospital bed.",
+              "translation": "Hastane yatağında yatarken kendini çaresiz hissetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "defeated",
+            "translation": "yenik, pes etmiş",
+            "example": {
+              "quote": "She felt very/utterly defeated when she found out she didn't get the job.",
+              "translation": "İşi alamadığını öğrenince kendini tamamen yenik hissetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "resigned",
+            "translation": "kaderine razı, boyun eğmiş",
+            "example": {
+              "quote": "She gave a resigned sigh.",
+              "translation": "Boyun eğmiş bir iç çekti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vulnerable",
+            "translation": "savunmasız, kırılgan",
+            "example": {
+              "quote": "He was very vulnerable after his divorce.",
+              "translation": "Boşanmasından sonra çok kırılgandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "futile",
+            "translation": "boşuna, nafile",
+            "example": {
+              "quote": "All our efforts proved futile.",
+              "translation": "Bütün çabalarımız nafile çıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Derin acı ve ıstırap",
+        "note": "Yoğun duygusal acı. anguish, agony ve torment en güçlüleridir; misery ve distress daha geniş kullanılır; woe, heartache, grief ve sorrow daha çok kayıp ve dert için kullanılır.",
+        "words": [
+          {
+            "word": "anguish",
+            "translation": "ıstırap, derin acı",
+            "example": {
+              "quote": "They watched in anguish as fire spread through the house.",
+              "translation": "Yangının evi sarışını ıstırap içinde izlediler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "agony",
+            "translation": "azap, dayanılmaz acı",
+            "example": {
+              "quote": "the agony of defeat",
+              "translation": "yenilginin acısı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "torment",
+            "translation": "işkence gibi acı, azap",
+            "example": {
+              "quote": "No one could understand his inner torment.",
+              "translation": "Kimse onun içindeki azabı anlayamadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "misery",
+            "translation": "sefalet, acı",
+            "example": {
+              "quote": "The war brought misery to thousands of refugees.",
+              "translation": "Savaş binlerce mültecinin başına sefalet getirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "distress",
+            "translation": "sıkıntı, elem",
+            "example": {
+              "quote": "He suffered severe emotional distress as a result of the accident.",
+              "translation": "Kaza sonucunda ağır duygusal sıkıntı yaşadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "woe",
+            "translation": "dert, keder",
+            "example": {
+              "quote": "She listened to his tale of woe.",
+              "translation": "Onun dert yanışını dinledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heartache",
+            "translation": "yürek acısı",
+            "example": {
+              "quote": "I've had more than my share of heartaches in my life.",
+              "translation": "Hayatımda payıma düşenden fazla yürek acısı yaşadım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grief",
+            "translation": "yas, derin üzüntü",
+            "example": {
+              "quote": "She was overcome with/by grief.",
+              "translation": "Yasa boğuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sorrow",
+            "translation": "keder, üzüntü",
+            "example": {
+              "quote": "I felt sorrow at/over the death of my friend.",
+              "translation": "Arkadaşımın ölümüne üzüldüm.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Ruhu çökmüş, moral bozukluğu",
+        "note": "Kişinin hâlini anlatan sıfatlar. despondent, dejected ve downcast umudu ve neşesi kırılmış kişiyi; wretched, miserable ve forlorn zavallı, perişan hâli; heartbroken ve inconsolable teselli edilemeyecek üzüntüyü anlatır.",
+        "words": [
+          {
+            "word": "despondent",
+            "translation": "umutsuz ve kederli, morali bozuk",
+            "example": {
+              "quote": "She is despondent over losing her job.",
+              "translation": "İşini kaybettiği için umutsuz ve kederli.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dejected",
+            "translation": "hüzünlü, morali bozuk",
+            "example": {
+              "quote": "The dejected players left the field.",
+              "translation": "Morali bozuk oyuncular sahayı terk etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "downcast",
+            "translation": "kederli, başı önünde",
+            "example": {
+              "quote": "There were a lot of downcast faces in the crowd.",
+              "translation": "Kalabalıkta pek çok kederli yüz vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dispirited",
+            "translation": "morali çökmüş",
+            "example": {
+              "quote": "The loss left the team dispirited.",
+              "translation": "Yenilgi takımın morâlini çökertti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "miserable",
+            "translation": "perişan, çok mutsuz",
+            "example": {
+              "quote": "He had a miserable childhood.",
+              "translation": "Sefil bir çocukluk geçirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wretched",
+            "translation": "zavallı, perişan",
+            "example": {
+              "quote": "I don't know what's wrong with her, but she looks wretched.",
+              "translation": "Neyi var bilmiyorum ama perişan görünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forlorn",
+            "translation": "kimsesiz ve hüzünlü",
+            "example": {
+              "quote": "a forlorn old widow",
+              "translation": "kimsesiz, hüzünlü yaşlı bir dul",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "heartbroken",
+            "translation": "kalbi kırık",
+            "example": {
+              "quote": "She is heartbroken that things turned out so badly.",
+              "translation": "İşlerin bu kadar kötü sonuçlanmasına çok üzülüyor, kalbi kırık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inconsolable",
+            "translation": "teselli edilemez",
+            "example": {
+              "quote": "She was inconsolable when she learned that he had died.",
+              "translation": "Onun öldüğünü öğrenince teselli edilemez hâle geldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dismay",
+            "translation": "düş kırıklığı ve endişe, dehşet",
+            "example": {
+              "quote": "They watched in dismay as the house burned.",
+              "translation": "Evin yanışını dehşet içinde izlediler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kasvetli, ümit vermeyen ortam",
+        "note": "İnsanın değil, bir yerin, durumun ya da havanın karanlık ve umutsuz olduğunu anlatır. desolation yıkılmış, boşalmış bir yeri ya da büyük yalnızlığı da anlatır.",
+        "words": [
+          {
+            "word": "desolation",
+            "translation": "yıkıntı, ıssızlık, derin yalnızlık",
+            "example": {
+              "quote": "She sank into a state of desolation and despair.",
+              "translation": "Derin bir ıssızlık ve umutsuzluk içine battı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gloom",
+            "translation": "kasvet, karamsarlık",
+            "example": {
+              "quote": "A cloud of gloom has descended over the city.",
+              "translation": "Şehrin üzerine bir kasvet çöktü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gloomy",
+            "translation": "kasvetli, karamsar",
+            "example": {
+              "quote": "We've had a week of gloomy weather.",
+              "translation": "Bir haftadır kasvetli bir hava var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grim",
+            "translation": "acımasız, iç karartıcı",
+            "example": {
+              "quote": "The accident serves as a grim reminder of the dangers of drinking and driving.",
+              "translation": "Kaza, alkollü araba kullanmanın tehlikelerinin acı bir hatırlatıcısı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dire",
+            "translation": "vahim, korkunç",
+            "example": {
+              "quote": "Even the smallest mistake could have dire consequences.",
+              "translation": "En küçük hata bile vahim sonuçlar doğurabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "öfke, kızgınlık",
+    "summary": "Türkçede 'öfke' ve 'kızgınlık' tek çatı altında toplanır, İngilizcede ise duygunun adı, kişiyi tarif eden sıfat, öfkenin şiddeti ve birini kızdırma fiili ayrı kelimelerle söylenir. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Öfke (isim): günlük ve genel kullanım",
+        "note": "Duyguyu adlandıran isimler. anger en genel olanı; resentment ve spite içte biriken, haksızlığa duyulan kızgınlık; indignation haksızlığa tepki; ire ise yazı dilinde, resmî ve gazete üslubunda geçer. temper ve tantrum öfkeye eğilimi ve patlamayı anlatır.",
+        "words": [
+          {
+            "word": "anger",
+            "translation": "öfke, kızgınlık (en genel)",
+            "example": {
+              "quote": "You could hear the anger in his voice.",
+              "translation": "Sesindeki öfkeyi duyabiliyordun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ire",
+            "translation": "öfke (yazı dili, resmî)",
+            "example": {
+              "quote": "The proposal has raised the ire of environmentalists.",
+              "translation": "Teklif çevrecilerin öfkesini uyandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "indignation",
+            "translation": "haksızlığa duyulan öfke, hiddet",
+            "example": {
+              "quote": "The decision to close the factory has aroused the indignation of the townspeople.",
+              "translation": "Fabrikanın kapatılması kararı kasaba halkının öfkesini uyandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "resentment",
+            "translation": "içten içe kırgınlık ve kızgınlık, hınç",
+            "example": {
+              "quote": "She bore bitter feelings of resentment toward her ex-husband.",
+              "translation": "Eski kocasına karşı acı bir hınç besliyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spite",
+            "translation": "kin, zarar verme isteği, inat",
+            "example": {
+              "quote": "You only denied his request out of pure spite.",
+              "translation": "Onun isteğini sırf kinden reddettin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "temper",
+            "translation": "huysuzluk, çabuk öfkelenme huyu",
+            "example": {
+              "quote": "She has a bad temper.",
+              "translation": "Kötü bir huyu var, çabuk öfkelenir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tantrum",
+            "translation": "öfke nöbeti (çocuksu)",
+            "example": {
+              "quote": "When he doesn't get his way, he throws a tantrum.",
+              "translation": "İstediği olmayınca trip atıp öfke nöbetine girer.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok şiddetli öfke (yoğun)",
+        "note": "Öfkenin en üst derecesi. fury, rage ve wrath kontrolü kaybetmiş büyük öfkedir; wrath daha çok edebî ve dinî dildedir. outrage haksızlık karşısında toplumsal öfkedir. furious, livid ve irate 'çok kızgın' demenin güçlü sıfatlarıdır.",
+        "words": [
+          {
+            "word": "fury",
+            "translation": "büyük öfke, hiddet",
+            "example": {
+              "quote": "I could see the fury in her eyes.",
+              "translation": "Gözlerindeki öfkeyi görebiliyordum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rage",
+            "translation": "öfke krizi, kudurma",
+            "example": {
+              "quote": "He was shaking with rage.",
+              "translation": "Öfkeden titriyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wrath",
+            "translation": "gazap (edebî)",
+            "example": {
+              "quote": "the wrath of the gods",
+              "translation": "tanrıların gazabı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "outrage",
+            "translation": "tepki, infial, öfke",
+            "example": {
+              "quote": "Public outrage over the scandal was great.",
+              "translation": "Skandala duyulan kamuoyu öfkesi büyüktü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "furious",
+            "translation": "çok öfkeli, küplere binmiş",
+            "example": {
+              "quote": "I was furious with them for printing the story.",
+              "translation": "Haberi bastıkları için onlara çok öfkelendim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "livid",
+            "translation": "çok öfkeli, köpürmüş",
+            "example": {
+              "quote": "My father was livid with rage when I came home three hours late.",
+              "translation": "Eve üç saat geç geldiğimde babam öfkeden deliye dönmüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "irate",
+            "translation": "çok kızgın (şikâyet eden, bağıran)",
+            "example": {
+              "quote": "Irate viewers called the television network to complain about the show.",
+              "translation": "Öfkeli izleyiciler programdan şikâyet etmek için televizyon kanalını aradı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sıfatlar: kızgın, huysuz (günlük)",
+        "note": "Bir kişinin ya da bir durumun halini anlatan günlük sıfatlar. angry ve mad en yaygın olanlardır (mad, konuşma dilinde 'kızgın' demektir). indignant ve resentful haksızlık hissini vurgular. irritable, cranky ve grumpy ise çabuk kızan, huysuz kişiler için kullanılır.",
+        "words": [
+          {
+            "word": "angry",
+            "translation": "kızgın, öfkeli (en genel)",
+            "example": {
+              "quote": "I was angry that he had forgotten my birthday.",
+              "translation": "Doğum günümü unuttuğu için kızgındım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mad",
+            "translation": "kızgın (konuşma dili, özellikle Amerikan İngilizcesi)",
+            "example": {
+              "quote": "That guy makes me so mad!",
+              "translation": "O adam beni çok kızdırıyor!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "indignant",
+            "translation": "haksızlığa öfkelenmiş, bozulmuş",
+            "example": {
+              "quote": "She wrote an indignant letter to the editor.",
+              "translation": "Editöre öfkeli bir mektup yazdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "resentful",
+            "translation": "kırgın ve kızgın, içine atmış",
+            "example": {
+              "quote": "She is resentful about being demoted.",
+              "translation": "Rütbesi düşürüldüğü için kırgın ve kızgın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "irritable",
+            "translation": "alıngan, çabuk sinirlenen",
+            "example": {
+              "quote": "My father is always irritable after a nap.",
+              "translation": "Babam şekerlemeden sonra hep huysuz olur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cranky",
+            "translation": "huysuz, ters",
+            "example": {
+              "quote": "I've been cranky all day because I didn't get enough sleep.",
+              "translation": "Yeterince uyuyamadığım için bütün gün huysuzum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grumpy",
+            "translation": "somurtkan, aksi",
+            "example": {
+              "quote": "Our neighbor is a grumpy old man.",
+              "translation": "Komşumuz aksi bir ihtiyar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Fiiller: kızdırmak, öfkelendirmek, öfkelenmek",
+        "note": "Birini kızdırmayı anlatan fiiller hafiften şiddetliye sıralanır: annoy, irk ve irritate hafif; vex, rankle ve exasperate orta; infuriate, enrage ve incense çok öfkelendirir. fume ve bristle ise öfkeyi gösteren ya da içinde yaşayan kişiyi anlatır.",
+        "words": [
+          {
+            "word": "annoy",
+            "translation": "sinirlendirmek, can sıkmak",
+            "example": {
+              "quote": "Her constant chatter annoyed all of us.",
+              "translation": "Sürekli gevezeliği hepimizi sinirlendirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "irk",
+            "translation": "canını sıkmak, bezdirmek",
+            "example": {
+              "quote": "It irks me to have to clean up after you.",
+              "translation": "Arkandan temizlik yapmak zorunda kalmak beni bezdiriyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "irritate",
+            "translation": "kızdırmak, sinirlendirmek",
+            "example": {
+              "quote": "The other passengers were irritated by the child's rudeness.",
+              "translation": "Diğer yolcular çocuğun terbiyesizliğine sinirlendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "vex",
+            "translation": "canını sıkmak, rahatsız etmek",
+            "example": {
+              "quote": "We were vexed by the delay.",
+              "translation": "Gecikme canımızı sıktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rankle",
+            "translation": "içten içe kızdırmak, ukde olmak",
+            "example": {
+              "quote": "The joke about her family rankled her.",
+              "translation": "Ailesiyle ilgili şaka onu içten içe kızdırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exasperate",
+            "translation": "çileden çıkarmak",
+            "example": {
+              "quote": "We were exasperated by the delays.",
+              "translation": "Gecikmeler bizi çileden çıkardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "infuriate",
+            "translation": "çok öfkelendirmek",
+            "example": {
+              "quote": "His arrogance infuriates me!",
+              "translation": "Küstahlığı beni çok öfkelendiriyor!",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enrage",
+            "translation": "öfkeden deli etmek",
+            "example": {
+              "quote": "His thoughtless behavior enraged us.",
+              "translation": "Düşüncesiz davranışı bizi öfkelendirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "incense",
+            "translation": "çok kızdırmak (resmî)",
+            "example": {
+              "quote": "Her arrogance so incensed them that they refused to speak to her.",
+              "translation": "Küstahlığı onları o kadar kızdırdı ki onunla konuşmayı reddettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fume",
+            "translation": "öfkeyle köpürmek, içinden kaynamak",
+            "example": {
+              "quote": "She's still fuming about not being invited to the party.",
+              "translation": "Partiye davet edilmediği için hâlâ öfkeden köpürüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bristle",
+            "translation": "tepki göstermek, diklenmek",
+            "example": {
+              "quote": "He bristled at the insult.",
+              "translation": "Hakarete diklendi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "nefret etmek, tiksinmek, küçümsemek",
+    "summary": "Türkçede 'nefret etmek' tek bir kelimedir, ama İngilizcede duygunun türüne göre farklı kelimeler seçilir: kişiye duyulan düşmanlık, çirkin ya da kötü şeylerin uyandırdığı tiksinti, ya da birini değersiz görüp uzak durmak. Aşağıdaki kelimeler bu üç kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Nefret (güçlü düşmanlık)",
+        "note": "Birine ya da bir şeye karşı çok güçlü olumsuz duygu. hate en genel ve günlük olandır; loathe, detest ve abhor daha güçlü ve biraz daha resmîdir. hatred, animosity, enmity ve hostility ise nefret ya da düşmanlık duygusunun adıdır ve çoğunlukla insanlar ya da gruplar arasında kullanılır.",
+        "words": [
+          {
+            "word": "hate",
+            "translation": "nefret etmek, hiç sevmemek (en genel)",
+            "example": {
+              "quote": "She hated them for betraying her.",
+              "translation": "Onlara ihanet ettikleri için onlardan nefret etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hatred",
+            "translation": "nefret (duygu)",
+            "example": {
+              "quote": "He had an irrational fear and hatred of foreigners.",
+              "translation": "Yabancılardan mantıksız bir korku ve nefret duyuyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "loathe",
+            "translation": "nefret etmek, iğrenerek istemezlik (güçlü)",
+            "example": {
+              "quote": "They were rivals who truly loathed each other.",
+              "translation": "Birbirlerinden gerçekten nefret eden rakiplerdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "detest",
+            "translation": "nefret etmek, dayanamamak (güçlü)",
+            "example": {
+              "quote": "She detested living in the city.",
+              "translation": "Şehirde yaşamaktan nefret ediyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abhor",
+            "translation": "nefret etmek, ahlaken tiksinmek (resmî)",
+            "example": {
+              "quote": "They abhor violence.",
+              "translation": "Şiddetten nefret ederler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "animosity",
+            "translation": "düşmanlık, kin",
+            "example": {
+              "quote": "He felt nothing but animosity toward his boss.",
+              "translation": "Patronuna karşı düşmanlıktan başka bir şey hissetmiyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enmity",
+            "translation": "düşmanlık (derin ve uzun süreli)",
+            "example": {
+              "quote": "There's a long history of enmity between them.",
+              "translation": "Aralarında uzun bir düşmanlık geçmişi var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hostility",
+            "translation": "düşmanca tavır, husumet",
+            "example": {
+              "quote": "The townspeople showed open hostility to outsiders.",
+              "translation": "Kasaba halkı yabancılara açıkça düşmanca davrandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tiksinti ve hoşlanmama",
+        "note": "Çirkin, kötü kokulu ya da ahlaken kötü bulunan şeylerin uyandırdığı iğrenme duygusu. disgust en yaygınıdır; revulsion ve repugnance daha güçlü ve resmîdir. aversion ve antipathy bir şeyden hoşlanmama, içten gelen soğukluktur; dislike ise bunların en hafifidir.",
+        "words": [
+          {
+            "word": "disgust",
+            "translation": "tiksinti, iğrenme",
+            "example": {
+              "quote": "She wrinkled her nose in disgust.",
+              "translation": "İğrenerek burnunu kıvırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "revulsion",
+            "translation": "tiksinti, derin iğrenme",
+            "example": {
+              "quote": "She was struck with revulsion at the sight of the dead animal.",
+              "translation": "Ölü hayvanı görünce derin bir tiksintiye kapıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "loathing",
+            "translation": "nefret dolu tiksinti",
+            "example": {
+              "quote": "She regarded his hypocrisy with loathing.",
+              "translation": "Onun ikiyüzlülüğüne tiksintiyle baktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "repugnance",
+            "translation": "tiksinti, ürperti (resmî)",
+            "example": {
+              "quote": "They expressed their repugnance at the idea.",
+              "translation": "Fikre duydukları tiksintiyi dile getirdiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abomination",
+            "translation": "iğrenç şey, tiksinti uyandıran şey",
+            "example": {
+              "quote": "Some people view the sculpture as art while others see it as an abomination.",
+              "translation": "Kimi insanlar heykeli sanat olarak görürken kimileri iğrenç bir şey olarak görüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "aversion",
+            "translation": "hoşlanmama, isteksizlik, nefret",
+            "example": {
+              "quote": "He seems to have an aversion to exercise.",
+              "translation": "Egzersize karşı bir isteksizliği var gibi görünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "antipathy",
+            "translation": "antipati, içten gelen soğukluk",
+            "example": {
+              "quote": "There has always been strong antipathy between the two groups.",
+              "translation": "İki grup arasında hep güçlü bir antipati olmuştur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dislike",
+            "translation": "hoşlanmama, sevmeme (hafif)",
+            "example": {
+              "quote": "His dislike of cats was obvious.",
+              "translation": "Kedilerden hoşlanmadığı belliydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Küçümseme ve uzak durma",
+        "note": "Birini değersiz görmek ya da onu reddedip uzak durmak. contempt, scorn ve disdain aşağılayıcı bir bakışı anlatır; despise hem nefret hem küçümsemedir. spurn teklif ya da kişiyi hor görerek geri çevirmektir; shun ise kişiden ya da yerden bilerek kaçınmaktır.",
+        "words": [
+          {
+            "word": "despise",
+            "translation": "hor görmek, nefret edip küçümsemek",
+            "example": {
+              "quote": "She was despised as a hypocrite.",
+              "translation": "İkiyüzlü olarak hor görüldü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "contempt",
+            "translation": "küçümseme, hor görme",
+            "example": {
+              "quote": "He feels that wealthy people view him with contempt because he is poor.",
+              "translation": "Fakir olduğu için zengin insanların ona küçümsemeyle baktığını düşünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scorn",
+            "translation": "alay dolu küçümseme; küçümsemek",
+            "example": {
+              "quote": "I have nothing but scorn for people who are cruel to animals.",
+              "translation": "Hayvanlara zalimce davrananlara küçümsemeden başka bir şey duymuyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disdain",
+            "translation": "tepeden bakma, küçük görme",
+            "example": {
+              "quote": "He regarded their proposal with disdain.",
+              "translation": "Onların teklifine tepeden baktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spurn",
+            "translation": "hor görerek reddetmek",
+            "example": {
+              "quote": "She spurned their offer.",
+              "translation": "Onların teklifini küçümseyerek reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shun",
+            "translation": "uzak durmak, ısrarla kaçınmak",
+            "example": {
+              "quote": "He shuns parties and social events.",
+              "translation": "Partilerden ve sosyal etkinliklerden uzak durur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "neşe, sevinç",
+    "summary": "Türkçedeki 'neşe' ve 'sevinç' İngilizcede şiddete ve duruma göre ayrılır: sessiz bir mutluluk, taşan bir coşku ya da kahkahalı bir eğlence için farklı kelimeler kullanılır. Aşağıda bu anlamlar dört gruba ayrıldı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Derin mutluluk, sevinç",
+        "note": "Genel olarak 'mutluluk' demek için. joy ve happiness en yaygınlarıdır; bliss, ecstasy, rapture ve euphoria çok güçlü, abartılı mutluluğu anlatır.",
+        "words": [
+          {
+            "word": "joy",
+            "translation": "sevinç, neşe",
+            "example": {
+              "quote": "I can hardly express the joy I felt at seeing her again.",
+              "translation": "Onu tekrar görünce hissettiğim sevinci ifade etmem çok zor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "happiness",
+            "translation": "mutluluk",
+            "example": {
+              "quote": "They found happiness together.",
+              "translation": "Birlikte mutluluğu buldular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bliss",
+            "translation": "saadet, tam mutluluk",
+            "example": {
+              "quote": "Relaxing on the porch of our private villa was sheer bliss.",
+              "translation": "Özel villamızın verandasında dinlenmek tam bir saadetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "delight",
+            "translation": "büyük zevk, sevinç",
+            "example": {
+              "quote": "We watched the fireworks with delight.",
+              "translation": "Havai fişekleri büyük bir keyifle izledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ecstasy",
+            "translation": "coşkulu mutluluk, kendinden geçme",
+            "example": {
+              "quote": "shrieking with/in ecstasy",
+              "translation": "mutluluktan çığlık atmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rapture",
+            "translation": "kendinden geçmiş mutluluk",
+            "example": {
+              "quote": "We listened with rapture as the orchestra played.",
+              "translation": "Orkestra çalarken kendimizden geçerek dinledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "euphoria",
+            "translation": "öfori, aşırı mutluluk",
+            "example": {
+              "quote": "The initial euphoria following their victory in the election has now subsided.",
+              "translation": "Seçim zaferlerinin ardından yaşanan ilk öfori şimdi yatıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "contentment",
+            "translation": "huzurlu memnuniyet",
+            "example": {
+              "quote": "There was a look of perfect contentment on her face.",
+              "translation": "Yüzünde tam bir huzur ve memnuniyet ifadesi vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Coşkulu sevinç, heyecan",
+        "note": "Bir olay, zafer ya da güzel haber karşısında taşan, dışarı vuran neşe. glee ve jubilation daha çok görünen sevinci, thrill ve excitement heyecanı anlatır.",
+        "words": [
+          {
+            "word": "glee",
+            "translation": "sevinç, şen coşku",
+            "example": {
+              "quote": "He could hardly contain his glee over his victory.",
+              "translation": "Zaferine duyduğu sevinci güçlükle saklayabiliyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exhilaration",
+            "translation": "coşku, canlanma",
+            "example": {
+              "quote": "I felt a kind of exhilaration when I reached the top of the mountain.",
+              "translation": "Dağın tepesine ulaştığımda bir tür coşku hissettim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jubilation",
+            "translation": "zafer sevinci, şenlik",
+            "example": {
+              "quote": "The team's victory was the cause of great jubilation.",
+              "translation": "Takımın zaferi büyük bir sevinç yarattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thrill",
+            "translation": "heyecan, ürperti dolu sevinç",
+            "example": {
+              "quote": "the thrill of discovery/victory",
+              "translation": "keşfin/zaferin heyecanı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "excitement",
+            "translation": "heyecan",
+            "example": {
+              "quote": "His hands shook with excitement.",
+              "translation": "Elleri heyecandan titriyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "zest",
+            "translation": "şevk, hayat enerjisi",
+            "example": {
+              "quote": "She has a real zest for life.",
+              "translation": "Hayata gerçekten büyük bir şevkle bağlı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Eğlence, şenlik, kahkaha",
+        "note": "Birlikte vakit geçirirken ortamın neşesi. fun günlük konuşmada en yaygın olandır; mirth, merriment ve jollity daha edebî ve eski tondadır; revelry ve merrymaking gürültülü kutlamadır.",
+        "words": [
+          {
+            "word": "fun",
+            "translation": "eğlence",
+            "example": {
+              "quote": "I can't remember when I've had so much fun.",
+              "translation": "Ne zaman bu kadar eğlendiğimi hatırlamıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gaiety",
+            "translation": "şenlik, neşeli canlılık",
+            "example": {
+              "quote": "the gaiety of the carnival",
+              "translation": "karnavalın şenliği",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mirth",
+            "translation": "neşe, gülüşme",
+            "example": {
+              "quote": "Her clumsy attempt to cut the cake was the cause of much mirth.",
+              "translation": "Pastayı kesmeye çalışırkenki beceriksizliği çok neşe yarattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "merriment",
+            "translation": "şen kahkaha, şenlik",
+            "example": {
+              "quote": "Their house was always filled with merriment.",
+              "translation": "Evleri her zaman neşe ve kahkahayla doluydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jollity",
+            "translation": "şen şakrak hal",
+            "example": {
+              "quote": "His jollity is infectious.",
+              "translation": "Şen şakraklığı bulaşıcı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hilarity",
+            "translation": "gürültülü kahkaha, gülüşme",
+            "example": {
+              "quote": "My attempt to carve the turkey was a source of great hilarity at the dinner table.",
+              "translation": "Hindiyi dilimleme çabam yemek masasında büyük kahkaha kaynağı oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "laughter",
+            "translation": "kahkaha, gülme",
+            "example": {
+              "quote": "Laughter filled the air.",
+              "translation": "Ortalığı kahkaha doldurdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "revelry",
+            "translation": "gürültülü şenlik",
+            "example": {
+              "quote": "a night of revelry",
+              "translation": "şenlik dolu bir gece",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "merrymaking",
+            "translation": "şenlik, eğlence",
+            "example": {
+              "quote": "a night of merrymaking",
+              "translation": "eğlence dolu bir gece",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "festivity",
+            "translation": "bayram havası, şenlik",
+            "example": {
+              "quote": "The decorations give the hall an air of festivity.",
+              "translation": "Süsler salona bayram havası veriyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "celebration",
+            "translation": "kutlama",
+            "example": {
+              "quote": "It was a night of celebration.",
+              "translation": "Kutlama dolu bir geceydi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frolic",
+            "translation": "şen oyun, cümbüş",
+            "example": {
+              "quote": "an evening of fun and frolic",
+              "translation": "eğlence ve cümbüş dolu bir akşam",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "amusement",
+            "translation": "eğlence, hoşça vakit",
+            "example": {
+              "quote": "I'm reading this novel for amusement.",
+              "translation": "Bu romanı eğlenmek için okuyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Keyif, zevk, memnuniyet",
+        "note": "Hafif ve sakin bir hoşnutluk: bir işten, yemekten ya da iyi bir günden alınan keyif. Coşkulu değil, içten ve yumuşaktır.",
+        "words": [
+          {
+            "word": "pleasure",
+            "translation": "zevk, keyif",
+            "example": {
+              "quote": "She gets pleasure from helping others.",
+              "translation": "Başkalarına yardım etmekten keyif alıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "enjoyment",
+            "translation": "keyif, hoşlanma",
+            "example": {
+              "quote": "She always found sports to be a source of great enjoyment.",
+              "translation": "Sporu her zaman büyük bir keyif kaynağı olarak görmüştür.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "satisfaction",
+            "translation": "tatmin, memnuniyet",
+            "example": {
+              "quote": "the satisfaction of a job well done",
+              "translation": "iyi yapılmış bir işin verdiği tatmin",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relish",
+            "translation": "zevkle yapma, iştah",
+            "example": {
+              "quote": "She plays the role with great relish.",
+              "translation": "Rolü büyük bir zevkle oynuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cheer",
+            "translation": "neşe, keyifli hava",
+            "example": {
+              "quote": "Let's spread a little holiday cheer.",
+              "translation": "Biraz bayram neşesi yayalım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "entertainment",
+            "translation": "eğlence, gösteri keyfi",
+            "example": {
+              "quote": "They played games in the evening for entertainment.",
+              "translation": "Akşamları eğlence olsun diye oyun oynadılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "şaşkın, afallamış",
+    "summary": "Türkçedeki 'şaşkın' ve 'afallamış' iki ayrı durumu karşılar: bir şeyi anlayamayıp kafası karışmak ya da beklenmedik bir şey karşısında şaşırmak. Aşağıdaki kelimeler bu iki duruma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kafası karışmış (anlayamamış)",
+        "note": "Bir şeyi anlayamadığın, çözemediğin için şaşkın olduğunda kullanılır. confused en genel ve gündeliktir; puzzled hafif, baffled ve bewildered daha güçlü, mystified ise açıklanamayan bir şey için kullanılır. nonplussed ne diyeceğini bilememeyi anlatır.",
+        "words": [
+          {
+            "word": "puzzled",
+            "translation": "şaşkın, kafası karışmış",
+            "example": {
+              "quote": "Investigators are puzzled about the cause of the accident.",
+              "translation": "Müfettişler kazanın nedeni konusunda şaşkın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "confused",
+            "translation": "kafası karışık, şaşkın (en genel)",
+            "example": {
+              "quote": "We're confused about what to do next.",
+              "translation": "Bundan sonra ne yapacağımız konusunda kafamız karışık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "perplexed",
+            "translation": "şaşkına dönmüş, afallamış",
+            "example": {
+              "quote": "The explanation left me thoroughly perplexed.",
+              "translation": "Açıklama beni iyice şaşkına çevirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "baffled",
+            "translation": "çaresiz kalmış, hiçbir şey anlamamış",
+            "example": {
+              "quote": "I was baffled by many of the scientific terms used in the article.",
+              "translation": "Makalede kullanılan bilimsel terimlerin çoğuna şaştım kaldım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bewildered",
+            "translation": "şaşkına dönmüş, ne yapacağını bilemeyen",
+            "example": {
+              "quote": "She was bewildered by his decision.",
+              "translation": "Onun kararı karşısında şaşkına döndü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mystified",
+            "translation": "aklı almamış, çözemeyip şaşıran",
+            "example": {
+              "quote": "I was thoroughly mystified by his reaction.",
+              "translation": "Tepkisine tamamen şaştım kaldım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nonplussed",
+            "translation": "ne diyeceğini bilememiş, afallamış",
+            "example": {
+              "quote": "He was nonplussed by his daughter's confession that she had stolen the CD.",
+              "translation": "Kızının CD'yi çaldığını itiraf etmesi karşısında afalladı, ne diyeceğini bilemedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Şaşırmış (beklenmedik şey karşısında)",
+        "note": "Beklenmedik bir haber ya da olay karşısındaki şaşkınlık. surprised hafif ve genel; astonished, amazed, astounded daha güçlü; stunned, dumbfounded, speechless, thunderstruck şaşkınlıktan donakalmayı anlatır. startled ani bir irkilmedir, shocked genelde hoşnutsuz bir şaşkınlıktır.",
+        "words": [
+          {
+            "word": "surprised",
+            "translation": "şaşırmış (en genel)",
+            "example": {
+              "quote": "I am surprised to hear about the changes.",
+              "translation": "Değişiklikleri duyunca şaşırdım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "astonished",
+            "translation": "hayretler içinde",
+            "example": {
+              "quote": "I'm astonished that you could behave so selfishly.",
+              "translation": "Bu kadar bencilce davranabilmene şaşırdım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "amazed",
+            "translation": "hayran kalmış, çok şaşırmış",
+            "example": {
+              "quote": "I'm amazed that no one noticed the error.",
+              "translation": "Hatayı kimsenin fark etmemesine şaşırıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "astounded",
+            "translation": "şaşkına dönmüş, dehşetle şaşırmış",
+            "example": {
+              "quote": "We were astounded to discover a valuable painting in the attic.",
+              "translation": "Tavan arasında değerli bir tablo bulunca şaşkına döndük.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stunned",
+            "translation": "şoka girmiş, donakalmış",
+            "example": {
+              "quote": "They were stunned by the news.",
+              "translation": "Haber karşısında donakaldılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dumbfounded",
+            "translation": "dili tutulmuş, afallamış",
+            "example": {
+              "quote": "I was dumbfounded to hear that she resigned.",
+              "translation": "İstifa ettiğini duyunca dilim tutuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "thunderstruck",
+            "translation": "yıldırım çarpmış gibi, çok şaşırmış",
+            "example": {
+              "quote": "She was thunderstruck when her parents told her she was adopted.",
+              "translation": "Ailesi evlat edinildiğini söyleyince yıldırım çarpmış gibi oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "startled",
+            "translation": "irkilmiş, ürkmüş",
+            "example": {
+              "quote": "I was startled by the noise.",
+              "translation": "Gürültüyle irkildim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shocked",
+            "translation": "şok olmuş, hoşnutsuzlukla şaşırmış",
+            "example": {
+              "quote": "They were shocked to discover that their son was taking drugs.",
+              "translation": "Oğullarının uyuşturucu kullandığını öğrenince şok oldular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "speechless",
+            "translation": "dili tutulmuş, konuşamayan",
+            "example": {
+              "quote": "Your story left me speechless.",
+              "translation": "Hikâyen beni dilsiz bıraktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dazed",
+            "translation": "sersemlemiş, ne olduğunu anlamamış",
+            "example": {
+              "quote": "He had a dazed look on his face.",
+              "translation": "Yüzünde sersemlemiş bir ifade vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "yorgun",
+    "summary": "Türkçede 'yorgun' hafif bir yorgunluktan uykulu olmaya kadar her şeyi anlatır. İngilizcede ise yorgunluğun derecesine göre farklı kelimeler kullanılır. Aşağıdaki kelimeler hafif yorgunluk, bitkinlik ve uykulu olma diye gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif yorgun, halsiz",
+        "note": "Günlük konuşmada 'yorgunum' demenin en yaygın yolları. tired en genel olanıdır, weary biraz daha edebî ve uzun süren bir yorgunluğu anlatır. run-down, lethargic ve listless daha çok enerjisiz, halsiz olmayı anlatır.",
+        "words": [
+          {
+            "word": "tired",
+            "translation": "yorgun (en genel)",
+            "example": {
+              "quote": "I was really tired after the long trip.",
+              "translation": "Uzun yolculuktan sonra gerçekten yorgundum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "weary",
+            "translation": "yorgun, bitkin (biraz edebî)",
+            "example": {
+              "quote": "The miners were weary after a long shift.",
+              "translation": "Madenciler uzun bir vardiyanın ardından yorgundu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "run-down",
+            "translation": "halsiz, bitkin görünen",
+            "example": {
+              "quote": "You look run-down.",
+              "translation": "Halsiz görünüyorsun.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lethargic",
+            "translation": "uyuşuk, halsiz, enerjisiz",
+            "example": {
+              "quote": "The patient is weak and lethargic.",
+              "translation": "Hasta güçsüz ve halsiz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "listless",
+            "translation": "isteksiz, cansız",
+            "example": {
+              "quote": "The heat made everyone tired and listless.",
+              "translation": "Sıcak herkesi yorgun ve cansız yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok yorgun, bitkin",
+        "note": "Gücün tamamen tükendiği durumlar. exhausted, drained ve worn-out genel kullanımdır. pooped, bushed, knackered, zonked ve wiped out günlük konuşma argosudur, knackered özellikle İngiliz İngilizcesidir. burned-out uzun süreli iş yorgunluğu için kullanılır.",
+        "words": [
+          {
+            "word": "drained",
+            "translation": "tükenmiş, bitkin",
+            "example": {
+              "quote": "I feel totally drained.",
+              "translation": "Kendimi tamamen tükenmiş hissediyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "spent",
+            "translation": "gücü tükenmiş",
+            "example": {
+              "quote": "By the end of the race I was completely spent.",
+              "translation": "Yarışın sonunda tamamen gücüm tükenmişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "worn-out",
+            "translation": "bitik, yorgunluktan perişan",
+            "example": {
+              "quote": "I'm worn-out after that hike.",
+              "translation": "O yürüyüşten sonra bitkinim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dog-tired",
+            "translation": "bitkin, yorgunluktan ölmüş",
+            "example": {
+              "quote": "I was dog-tired and ready for bed.",
+              "translation": "Yorgunluktan ölüyordum ve yatmaya hazırdım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "overtired",
+            "translation": "aşırı yorgun",
+            "example": {
+              "quote": "I've been feeling overtired and stressed out.",
+              "translation": "Kendimi aşırı yorgun ve stresli hissediyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "washed-out",
+            "translation": "solmuş, takati kalmamış",
+            "example": {
+              "quote": "I felt washed-out after working all night.",
+              "translation": "Bütün gece çalıştıktan sonra takatim kalmamıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "burned-out",
+            "translation": "tükenmiş (uzun süreli yıpranma)",
+            "example": {
+              "quote": "I was burned out after 25 years as a corporate lawyer.",
+              "translation": "Şirket avukatı olarak geçen 25 yılın ardından tükenmiştim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pooped",
+            "translation": "bitmiş, çok yorgun (günlük dil)",
+            "example": {
+              "quote": "We were pooped after a long day of work.",
+              "translation": "Uzun bir iş gününün ardından çok yorgunduk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wiped out",
+            "translation": "canı çıkmış, yıkılmış (günlük dil)",
+            "example": {
+              "quote": "I am completely wiped out.",
+              "translation": "Tamamen yıkıldım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bushed",
+            "translation": "bitkin (günlük dil)",
+            "example": {
+              "quote": "That hike wore me out. I'm bushed.",
+              "translation": "O yürüyüş beni bitirdi. Çok yorgunum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "knackered",
+            "translation": "canı çıkmış (İngiliz argosu)",
+            "example": {
+              "quote": "She was too knackered to join them for dinner.",
+              "translation": "Onlarla akşam yemeğine katılamayacak kadar yorgundu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "zonked",
+            "translation": "bitik, bayılacak halde (argo)",
+            "example": {
+              "quote": "Chances are that we'll be too zonked from the trip to go out tonight.",
+              "translation": "Büyük ihtimalle yolculuktan o kadar bitik olacağız ki bu akşam dışarı çıkamayacağız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Uykulu",
+        "note": "Yorgunluktan çok uyku hâlini anlatır: göz kapakları düşer, uyumak istersin. sleepy ve drowsy en yaygınlarıdır. groggy ve dopey uykudan ya da ilaçtan sonraki sersemliği, somnolent ise daha resmî ve edebî bir uykulu hâli anlatır.",
+        "words": [
+          {
+            "word": "sleepy",
+            "translation": "uykulu",
+            "example": {
+              "quote": "She felt sleepy and went to bed.",
+              "translation": "Uykusu geldi ve yatmaya gitti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drowsy",
+            "translation": "uykulu, gözleri kapanan",
+            "example": {
+              "quote": "I started feeling drowsy and decided to take a nap.",
+              "translation": "Uykum gelmeye başladı ve biraz uyumaya karar verdim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dozy",
+            "translation": "uyuklayan, kafası uykulu",
+            "example": {
+              "quote": "I feel dozy.",
+              "translation": "Kafam uykulu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "groggy",
+            "translation": "sersem, uykudan sersemlemiş",
+            "example": {
+              "quote": "I'm still a little groggy from my nap.",
+              "translation": "Şekerlemeden hâlâ biraz sersemim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dopey",
+            "translation": "sersem, yorgunluktan yavaşlamış",
+            "example": {
+              "quote": "After being up all night I was pretty dopey at work.",
+              "translation": "Bütün gece uyanık kaldıktan sonra işte epey sersemdim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "somnolent",
+            "translation": "uyuşuk, uykulu (resmî)",
+            "example": {
+              "quote": "somnolent travelers",
+              "translation": "uykulu yolcular",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "can sıkıcı, rahatsız edici",
+    "summary": "Türkçede 'can sıkıcı' ya da 'rahatsız edici' demek, İngilizcede şeyin ne kadar sinir bozduğuna ve neden sıktığına göre değişir. Aşağıdaki kelimeler hafif rahatsızlıktan dayanılmaz olana kadar yoğunluğa göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif rahatsız edici, can sıkan",
+        "note": "Günlük hayattaki küçük sıkıntılar için. Yoğunluğu düşüktür: kızdırmaktan çok canı sıkar, uğraştırır. pesky konuşma dilindedir, irksome ve burdensome daha resmî ve yazılıdır.",
+        "words": [
+          {
+            "word": "irksome",
+            "translation": "can sıkıcı, bıktırıcı",
+            "example": {
+              "quote": "irksome rules",
+              "translation": "can sıkıcı kurallar",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bothersome",
+            "translation": "rahatsız edici, baş ağrıtan",
+            "example": {
+              "quote": "The injury isn't too bad. It's more bothersome than painful.",
+              "translation": "Yaralanma çok kötü değil. Acıtmaktan çok rahatsız edici.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pesky",
+            "translation": "baş belası, can sıkan (günlük dil)",
+            "example": {
+              "quote": "I've been trying to get rid of this pesky cold for weeks.",
+              "translation": "Haftalardır bu baş belası nezleden kurtulmaya çalışıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "troublesome",
+            "translation": "dertli, sorun çıkaran",
+            "example": {
+              "quote": "a troublesome infection",
+              "translation": "sorun çıkaran bir enfeksiyon",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trying",
+            "translation": "zorlayıcı, sabır isteyen",
+            "example": {
+              "quote": "They have been through some trying times together.",
+              "translation": "Birlikte bazı zorlu zamanlardan geçtiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "burdensome",
+            "translation": "yük olan, ağır gelen",
+            "example": {
+              "quote": "The responsibility has become burdensome.",
+              "translation": "Sorumluluk ağır bir yük haline geldi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sıkıcı, bıktırıcı",
+        "note": "Can sıkıntısı bir şeyin uzun, tekdüze ya da ilgi çekmez olmasından geliyorsa. İş, ders, konuşma gibi şeyler için kullanılır. boring ve dull günlük dilde en yaygın olanlardır.",
+        "words": [
+          {
+            "word": "tedious",
+            "translation": "sıkıcı, usandırıcı (uzun ve yorucu)",
+            "example": {
+              "quote": "The work is tedious, but it needs to get done.",
+              "translation": "İş sıkıcı ama yapılması gerekiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tiresome",
+            "translation": "bıktırıcı, yorucu",
+            "example": {
+              "quote": "All those stories about his childhood can become tiresome after a while.",
+              "translation": "Çocukluğuyla ilgili bütün o hikâyeler bir süre sonra bıktırıcı olabiliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wearisome",
+            "translation": "bezdirici, usandırıcı",
+            "example": {
+              "quote": "Her stories can get a little wearisome.",
+              "translation": "Hikâyeleri biraz bezdirici olabiliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "boring",
+            "translation": "sıkıcı (en yaygını)",
+            "example": {
+              "quote": "I find her books totally boring.",
+              "translation": "Onun kitaplarını tamamen sıkıcı buluyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "monotonous",
+            "translation": "tekdüze, monoton",
+            "example": {
+              "quote": "a monotonous task",
+              "translation": "tekdüze bir iş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dull",
+            "translation": "sıkıcı, ilgi çekmeyen",
+            "example": {
+              "quote": "a dull lecture/speaker",
+              "translation": "sıkıcı bir ders/konuşmacı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok sinir bozucu, dayanılmaz",
+        "note": "En güçlü grup. Öfke ya da tahammülsüzlük seviyesine varan rahatsızlık için. maddening ve galling daha çok kızdırır, insufferable, intolerable ve unbearable ise katlanılamayacak kadar kötü demektir.",
+        "words": [
+          {
+            "word": "maddening",
+            "translation": "çıldırtıcı, çok sinir bozucu",
+            "example": {
+              "quote": "He has a maddening habit of interrupting other people.",
+              "translation": "Başkalarının sözünü kesmek gibi çıldırtıcı bir alışkanlığı var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "galling",
+            "translation": "içerleten, ağrına giden",
+            "example": {
+              "quote": "Their refusal to meet with me was extremely galling.",
+              "translation": "Benimle görüşmeyi reddetmeleri son derece ağrıma gitti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frustrating",
+            "translation": "hayal kırıcı, can sıkıcı (engellenme hissi)",
+            "example": {
+              "quote": "All these delays have been very frustrating.",
+              "translation": "Bütün bu gecikmeler çok sinir bozucu oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obnoxious",
+            "translation": "iğrenç, çekilmez, rahatsız edici",
+            "example": {
+              "quote": "Some teenagers were being loud and obnoxious.",
+              "translation": "Bazı gençler gürültülü ve çekilmezdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "insufferable",
+            "translation": "çekilmez, katlanılmaz",
+            "example": {
+              "quote": "I can't take any more of her insufferable arrogance.",
+              "translation": "Onun çekilmez kibrine daha fazla katlanamıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "intolerable",
+            "translation": "tahammül edilemez",
+            "example": {
+              "quote": "The situation was totally intolerable to us.",
+              "translation": "Durum bizim için tamamen tahammül edilemezdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unbearable",
+            "translation": "dayanılmaz",
+            "example": {
+              "quote": "unbearable pain",
+              "translation": "dayanılmaz acı",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin yoğunluğuna göre yapıldı."
   }
 ]

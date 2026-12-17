@@ -8862,5 +8862,3240 @@
       }
     ],
     "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin yoğunluğuna göre yapıldı."
+  },
+  {
+    "tr": "kesmek",
+    "summary": "Türkçede tek kelime olan 'kesmek', İngilizcede neyin nasıl kesildiğine göre değişir: bıçakla yarmak, sebze doğramak, ahşap oymak ya da saçı ve çiti kırpmak. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Yarmak, kesik açmak (bıçakla, keskin aletle)",
+        "note": "Bir şeyi keskin bir aletle kesmek, yarmak ya da kesik açmak için. cut en genel ve tarafsızdır. slit uzun ince yarık, slash uzun ve hızlı savruluşla kesik, gash derin ve uzun yara, lacerate ise eti derin ve pürüzlü yırtan kesik demektir (mecazen de kullanılır). nick ve notch küçük çentikler içindir. sever bir şeyi keserek koparmak ya da bir bağı koparmak demektir.",
+        "words": [
+          {
+            "word": "cut",
+            "translation": "kesmek (en genel)",
+            "example": {
+              "quote": "Cut the paper along/on the dotted line (with a pair of scissors).",
+              "translation": "Kâğıdı noktalı çizgi boyunca (makasla) kes.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slit",
+            "translation": "uzunlamasına yarmak, yarık açmak",
+            "example": {
+              "quote": "I slit the bag open at the top.",
+              "translation": "Torbayı üstünden yarıp açtım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slash",
+            "translation": "uzun ve hızlı bir hamleyle kesmek, yarmak",
+            "example": {
+              "quote": "Someone slashed his car's tires.",
+              "translation": "Biri arabasının lastiklerini kesti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gash",
+            "translation": "derin ve uzun bir kesik açmak",
+            "example": {
+              "quote": "The knife slipped and gashed his finger.",
+              "translation": "Bıçak kaydı ve parmağında derin bir kesik açtı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lacerate",
+            "translation": "eti derin ve pürüzlü biçimde yırtmak, parçalamak",
+            "example": {
+              "quote": "The broken glass lacerated his feet.",
+              "translation": "Kırık cam ayaklarını yaraladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "nick",
+            "translation": "hafifçe kesmek, çentik açmak",
+            "example": {
+              "quote": "He nicked himself shaving.",
+              "translation": "Tıraş olurken kendini kesti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "notch",
+            "translation": "çentik açmak",
+            "example": {
+              "quote": "Notch the ends so that they fit together.",
+              "translation": "Uçlara çentik aç ki birbirine geçsin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cleave",
+            "translation": "(balta gibi ağır bir aletle) ikiye yarmak",
+            "example": {
+              "quote": "The ax easily cleaves the log.",
+              "translation": "Balta kütüğü kolayca ikiye yarar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sever",
+            "translation": "kesip koparmak, ayırmak",
+            "example": {
+              "quote": "His finger was severed in the accident.",
+              "translation": "Parmağı kazada koptu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Doğramak, dilimlemek (yiyecek, odun)",
+        "note": "Bir şeyi parçalara bölmek için. chop balta ya da bıçakla vurarak doğramak, slice ince dilimlemek, dice küçük küpler halinde doğramak, mince çok ince kıymak, shred ise ince uzun şeritler halinde doğramak ya da parçalamak demektir.",
+        "words": [
+          {
+            "word": "chop",
+            "translation": "doğramak, baltayla kesmek",
+            "example": {
+              "quote": "She's in the kitchen chopping vegetables.",
+              "translation": "Mutfakta sebze doğruyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slice",
+            "translation": "dilimlemek",
+            "example": {
+              "quote": "She sliced the lemon in half.",
+              "translation": "Limonu ortadan ikiye dilimledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dice",
+            "translation": "küp küp doğramak",
+            "example": {
+              "quote": "Dice the potatoes and add them to the soup.",
+              "translation": "Patatesleri küp küp doğrayıp çorbaya ekle.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mince",
+            "translation": "çok ince doğramak, kıymak",
+            "example": {
+              "quote": "She minced the onions.",
+              "translation": "Soğanları çok ince doğradı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shred",
+            "translation": "ince uzun şeritler halinde doğramak, parçalamak",
+            "example": {
+              "quote": "Shred the cabbage and add it to the salad.",
+              "translation": "Lahanayı ince ince doğrayıp salataya ekle.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hack",
+            "translation": "kaba ve hırçın darbelerle doğramak",
+            "example": {
+              "quote": "He hacked the tree down with an ax.",
+              "translation": "Ağacı baltayla kesip devirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Oymak, yontmak (ahşap, taş)",
+        "note": "Bir malzemeyi keserek şekillendirmek için. carve ahşap, taş ya da buzdan oyup şekil vermek, hew baltayla kaba yontmak, whittle küçük bıçakla ahşabı yontmak, chisel keskiyle işlemek, engrave sert bir yüzeye yazı ya da desen kazımak, sculpt heykel yapmak, incise yüzeye çizerek desen işlemek demektir.",
+        "words": [
+          {
+            "word": "carve",
+            "translation": "oymak, yontarak yapmak",
+            "example": {
+              "quote": "He carved the sculpture out of marble.",
+              "translation": "Heykeli mermerden oydu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hew",
+            "translation": "baltayla yontmak, kaba biçimde yontmak",
+            "example": {
+              "quote": "They hewed logs to build a cabin.",
+              "translation": "Kulübe yapmak için kütükleri yonttular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "whittle",
+            "translation": "(küçük bıçakla) yontmak",
+            "example": {
+              "quote": "He was sitting on the porch, whittling a stick.",
+              "translation": "Verandada oturmuş bir sopayı yontuyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chisel",
+            "translation": "keskiyle oymak, işlemek",
+            "example": {
+              "quote": "She chiseled the stone/wood/marble.",
+              "translation": "Taşı/ahşabı/mermeri keskiyle işledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "engrave",
+            "translation": "kazımak, kazıyarak işlemek",
+            "example": {
+              "quote": "They will engrave your initials on the ring for free.",
+              "translation": "Yüzüğe baş harflerini ücretsiz kazıyacaklar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sculpt",
+            "translation": "heykel yapmak, yontarak biçim vermek",
+            "example": {
+              "quote": "The figures were sculpted from wood.",
+              "translation": "Figürler ahşaptan yontulmuştu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "incise",
+            "translation": "yüzeyi çizerek desen işlemek",
+            "example": {
+              "quote": "The design is incised into the clay.",
+              "translation": "Desen kile çizilerek işlenmiş.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kırpmak, budamak, kısaltmak",
+        "note": "Bir şeyin fazlalığını ya da ucunu keserek düzeltmek için. trim düzeltmek, kenarını almak, snip makasla küçük kesikler atmak, crop kısa kırpmak (fotoğraf, saç), prune ağaç ve çalıyı budamak, lop dal ya da bir parçayı kesip atmak, pare meyve kabuğunu soymak ya da harcamayı kısmak, shear koyun yününü kırkmak, mow çimen biçmek demektir.",
+        "words": [
+          {
+            "word": "trim",
+            "translation": "kırpmak, kenarını düzeltmek",
+            "example": {
+              "quote": "He trimmed his mustache.",
+              "translation": "Bıyığını kırptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "snip",
+            "translation": "makasla küçük küçük kesmek",
+            "example": {
+              "quote": "She snipped at the hanging strings.",
+              "translation": "Sarkan iplikleri makasla kesti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "crop",
+            "translation": "(saçı, fotoğrafı) kırpmak",
+            "example": {
+              "quote": "We had to crop the image to fit it into the frame.",
+              "translation": "Görüntüyü çerçeveye sığdırmak için kırpmak zorunda kaldık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "prune",
+            "translation": "budamak",
+            "example": {
+              "quote": "She carefully pruned the hedge.",
+              "translation": "Çiti dikkatle budadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lop",
+            "translation": "(dal gibi bir parçayı) kesip atmak",
+            "example": {
+              "quote": "He accidentally lopped off one of his fingers.",
+              "translation": "Yanlışlıkla bir parmağını kesip koparttı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "pare",
+            "translation": "kabuğunu soymak, kenarlarını kesmek",
+            "example": {
+              "quote": "Pare away any brown spots on the avocado.",
+              "translation": "Avokadonun kahverengi lekelerini kesip at.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shear",
+            "translation": "(koyunun yününü) kırkmak",
+            "example": {
+              "quote": "The farmers sheared the sheep.",
+              "translation": "Çiftçiler koyunları kırktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mow",
+            "translation": "(çimeni) biçmek",
+            "example": {
+              "quote": "mow the lawn",
+              "translation": "çimleri biçmek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "çabalamak, uğraşmak",
+    "summary": "Türkçede 'çabalamak, uğraşmak' hem bir şeyi denemeyi, hem zorlukla boğuşmayı, hem de yorucu bir işte didinmeyi anlatır. İngilizcede bunlar için ayrı kelimeler var. Aşağıdaki kelimeler anlatılan çabanın türüne göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Çabalamak, denemek (fiil)",
+        "note": "Bir şeyi yapmaya ya da başarmaya çalışmayı anlatır. try ve attempt günlük ve nötr, strive ve strain daha yoğun bir çabayı, persevere ve persist ise zorluğa rağmen vazgeçmemeyi vurgular.",
+        "words": [
+          {
+            "word": "try",
+            "translation": "denemek, çalışmak",
+            "example": {
+              "quote": "I tried, but I just couldn't do it.",
+              "translation": "Denedim ama bir türlü yapamadım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "attempt",
+            "translation": "girişmek, denemek (daha resmî)",
+            "example": {
+              "quote": "Do not attempt to repair the equipment without the proper tools.",
+              "translation": "Ekipmanı uygun aletler olmadan onarmaya kalkışmayın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "strive",
+            "translation": "çabalamak, gayret etmek",
+            "example": {
+              "quote": "We must all strive to do better.",
+              "translation": "Hepimiz daha iyisini yapmak için çabalamalıyız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "strain",
+            "translation": "zorlamak, var gücüyle çabalamak",
+            "example": {
+              "quote": "He strained to open the jar.",
+              "translation": "Kavanozu açmak için zorlandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "undertake",
+            "translation": "üstlenmek, girişmek",
+            "example": {
+              "quote": "The researchers undertook a series of studies.",
+              "translation": "Araştırmacılar bir dizi çalışmaya girişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "persevere",
+            "translation": "azimle sürdürmek, pes etmemek",
+            "example": {
+              "quote": "She persevered in her studies and graduated near the top of her class.",
+              "translation": "Derslerinde azimle devam etti ve sınıfın en üst sıralarında mezun oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "persist",
+            "translation": "ısrar etmek, sürdürmek",
+            "example": {
+              "quote": "The reporter persisted with his questioning.",
+              "translation": "Muhabir sorularında ısrar etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Zorlukla mücadele etmek",
+        "note": "Bir engele, soruna ya da rakibe karşı uğraşmayı anlatır. struggle ve battle zorlu bir çabayı, grapple ve wrestle özellikle zor bir sorunla boğuşmayı, fight ise bir amaç uğruna savaşmayı vurgular.",
+        "words": [
+          {
+            "word": "struggle",
+            "translation": "çabalamak, boğuşmak",
+            "example": {
+              "quote": "She's struggling to survive.",
+              "translation": "Hayatta kalmak için çabalıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "battle",
+            "translation": "mücadele etmek, uğraşmak",
+            "example": {
+              "quote": "They battled to keep their son out of jail.",
+              "translation": "Oğullarını hapisten uzak tutmak için mücadele ettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fight",
+            "translation": "savaşmak, mücadele etmek",
+            "example": {
+              "quote": "We were fighting to protect our jobs.",
+              "translation": "İşlerimizi korumak için mücadele ediyorduk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grapple",
+            "translation": "(bir sorunla) boğuşmak",
+            "example": {
+              "quote": "Every parent has to grapple with a variety of serious issues.",
+              "translation": "Her ebeveyn çeşitli ciddi sorunlarla boğuşmak zorundadır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wrestle",
+            "translation": "(bir sorunla) güreşmek, boğuşmak",
+            "example": {
+              "quote": "We wrestled with the issue/problem of how to cut costs without laying off workers.",
+              "translation": "İşçi çıkarmadan maliyetleri nasıl düşüreceğimiz sorunuyla boğuştuk.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çok çalışmak, emek vermek (fiil)",
+        "note": "Yorucu ve uzun süren bir işte çok çalışmayı anlatır. labor ve toil genel ve biraz edebî, slave ve sweat 'kan ter içinde çalışmak' havasında, slog ve plod sıkıcı bir işi inatla sürdürmeyi, hustle ise hızlı ve enerjik çalışmayı anlatır.",
+        "words": [
+          {
+            "word": "labor",
+            "translation": "emek vermek, çalışmak (ABD yazımı)",
+            "example": {
+              "quote": "He labored for several years as a miner.",
+              "translation": "Madenci olarak birkaç yıl çalıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "toil",
+            "translation": "didinmek, çok çalışmak",
+            "example": {
+              "quote": "He's been toiling (away) in his workshop.",
+              "translation": "Atölyesinde durmadan çalışıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slave",
+            "translation": "köle gibi çalışmak",
+            "example": {
+              "quote": "She's been slaving away at her homework.",
+              "translation": "Ödevinin başında köle gibi çalışıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sweat",
+            "translation": "ter dökmek, (bir şeyin başında) uğraşmak",
+            "example": {
+              "quote": "She was sweating over her law books all afternoon.",
+              "translation": "Bütün öğleden sonra hukuk kitaplarının başında ter döktü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slog",
+            "translation": "(sıkıcı bir işte) didinmek",
+            "example": {
+              "quote": "He slogged away at the paperwork all day.",
+              "translation": "Bütün gün evrak işlerinde didindi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "plod",
+            "translation": "(işi) ağır ağır ama sebatla yürütmek",
+            "example": {
+              "quote": "He plodded through his work.",
+              "translation": "İşini ağır ağır ama sebatla sürdürdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hustle",
+            "translation": "hızlı ve gayretle çalışmak",
+            "example": {
+              "quote": "He's not the most talented player on the team, but he always hustles.",
+              "translation": "Takımın en yetenekli oyuncusu değil ama her zaman var gücüyle koşturur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Zahmetli, yorucu (sıfat)",
+        "note": "Çaba ve emek isteyen işleri, görevleri anlatır. strenuous ve demanding çok enerji gerektirir, arduous ve laborious uzun ve zahmetlidir, grueling ve backbreaking bitkin düşürecek kadar ağırdır.",
+        "words": [
+          {
+            "word": "strenuous",
+            "translation": "yorucu, gayret isteyen",
+            "example": {
+              "quote": "Avoid all strenuous exercise until the sprain heals.",
+              "translation": "Burkulma iyileşene kadar yorucu egzersizlerden kaçının.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "arduous",
+            "translation": "çok zahmetli, çetin",
+            "example": {
+              "quote": "He went through a long and arduous training program.",
+              "translation": "Uzun ve çetin bir eğitim programından geçti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "laborious",
+            "translation": "zahmetli, emek isteyen",
+            "example": {
+              "quote": "Removing mildew stains is a laborious task.",
+              "translation": "Küf lekelerini çıkarmak zahmetli bir iştir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grueling",
+            "translation": "bitkin düşüren, çok yorucu",
+            "example": {
+              "quote": "a grueling race",
+              "translation": "çok yorucu bir yarış",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "backbreaking",
+            "translation": "belini kıran, çok ağır (fiziksel)",
+            "example": {
+              "quote": "backbreaking work",
+              "translation": "belini kıran ağır iş",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "demanding",
+            "translation": "çok emek isteyen, zorlu",
+            "example": {
+              "quote": "She had a demanding schedule with little free time.",
+              "translation": "Boş zamanı çok az olan yoğun bir programı vardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "tough",
+            "translation": "zor, çetin",
+            "example": {
+              "quote": "She had a tough time in college.",
+              "translation": "Üniversitede zor zamanlar geçirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Çaba, emek (isim)",
+        "note": "Harcanan çabayı ya da çetin işi isim olarak anlatır. effort ve exertion en genel olanlardır, endeavor ciddi bir girişimi, grind sıkıcı ve yorucu işi, drudge ise bu tür işi yapan kişiyi anlatır.",
+        "words": [
+          {
+            "word": "effort",
+            "translation": "çaba, emek",
+            "example": {
+              "quote": "He put a lot of effort into finishing the project on time.",
+              "translation": "Projeyi zamanında bitirmek için çok çaba harcadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exertion",
+            "translation": "güç harcama, yorucu çaba",
+            "example": {
+              "quote": "He was panting from the exertion of climbing the stairs.",
+              "translation": "Merdiven çıkmanın yorgunluğundan nefes nefese kalmıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "endeavor",
+            "translation": "girişim, çaba (ABD yazımı)",
+            "example": {
+              "quote": "She is involved in several artistic endeavors.",
+              "translation": "Birkaç sanatsal girişimin içinde yer alıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "grind",
+            "translation": "bitmeyen yorucu iş, angarya",
+            "example": {
+              "quote": "I need a break from the daily grind.",
+              "translation": "Günlük angaryadan bir mola vermem lazım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drudge",
+            "translation": "angarya işi yapan kişi",
+            "example": {
+              "quote": "She was tired of working as an office drudge.",
+              "translation": "Büro angaryacısı olarak çalışmaktan yorulmuştu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı. Webster'da ayrı girişi olmayan endeavour, labour ve zealously dahil edilmedi."
+  },
+  {
+    "tr": "pes etmek, teslim olmak",
+    "summary": "Türkçede 'pes etmek' ya da 'teslim olmak' demek, durumun nasıl olduğuna göre İngilizcede farklı kelimelerle söylenir: baskı karşısında geri adım atmak, savaşta ya da rekabette yenilgiyi kabul etmek, karşı koyamayıp razı olmak ve bir şeyden vazgeçmek. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Israra ve baskıya boyun eğmek, geri adım atmak",
+        "note": "Tartışma ya da direnme sürerken karşı tarafın isteğine razı olmayı anlatır. give in ve cave in günlük dilde en yaygınları; knuckle under ve buckle baskı altında ezilmeyi vurgular; relent ise sert duruşunu yumuşatmaktır.",
+        "words": [
+          {
+            "word": "give in",
+            "translation": "pes etmek, boyun eğmek (en yaygın)",
+            "example": {
+              "quote": "He refused to give in to their demands.",
+              "translation": "Onların taleplerine boyun eğmeyi reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cave in",
+            "translation": "pes edip razı olmak (konuşma dili)",
+            "example": {
+              "quote": "We kept asking her to come and she finally caved in.",
+              "translation": "Gelmesi için ısrar edip durduk ve sonunda pes edip kabul etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "buckle",
+            "translation": "baskı altında yıkılmak, pes etmek",
+            "example": {
+              "quote": "He finally buckled under the pressure/strain of his job.",
+              "translation": "İşinin baskısı/yükü altında sonunda yıkıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "knuckle under",
+            "translation": "boyun eğmek, diz çökmek (konuşma dili)",
+            "example": {
+              "quote": "He finally knuckled under to the pressure.",
+              "translation": "Sonunda baskıya boyun eğdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "back down",
+            "translation": "iddiasından ya da tutumundan vazgeçmek, geri adım atmak",
+            "example": {
+              "quote": "The strike is expected to continue because neither side is willing to back down.",
+              "translation": "Hiçbir taraf geri adım atmak istemediği için grevin sürmesi bekleniyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relent",
+            "translation": "yumuşayıp razı olmak, sonunda kabul etmek",
+            "example": {
+              "quote": "They had refused to pay and relented only after being threatened with a lawsuit.",
+              "translation": "Ödemeyi reddetmişlerdi ve ancak dava açılacağı söylenince yumuşayıp kabul ettiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Teslim olmak, yenilgiyi kabul etmek",
+        "note": "Savaş, seçim ya da rekabet gibi durumlarda kaybettiğini kabul edip karşı tarafa teslim olmayı anlatır. surrender ve capitulate daha resmî ve güçlüdür; concede kaybı ya da haklılığı kabul etmektir; cede ve relinquish ise elindeki yeri ya da gücü bırakmaktır.",
+        "words": [
+          {
+            "word": "surrender",
+            "translation": "teslim olmak",
+            "example": {
+              "quote": "The gunman surrendered and was taken into custody.",
+              "translation": "Silahlı saldırgan teslim oldu ve gözaltına alındı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "capitulate",
+            "translation": "teslim olmak, boyun eğmek (resmî)",
+            "example": {
+              "quote": "The country still refuses to capitulate despite its weakening army and dwindling resources.",
+              "translation": "Ülke, zayıflayan ordusuna ve tükenen kaynaklarına rağmen hâlâ teslim olmayı reddediyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "concede",
+            "translation": "yenilgiyi kabul etmek",
+            "example": {
+              "quote": "Although it seems clear that he has lost the election, he still refuses to concede.",
+              "translation": "Seçimi kaybettiği açık görünse de hâlâ yenilgiyi kabul etmiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cede",
+            "translation": "(toprak ya da yetkiyi) devretmek, bırakmak",
+            "example": {
+              "quote": "Russia ceded Alaska to the U.S. in 1867.",
+              "translation": "Rusya, Alaska'yı 1867'de ABD'ye devretti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relinquish",
+            "translation": "(güç, kontrol, hak) bırakmak, vazgeçmek",
+            "example": {
+              "quote": "She was forced to relinquish control of the project.",
+              "translation": "Projenin kontrolünü bırakmak zorunda kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Karşı koyamayıp razı olmak",
+        "note": "Direnmeyi bırakıp bir isteğe, ayartıya ya da güce boyun eğmeyi anlatır. succumb ve yield daha çok ayartı ve baskı karşısında kullanılır; submit, acquiesce ve comply ise söyleneni kabullenmektir.",
+        "words": [
+          {
+            "word": "succumb",
+            "translation": "dayanamayıp yenik düşmek, boyun eğmek",
+            "example": {
+              "quote": "Try not to succumb to the pressure.",
+              "translation": "Baskıya yenik düşmemeye çalış.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "yield",
+            "translation": "boyun eğmek, direnmeyi bırakmak",
+            "example": {
+              "quote": "I finally yielded to temptation and had some cake.",
+              "translation": "Sonunda ayartıya dayanamayıp biraz pasta yedim.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "submit",
+            "translation": "boyun eğmek, teslim olmak",
+            "example": {
+              "quote": "He refused to submit to their demands.",
+              "translation": "Onların taleplerine boyun eğmeyi reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "acquiesce",
+            "translation": "itiraz etmeden razı olmak",
+            "example": {
+              "quote": "She acquiesced to her husband's plans.",
+              "translation": "Kocasının planlarına itiraz etmeden razı oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "comply",
+            "translation": "söyleneni yapmak, uymak",
+            "example": {
+              "quote": "I asked the waitress to refill my coffee cup and she happily complied.",
+              "translation": "Garsondan kahve fincanımı doldurmasını istedim ve o da memnuniyetle dediğimi yaptı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Vazgeçmek, bırakmak",
+        "note": "Bir şeyi denemeyi ya da yapmayı bırakmayı anlatır. give up ve quit günlük dilde 'pes ettim' demenin en doğal yoludur; resign resmî bir görevden ayrılmaktır; desist, abandon ve waive daha resmî ya da özel kullanımlardır.",
+        "words": [
+          {
+            "word": "give up",
+            "translation": "pes etmek, vazgeçmek",
+            "example": {
+              "quote": "He vowed that he would never give up.",
+              "translation": "Asla pes etmeyeceğine yemin etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "quit",
+            "translation": "bırakmak, pes etmek",
+            "example": {
+              "quote": "She hates her job and she's thinking about quitting.",
+              "translation": "İşinden nefret ediyor ve bırakmayı düşünüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "resign",
+            "translation": "istifa etmek",
+            "example": {
+              "quote": "The newspaper's editor resigned after the scandal.",
+              "translation": "Gazetenin editörü skandalın ardından istifa etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "desist",
+            "translation": "(bir davranıştan) vazgeçmek, durmak (resmî)",
+            "example": {
+              "quote": "Despite orders from the police, the protesters would not desist.",
+              "translation": "Polisin emirlerine rağmen göstericiler vazgeçmedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abandon",
+            "translation": "terk etmek, bırakıp gitmek",
+            "example": {
+              "quote": "The officer refused to abandon his post.",
+              "translation": "Subay görev yerini terk etmeyi reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "waive",
+            "translation": "(bir hakkından) feragat etmek",
+            "example": {
+              "quote": "She waived her right to a lawyer.",
+              "translation": "Avukat hakkından feragat etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "durmak, durdurmak, vazgeçmek",
+    "summary": "Türkçede 'durmak, durdurmak, vazgeçmek' İngilizcede neyin nasıl durduğuna göre değişir: bir işi tamamen bırakmak, geçici ara vermek, bir süreci bitirmek ya da bir şeyden vazgeçmek farklı kelimelerle söylenir. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Durmak, bırakmak (genel)",
+        "note": "En yaygın grup. stop her bağlamda kullanılır; quit alışkanlık, iş ya da okul bırakmaya gider; cease, desist ve discontinue daha resmî ve yazılı dildir; halt ise bir şeyi aniden durdurmak ya da durmak için kullanılır.",
+        "words": [
+          {
+            "word": "stop",
+            "translation": "durmak",
+            "example": {
+              "quote": "The bus stopped at the corner.",
+              "translation": "Otobüs köşede durdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "quit",
+            "translation": "bırakmak, ayrılmak",
+            "example": {
+              "quote": "He quit teaching after five years.",
+              "translation": "Beş yıl sonra öğretmenliği bıraktı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cease",
+            "translation": "sona ermek, durmak (resmî)",
+            "example": {
+              "quote": "The fighting along the border has temporarily ceased.",
+              "translation": "Sınırdaki çatışmalar geçici olarak durdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "halt",
+            "translation": "durdurmak, durmak",
+            "example": {
+              "quote": "The project had to be halted due to lack of funds.",
+              "translation": "Proje para yetersizliği yüzünden durdurulmak zorunda kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discontinue",
+            "translation": "kesmek, sonlandırmak (resmî)",
+            "example": {
+              "quote": "She chose to discontinue her studies.",
+              "translation": "Öğrenimini bırakmayı seçti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Geçici olarak durmak, ara vermek",
+        "note": "Bir şeyin sonradan devam etmek üzere kısa ya da belirli bir süre durması. pause kısa mola, suspend resmî askıya alma, interrupt biri ya da bir şey yüzünden bölünme, stall bir sorun yüzünden aniden durma, freeze ise ücret ya da fiyat gibi şeyleri dondurma için kullanılır.",
+        "words": [
+          {
+            "word": "pause",
+            "translation": "ara vermek, duraklamak",
+            "example": {
+              "quote": "She paused for a few seconds before crossing the street.",
+              "translation": "Karşıdan karşıya geçmeden önce birkaç saniye duraksadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suspend",
+            "translation": "askıya almak",
+            "example": {
+              "quote": "The city suspended bus service during the storm.",
+              "translation": "Şehir fırtına sırasında otobüs seferlerini askıya aldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "interrupt",
+            "translation": "kesmek, bölmek",
+            "example": {
+              "quote": "His dinner was interrupted by a phone call.",
+              "translation": "Yemeği bir telefonla yarıda kesildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stall",
+            "translation": "aniden durmak (motor)",
+            "example": {
+              "quote": "The engine suddenly stalled.",
+              "translation": "Motor birden durdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "freeze",
+            "translation": "dondurmak (fiyat, ücret)",
+            "example": {
+              "quote": "a six-month wage freeze = a six-month freeze on wages",
+              "translation": "altı aylık ücret dondurma",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Bitirmek, sona erdirmek",
+        "note": "Bir işin ya da sürecin tamamlanması veya bilerek sona erdirilmesi. end ve finish günlük dildedir; conclude toplantı ve konuşmalar için resmîdir; terminate sözleşme ve programlar için kullanılır; scrap plan ya da fikri çöpe atıp iptal etmek demektir.",
+        "words": [
+          {
+            "word": "end",
+            "translation": "bitmek, bitirmek",
+            "example": {
+              "quote": "The meeting ended [=concluded] at noon.",
+              "translation": "Toplantı öğlen bitti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "finish",
+            "translation": "bitirmek",
+            "example": {
+              "quote": "He hasn't finished his work yet.",
+              "translation": "İşini henüz bitirmedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "conclude",
+            "translation": "sonuçlandırmak, bitirmek",
+            "example": {
+              "quote": "The meeting concluded at noon.",
+              "translation": "Toplantı öğlen sona erdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "terminate",
+            "translation": "sona erdirmek, feshetmek",
+            "example": {
+              "quote": "They terminated their agreement.",
+              "translation": "Anlaşmalarını sona erdirdiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scrap",
+            "translation": "iptal etmek, vazgeçmek",
+            "example": {
+              "quote": "The company had to scrap plans for the new building.",
+              "translation": "Şirket yeni bina planlarından vazgeçmek zorunda kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Vazgeçmek, kendini tutmak, terk etmek",
+        "note": "Bir şeyi yapmaktan kendi isteğiyle vazgeçmek. refrain ve abstain 'kendini tutmak, kaçınmak' (çoğunlukla from ile); desist 'yapmaya son vermek'; forgo, renounce ve relinquish resmî olarak bir şeyden ya da hakkından vazgeçmek; abandon ise bırakıp gitmek, terk etmek anlamındadır.",
+        "words": [
+          {
+            "word": "refrain",
+            "translation": "kendini tutmak, kaçınmak",
+            "example": {
+              "quote": "Please refrain from smoking.",
+              "translation": "Lütfen sigara içmekten kaçının.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abstain",
+            "translation": "uzak durmak, çekimser kalmak",
+            "example": {
+              "quote": "abstain from (drinking) alcohol",
+              "translation": "alkolden uzak durmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "desist",
+            "translation": "vazgeçmek, son vermek",
+            "example": {
+              "quote": "They were ordered to desist from using the symbol as a logo.",
+              "translation": "Sembolü logo olarak kullanmaktan vazgeçmeleri emredildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forgo",
+            "translation": "feragat etmek, vazgeçmek",
+            "example": {
+              "quote": "forgo an opportunity",
+              "translation": "bir fırsattan vazgeçmek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "renounce",
+            "translation": "resmen vazgeçmek, reddetmek",
+            "example": {
+              "quote": "She renounced her inheritance.",
+              "translation": "Mirasından vazgeçti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relinquish",
+            "translation": "bırakmak, devretmek",
+            "example": {
+              "quote": "She was forced to relinquish control of the project.",
+              "translation": "Projenin kontrolünü bırakmak zorunda kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abandon",
+            "translation": "terk etmek, bırakıp gitmek",
+            "example": {
+              "quote": "They abandoned the car on a back road.",
+              "translation": "Arabayı ıssız bir yola bırakıp gittiler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı. Webster'da ayrı madde olmayan 'knock off', 'give up', 'leave off' gibi deyimsel fiiller alınmadı."
+  },
+  {
+    "tr": "önlemek, engellemek",
+    "summary": "Türkçede 'önlemek, engellemek' tek bir fikir gibi görünür, ama İngilizcede neyin nasıl durdurulduğuna göre farklı kelimeler seçilir: kötü bir şeyin olmasını önlemek, birinin planını bozmak, ilerlemeyi yavaşlatmak, bir şeyi durdurmak, yasaklamak ya da kendin bir şeyden kaçınmak. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Olmasını önlemek (kötü şeyin gerçekleşmesini engellemek)",
+        "note": "En genel grup. prevent her bağlamda kullanılır; avert ve forestall daha resmî olup savaş, kaza gibi büyük tehlikeler için geçer; preclude 'imkânsız kılmak', deter ve discourage ise caydırarak engellemek anlamındadır.",
+        "words": [
+          {
+            "word": "prevent",
+            "translation": "önlemek, engellemek (en genel)",
+            "example": {
+              "quote": "Seatbelts in cars often prevent serious injuries.",
+              "translation": "Arabalardaki emniyet kemerleri ciddi yaralanmaları sıklıkla önler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "avert",
+            "translation": "(kötü bir şeyi) önlemek, savuşturmak",
+            "example": {
+              "quote": "The diplomatic talks narrowly averted a war.",
+              "translation": "Diplomatik görüşmeler bir savaşı son anda önledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forestall",
+            "translation": "önceden davranıp önlemek, önünü kesmek",
+            "example": {
+              "quote": "His comments were meant to forestall criticism of his proposal.",
+              "translation": "Yorumları, önerisine yönelik eleştirilerin önünü kesmek içindi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "preclude",
+            "translation": "imkânsız kılmak, olanak bırakmamak (resmî)",
+            "example": {
+              "quote": "Bad weather precluded any further attempts to reach the summit.",
+              "translation": "Kötü hava zirveye ulaşmak için yeni denemelerin yapılmasını imkânsız kıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deter",
+            "translation": "caydırmak, vazgeçirmek",
+            "example": {
+              "quote": "Painting the metal will deter rust.",
+              "translation": "Metali boyamak paslanmayı önler.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "discourage",
+            "translation": "cesaretini kırarak engellemek, azaltmak",
+            "example": {
+              "quote": "The area's dry climate discourages agriculture.",
+              "translation": "Bölgenin kuru iklimi tarımı zorlaştırıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Planı, çabayı bozmak (başarısız kılmak)",
+        "note": "Birinin planını, hedefini ya da girişimini boşa çıkarmak için kullanılır. thwart ve foil özellikle komplo, soygun gibi planlar için yaygındır; stifle ve suppress ise bir şeyi baskılayarak boğmak anlamındadır.",
+        "words": [
+          {
+            "word": "thwart",
+            "translation": "boşa çıkarmak, akamete uğratmak",
+            "example": {
+              "quote": "The army thwarted the attempt at a coup.",
+              "translation": "Ordu darbe girişimini boşa çıkardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foil",
+            "translation": "engellemek, bozguna uğratmak",
+            "example": {
+              "quote": "Police foiled an attempted robbery.",
+              "translation": "Polis bir soygun girişimini engelledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "frustrate",
+            "translation": "(planı, çabayı) boşa çıkarmak, sekteye uğratmak",
+            "example": {
+              "quote": "Bureaucratic delays have frustrated our efforts to resolve this problem.",
+              "translation": "Bürokratik gecikmeler bu sorunu çözme çabalarımızı sekteye uğrattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stifle",
+            "translation": "boğmak, köstekleyerek bastırmak",
+            "example": {
+              "quote": "Too many regulations stifle innovation.",
+              "translation": "Çok fazla düzenleme yenilikçiliği boğar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suppress",
+            "translation": "bastırmak, zorla sona erdirmek",
+            "example": {
+              "quote": "suppressing a rebellion",
+              "translation": "bir isyanı bastırmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yavaşlatmak, zorlaştırmak (ilerlemeyi engellemek)",
+        "note": "Bir şeyi tamamen durdurmadan ilerlemesini yavaşlatmak ya da zorlaştırmak için kullanılır. hinder, impede ve hamper en yaygınlarıdır; obstruct yola engel koymayı, inhibit ve retard ise genellikle bilimsel ya da resmî bağlamı anlatır.",
+        "words": [
+          {
+            "word": "hinder",
+            "translation": "engel olmak, geciktirmek",
+            "example": {
+              "quote": "The country's economic growth is being hindered by the sanctions.",
+              "translation": "Ülkenin ekonomik büyümesi yaptırımlar yüzünden engelleniyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "impede",
+            "translation": "aksatmak, ilerlemesini yavaşlatmak",
+            "example": {
+              "quote": "He claims that economic growth is being impeded by government regulations.",
+              "translation": "Ekonomik büyümenin hükûmet düzenlemeleri yüzünden aksatıldığını iddia ediyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hamper",
+            "translation": "köstek olmak, sekteye uğratmak",
+            "example": {
+              "quote": "The project was hampered by budget restraints.",
+              "translation": "Proje bütçe kısıtları yüzünden sekteye uğradı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obstruct",
+            "translation": "yolunu kesmek, engel çıkarmak",
+            "example": {
+              "quote": "Several issues have obstructed efforts to bring peace to the region.",
+              "translation": "Birkaç sorun bölgeye barış getirme çabalarına engel oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "inhibit",
+            "translation": "frenlemek, geri tutmak",
+            "example": {
+              "quote": "Strict laws are inhibiting economic growth.",
+              "translation": "Katı yasalar ekonomik büyümeyi frenliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "retard",
+            "translation": "geciktirmek, ilerlemesini yavaşlatmak",
+            "example": {
+              "quote": "The chemical will retard the spread of fire.",
+              "translation": "Kimyasal madde yangının yayılmasını yavaşlatacak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Durdurmak, önüne geçmek",
+        "note": "Devam eden bir şeyi durdurmak ya da sınırlamak için kullanılır. block yolu kapatmak, halt ve arrest bir süreci durdurmak, curb ve restrain ise kontrol altında tutmak anlamındadır.",
+        "words": [
+          {
+            "word": "block",
+            "translation": "(yolu) kapatmak, geçişi engellemek",
+            "example": {
+              "quote": "The entrance was blocked by a gate.",
+              "translation": "Girişi bir kapı kapatmıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "halt",
+            "translation": "durdurmak",
+            "example": {
+              "quote": "The project had to be halted due to lack of funds.",
+              "translation": "Proje para yetersizliği yüzünden durdurulmak zorunda kaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "arrest",
+            "translation": "(ilerlemeyi, kanamayı) durdurmak",
+            "example": {
+              "quote": "The medics were unable to arrest the bleeding.",
+              "translation": "Sağlık görevlileri kanamayı durduramadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "curb",
+            "translation": "dizginlemek, sınırlamak",
+            "example": {
+              "quote": "The legislation is intended to curb price and wage increases.",
+              "translation": "Yasanın amacı fiyat ve ücret artışlarını dizginlemek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "restrain",
+            "translation": "zapt etmek, kendini ya da birini tutmak",
+            "example": {
+              "quote": "He could not restrain the dog from attacking.",
+              "translation": "Köpeğin saldırmasını engelleyemedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Yasaklamak (izin vermeyerek engellemek)",
+        "note": "Kural, yasa ya da otorite yoluyla bir şeyin yapılmasını engellemek için kullanılır. forbid günlük dilde, prohibit ve outlaw resmî ya da yasal dilde yaygındır; veto bir öneriyi reddetmektir.",
+        "words": [
+          {
+            "word": "prohibit",
+            "translation": "yasaklamak (resmî)",
+            "example": {
+              "quote": "Flash photography is prohibited inside the museum.",
+              "translation": "Müzede flaşlı fotoğraf çekmek yasaktır.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forbid",
+            "translation": "yasaklamak, izin vermemek",
+            "example": {
+              "quote": "She was forbidden by her parents to marry him.",
+              "translation": "Ailesi onunla evlenmesini yasakladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ban",
+            "translation": "yasaklamak (resmî olarak)",
+            "example": {
+              "quote": "The city has banned smoking in all public buildings.",
+              "translation": "Şehir tüm kamu binalarında sigara içmeyi yasakladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "outlaw",
+            "translation": "yasa dışı ilan etmek",
+            "example": {
+              "quote": "That type of gun was outlawed last year.",
+              "translation": "O tür silah geçen yıl yasa dışı ilan edildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "veto",
+            "translation": "veto etmek, onay vermemek",
+            "example": {
+              "quote": "The President vetoed the bill.",
+              "translation": "Cumhurbaşkanı yasa tasarısını veto etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bar",
+            "translation": "(girişi, katılımı) yasaklamak, men etmek",
+            "example": {
+              "quote": "A federal court has barred the group from using the name.",
+              "translation": "Bir federal mahkeme grubun bu adı kullanmasını yasakladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kaçınmak (uzak durmak, sıyrılmak)",
+        "note": "Kendin bir şeyle karşılaşmamak ya da yüzleşmemek için kullanılır. avoid en genel olanıdır; shun ve eschew bilerek uzak durmayı, evade, dodge, sidestep ve circumvent ise bir sorudan, kuraldan ya da sorumluluktan kurnazca sıyrılmayı anlatır.",
+        "words": [
+          {
+            "word": "avoid",
+            "translation": "kaçınmak, uzak durmak",
+            "example": {
+              "quote": "She took a detour to avoid the heavy traffic.",
+              "translation": "Yoğun trafikten kaçınmak için dolambaçlı bir yol tuttu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "evade",
+            "translation": "kaçmak, atlatmak",
+            "example": {
+              "quote": "The criminals have so far managed to evade the police.",
+              "translation": "Suçlular şimdiye kadar polisten kaçmayı başardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dodge",
+            "translation": "savuşturmak, sıyrılmak",
+            "example": {
+              "quote": "She dodged the question by changing the subject.",
+              "translation": "Konuyu değiştirerek soruyu savuşturdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sidestep",
+            "translation": "(soruyu, sorunu) geçiştirmek, yan çizmek",
+            "example": {
+              "quote": "She sidestepped the reporter's question.",
+              "translation": "Muhabirin sorusunu geçiştirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shun",
+            "translation": "uzak durmak, dışlamak",
+            "example": {
+              "quote": "He shuns parties and social events.",
+              "translation": "Partilerden ve sosyal etkinliklerden uzak duruyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "eschew",
+            "translation": "(doğru bulmadığı için) uzak durmak, kaçınmak",
+            "example": {
+              "quote": "They now eschew the violence of their past.",
+              "translation": "Artık geçmişlerindeki şiddetten uzak duruyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "circumvent",
+            "translation": "(kuralı, engeli) dolanmak, aşmak",
+            "example": {
+              "quote": "He found a way to circumvent the law.",
+              "translation": "Yasayı dolanmanın bir yolunu buldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "uyarmak, ikaz etmek",
+    "summary": "Türkçede 'uyarmak' hem bir tehlikeyi haber vermek hem öğüt vermek hem de azarlamak anlamında kullanılır. İngilizcede bunlar ayrı kelimelerdir: warn ve caution tehlikeyi bildirir, advise ve urge öğüt verir, scold ve reprimand ise yanlış bir davranışı kınar. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Tehlike ve durum uyarısı",
+        "note": "Bir tehlikeyi, sorunu ya da gelişmeyi önceden haber vermek için. warn en genel ve güçlüdür; caution daha yumuşaktır. forewarn olmadan önce, notify ve apprise ise resmî bilgilendirme anlamındadır.",
+        "words": [
+          {
+            "word": "warn",
+            "translation": "uyarmak, ikaz etmek (en genel)",
+            "example": {
+              "quote": "She warned me that the stove was still hot.",
+              "translation": "Ocağın hâlâ sıcak olduğu konusunda beni uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "caution",
+            "translation": "dikkatli olmasını söylemek, uyarmak (daha yumuşak)",
+            "example": {
+              "quote": "She cautioned me not to decide too quickly.",
+              "translation": "Çok çabuk karar vermemem konusunda beni uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "alert",
+            "translation": "uyarı, alarm (isim olarak)",
+            "example": {
+              "quote": "Medical officials have put out an alert to hospitals to look out for the virus.",
+              "translation": "Sağlık yetkilileri hastanelere virüse karşı tetikte olmaları için bir uyarı yayımladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forewarn",
+            "translation": "önceden uyarmak",
+            "example": {
+              "quote": "They had been forewarned of the danger.",
+              "translation": "Tehlike konusunda önceden uyarılmışlardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "notify",
+            "translation": "resmen haber vermek, bildirmek",
+            "example": {
+              "quote": "She notified the police about the accident.",
+              "translation": "Kazayı polise bildirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "apprise",
+            "translation": "bilgilendirmek, haberdar etmek (resmî)",
+            "example": {
+              "quote": "Please apprise me of any changes in the situation.",
+              "translation": "Lütfen durumdaki herhangi bir değişiklikten beni haberdar edin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Öğüt, tavsiye ve hatırlatma",
+        "note": "Birini bir şeyi yapması ya da yapmaması için yönlendirmek. advise ve counsel tavsiye verir; urge ve exhort daha ısrarlı ve güçlüdür; remind ise unutulmaması için uyarır.",
+        "words": [
+          {
+            "word": "advise",
+            "translation": "tavsiye etmek, öğüt vermek",
+            "example": {
+              "quote": "My doctor advised me to lose some weight.",
+              "translation": "Doktorum kilo vermemi tavsiye etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "counsel",
+            "translation": "öğüt vermek, danışmanlık yapmak (resmî)",
+            "example": {
+              "quote": "She counseled him not to accept the offer.",
+              "translation": "Ona teklifi kabul etmemesini öğütledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "urge",
+            "translation": "ısrarla öğütlemek, çağrıda bulunmak",
+            "example": {
+              "quote": "I urge you to reconsider.",
+              "translation": "Yeniden düşünmenizi ısrarla tavsiye ediyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "exhort",
+            "translation": "kuvvetle teşvik etmek, çağırmak (resmî, vurgulu)",
+            "example": {
+              "quote": "She exhorted her listeners to support the proposition.",
+              "translation": "Dinleyicilerini öneriyi desteklemeye çağırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "remind",
+            "translation": "hatırlatmak",
+            "example": {
+              "quote": "I had to remind him that we were supposed to leave early.",
+              "translation": "Ona erken çıkmamız gerektiğini hatırlatmak zorunda kaldım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kınama ve azarlama",
+        "note": "Yapılan yanlış bir davranış için birini azarlamak. chide ve reprove hafif ve nazik; admonish ve rebuke daha ciddi; reprimand resmî ve cezai; scold, upbraid ve berate kızgın ve sert.",
+        "words": [
+          {
+            "word": "admonish",
+            "translation": "ikaz etmek, kınayarak uyarmak",
+            "example": {
+              "quote": "His mother admonished him for shouting.",
+              "translation": "Annesi bağırdığı için onu uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reprove",
+            "translation": "hafifçe azarlamak, kusurunu söylemek",
+            "example": {
+              "quote": "The teacher reproved the student for being late.",
+              "translation": "Öğretmen geç kaldığı için öğrenciyi uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chide",
+            "translation": "hafifçe azarlamak, serzenişte bulunmak",
+            "example": {
+              "quote": "She chided us for arriving late.",
+              "translation": "Geç geldiğimiz için bizi hafifçe azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "rebuke",
+            "translation": "azarlamak, sert uyarmak",
+            "example": {
+              "quote": "The boss rebuked us for talking too much.",
+              "translation": "Patron çok konuştuğumuz için bizi azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reprimand",
+            "translation": "resmen uyarmak, kınamak (disiplin)",
+            "example": {
+              "quote": "She was reprimanded for being late.",
+              "translation": "Geç kaldığı için kendisine resmî uyarı verildi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scold",
+            "translation": "azarlamak, paylamak",
+            "example": {
+              "quote": "He scolded the children for making a mess.",
+              "translation": "Ortalığı dağıttıkları için çocukları azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "upbraid",
+            "translation": "fırça atmak, sert azarlamak (edebî)",
+            "example": {
+              "quote": "She upbraided him for not offering to help his grandfather.",
+              "translation": "Büyükbabasına yardım etmeyi teklif etmediği için ona fırça attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "berate",
+            "translation": "bağırıp azarlamak, hırpalamak",
+            "example": {
+              "quote": "She berated her son for coming home late.",
+              "translation": "Eve geç geldiği için oğlunu azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "aldatmak, kandırmak",
+    "summary": "Türkçede 'aldatmak' ve 'kandırmak' hem hafif bir şaka ve oyun için hem para dolandırmak için hem de sevgilinin ya da ülkenin ihaneti için kullanılır. İngilizcede bunların her birinin ayrı bir kelimesi var. Aşağıda kelimeler fiiller, isimler ve ihanet olarak gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Fiiller (birini aldatmak, kandırmak)",
+        "note": "Birine yalan ya da oyunla yanlış bir şey inandırmak için kullanılan fiiller. deceive ve mislead genel ve resmîdir; trick, fool ve con günlük dilde kullanılır; dupe, hoodwink ve bamboozle 'enayi yerine koymak' tonundadır; swindle, defraud, scam ve cheat para ya da çıkar sağlamak için aldatmayı anlatır.",
+        "words": [
+          {
+            "word": "deceive",
+            "translation": "aldatmak, yanıltmak (en genel)",
+            "example": {
+              "quote": "Her parents punished her for trying to deceive them.",
+              "translation": "Ailesi onları kandırmaya çalıştığı için onu cezalandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mislead",
+            "translation": "yanlış yönlendirmek, yanıltmak",
+            "example": {
+              "quote": "We believe that her comments were deliberately meant to mislead the public.",
+              "translation": "Yorumlarının halkı kasten yanıltmak için yapıldığına inanıyoruz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trick",
+            "translation": "kandırmak, oyuna getirmek",
+            "example": {
+              "quote": "He tricked her by wearing a disguise.",
+              "translation": "Kılık değiştirerek onu kandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fool",
+            "translation": "kandırmak, ayakta uyutmak",
+            "example": {
+              "quote": "His disguise didn't fool anybody.",
+              "translation": "Kılık değiştirmesi kimseyi kandırmadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dupe",
+            "translation": "enayi yerine koyup kandırmak",
+            "example": {
+              "quote": "He was duped into buying a phony watch.",
+              "translation": "Sahte bir saat almaya kandırıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "delude",
+            "translation": "gerçek dışı bir şeye inandırmak, kendini kandırmak",
+            "example": {
+              "quote": "They deluded themselves into believing their team would win.",
+              "translation": "Takımlarının kazanacağına inanarak kendilerini kandırdılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hoodwink",
+            "translation": "göz boyayarak kandırmak",
+            "example": {
+              "quote": "Don't let yourself be hoodwinked into buying things you don't need.",
+              "translation": "İhtiyacın olmayan şeyleri almak için kandırılmana izin verme.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bamboozle",
+            "translation": "(günlük) dümen çevirip kandırmak",
+            "example": {
+              "quote": "The salesperson bamboozled us into getting a more expensive item than we had planned to buy.",
+              "translation": "Satıcı bizi, almayı planladığımızdan daha pahalı bir ürüne almaya kandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "con",
+            "translation": "dolandırmak, yalan söyleyerek kandırmak",
+            "example": {
+              "quote": "They are accused of conning retirees out of their savings.",
+              "translation": "Emeklileri birikimlerinden dolandırmakla suçlanıyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "swindle",
+            "translation": "dolandırmak (para ya da mal almak için)",
+            "example": {
+              "quote": "He swindled elderly women out of their savings.",
+              "translation": "Yaşlı kadınları birikimlerinden dolandırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "defraud",
+            "translation": "dolandırmak (resmî, hukuk dili)",
+            "example": {
+              "quote": "They conspired to defraud the government.",
+              "translation": "Devleti dolandırmak için komplo kurdular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scam",
+            "translation": "dolandırmak, kazıklamak",
+            "example": {
+              "quote": "The company scammed hundreds of people out of their life savings.",
+              "translation": "Şirket yüzlerce kişiyi hayat boyu biriktirdikleri paradan etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cheat",
+            "translation": "hile yapmak, kandırıp aldatmak",
+            "example": {
+              "quote": "The store cheats its customers through false advertising.",
+              "translation": "Mağaza yanıltıcı reklamla müşterilerini kandırıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "İsimler (aldatma, hile, dolandırıcılık)",
+        "note": "Aldatmanın kendisini ya da sonucunu anlatan isimler. deceit, deception ve duplicity genel olarak 'aldatma, ikiyüzlülük'; trickery 'hile, oyun'; hoax, fraud, scam ve sham ise sahte bir şeyle insanları kandırma ya da dolandırıcılık için kullanılır.",
+        "words": [
+          {
+            "word": "deceit",
+            "translation": "aldatma, hile (kötü niyetli davranış)",
+            "example": {
+              "quote": "He achieved his goals through lies and (a web of) deceit.",
+              "translation": "Hedeflerine yalanlar ve bir hile ağı sayesinde ulaştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deception",
+            "translation": "aldatma, aldatmaca",
+            "example": {
+              "quote": "She accuses the company of willful deception in its advertising.",
+              "translation": "Şirketi reklamlarında kasıtlı olarak aldatmakla suçluyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "duplicity",
+            "translation": "ikiyüzlülük, çifte oynama",
+            "example": {
+              "quote": "He exposed the spy's duplicity.",
+              "translation": "Casusun ikiyüzlülüğünü ortaya çıkardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "trickery",
+            "translation": "hile, dalavere",
+            "example": {
+              "quote": "He resorted to trickery to get what he wanted.",
+              "translation": "İstediğini elde etmek için hileye başvurdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hoax",
+            "translation": "oyun, sahte haber, yalan (halkı kandırma)",
+            "example": {
+              "quote": "The bomb threat is probably a hoax, but we should still evacuate the building.",
+              "translation": "Bomba tehdidi büyük olasılıkla bir yalan, ama yine de binayı boşaltmalıyız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fraud",
+            "translation": "dolandırıcılık; sahtekâr",
+            "example": {
+              "quote": "He was found guilty of bank fraud.",
+              "translation": "Banka dolandırıcılığından suçlu bulundu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "sham",
+            "translation": "göstermelik şey, sahte, yalan",
+            "example": {
+              "quote": "Their marriage was a sham.",
+              "translation": "Evlilikleri göstermelikti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "İhanet (güveni kırmak)",
+        "note": "Güvenen birine, ülkeye ya da sevgiliye sadakatsizlik etmek için kullanılır. betray ve double-cross fiil; treachery, perfidy ve treason isim (perfidy ve treason resmî ve edebî dildedir, treason vatana ihaneti anlatır); unfaithful ve infidelity eşe ya da sevgiliye ihaneti anlatır.",
+        "words": [
+          {
+            "word": "betray",
+            "translation": "ihanet etmek, sırtından bıçaklamak",
+            "example": {
+              "quote": "She is very loyal and would never betray a friend.",
+              "translation": "Çok sadıktır ve bir arkadaşına asla ihanet etmez.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "double-cross",
+            "translation": "(günlük) verdiği sözün tersini yapıp birine kazık atmak",
+            "example": {
+              "quote": "I thought I could trust her, but she double-crossed me.",
+              "translation": "Ona güvenebileceğimi sanıyordum ama bana kazık attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "treachery",
+            "translation": "ihanet, hainlik",
+            "example": {
+              "quote": "a tale of treachery and revenge",
+              "translation": "ihanet ve intikam hikâyesi",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "perfidy",
+            "translation": "hainlik, vefasızlık (resmî)",
+            "example": {
+              "quote": "They are guilty of perfidy.",
+              "translation": "Hainlikten suçlular.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "treason",
+            "translation": "vatana ihanet",
+            "example": {
+              "quote": "He is guilty of treason.",
+              "translation": "Vatana ihanetten suçludur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "unfaithful",
+            "translation": "(eşine) sadakatsiz, aldatan",
+            "example": {
+              "quote": "She has been unfaithful to him over the years.",
+              "translation": "Yıllar boyunca onu aldattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "infidelity",
+            "translation": "(eşi ya da sevgilisini) aldatma, sadakatsizlik",
+            "example": {
+              "quote": "She was convinced that her husband was guilty of infidelity.",
+              "translation": "Kocasının onu aldattığından emindi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "kınamak, eleştirmek, azarlamak",
+    "summary": "Türkçede 'kınamak, eleştirmek, azarlamak' birbirine yakın ama şiddeti ve kime yöneldiği farklı fiillerdir. İngilizcede bunların karşılığı kelimeye göre değişir: hafif bir eleştiri, bir olayı resmen kınamak ya da birini yüzüne karşı azarlamak. Kelimeler bu üç tona göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Hafif eleştiri ve suçlama",
+        "note": "Günlük konuşmada ve yazıda kullanılan, tonu yumuşak ya da nötr kelimeler. Birinin hatasını söylemek, suçlu bulmak ya da nazikçe uyarmak için kullanılır.",
+        "words": [
+          {
+            "word": "criticize",
+            "translation": "eleştirmek",
+            "example": {
+              "quote": "His boss criticized him for his sloppy work habits.",
+              "translation": "Patronu özensiz çalışma alışkanlıkları yüzünden onu eleştirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fault",
+            "translation": "kusur bulmak, eleştirmek",
+            "example": {
+              "quote": "Many have faulted her for not acting sooner.",
+              "translation": "Birçok kişi daha erken harekete geçmediği için onu eleştirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blame",
+            "translation": "suçlamak, sorumlu tutmak",
+            "example": {
+              "quote": "The company blames the poor economy for its financial losses.",
+              "translation": "Şirket mali kayıplarından kötü ekonomiyi sorumlu tutuyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "disparage",
+            "translation": "küçümsemek, kötülemek",
+            "example": {
+              "quote": "The article disparaged polo as a game for the wealthy.",
+              "translation": "Makale polo'yu zenginlerin oyunu diye küçümsedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chide",
+            "translation": "hafifçe azarlamak, sitem etmek",
+            "example": {
+              "quote": "She chided us for arriving late.",
+              "translation": "Geç geldiğimiz için bize hafifçe çıkıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reprove",
+            "translation": "nazikçe kınamak, uyarmak",
+            "example": {
+              "quote": "The teacher reproved the student for being late.",
+              "translation": "Öğretmen geç kaldığı için öğrenciyi nazikçe uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "admonish",
+            "translation": "uyarmak, ikaz etmek",
+            "example": {
+              "quote": "His mother admonished him for shouting.",
+              "translation": "Annesi bağırdığı için onu uyardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sert kınama (resmi, kamuya açık)",
+        "note": "Bir davranışı, olayı ya da kararı açıkça ve güçlü biçimde kınamak için. Haber dilinde, siyasette ve resmi yazılarda yaygındır; çoğu zaman bir kişiye değil eyleme yöneliktir.",
+        "words": [
+          {
+            "word": "condemn",
+            "translation": "kınamak (en genel sert kınama)",
+            "example": {
+              "quote": "We strongly condemn this attack against our allies.",
+              "translation": "Müttefiklerimize yönelik bu saldırıyı şiddetle kınıyoruz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deplore",
+            "translation": "derinden kınamak, esef etmek",
+            "example": {
+              "quote": "We deplore the development of nuclear weapons.",
+              "translation": "Nükleer silahların geliştirilmesini kınıyoruz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "denounce",
+            "translation": "alenen kınamak, ilan etmek",
+            "example": {
+              "quote": "The film was denounced as sexist.",
+              "translation": "Film cinsiyetçi olduğu gerekçesiyle kamuoyu önünde kınandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "censure",
+            "translation": "resmen kınamak, kınama cezası vermek",
+            "example": {
+              "quote": "He was censured by the committee for his failure to report the problem.",
+              "translation": "Sorunu bildirmediği için komite tarafından resmen kınandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "castigate",
+            "translation": "şiddetle eleştirmek, hırpalamak",
+            "example": {
+              "quote": "The judge castigated the lawyers for their lack of preparation.",
+              "translation": "Hâkim, avukatları hazırlıksız oldukları için sert biçimde eleştirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lambaste",
+            "translation": "yerden yere vurmak, topa tutmak",
+            "example": {
+              "quote": "The coach lambasted the team for its poor play.",
+              "translation": "Antrenör kötü oyunu yüzünden takımı topa tuttu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Azarlama (birine doğrudan)",
+        "note": "Hata yapan kişiye yüzüne karşı, kızgın ya da otoriter bir tonla söylemek için. rebuke ve reprimand daha resmi; scold ve berate günlük hayatta, çocuklara ya da yakınlara söylenirken yaygındır.",
+        "words": [
+          {
+            "word": "rebuke",
+            "translation": "azarlamak, haddini bildirmek",
+            "example": {
+              "quote": "The boss rebuked us for talking too much.",
+              "translation": "Patron fazla konuştuğumuz için bizi azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reproach",
+            "translation": "sitem etmek, yüzüne vurmak",
+            "example": {
+              "quote": "She reproached her daughter for her selfishness.",
+              "translation": "Kızına bencilliği yüzünden sitem etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reprimand",
+            "translation": "resmen uyarmak, kınamak (amir)",
+            "example": {
+              "quote": "She was reprimanded for being late.",
+              "translation": "Geç kaldığı için kendisine resmen uyarıda bulunuldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "scold",
+            "translation": "azarlamak, paylamak",
+            "example": {
+              "quote": "He scolded the children for making a mess.",
+              "translation": "Ortalığı dağıttıkları için çocukları azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "berate",
+            "translation": "bağırıp çağırarak azarlamak",
+            "example": {
+              "quote": "She berated her son for coming home late.",
+              "translation": "Eve geç geldiği için oğlunu bağırarak azarladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "upbraid",
+            "translation": "fırça atmak, ağır sözlerle azarlamak",
+            "example": {
+              "quote": "She upbraided him for not offering to help his grandfather.",
+              "translation": "Büyükbabasına yardım teklif etmediği için ona fırça attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chastise",
+            "translation": "sert biçimde azarlamak, haşlamak",
+            "example": {
+              "quote": "The waiter was chastised for forgetting the customer's order.",
+              "translation": "Garson müşterinin siparişini unuttuğu için haşlandı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin şiddetine ve kullanımına göre yapıldı."
+  },
+  {
+    "tr": "saklamak, biriktirmek",
+    "summary": "Türkçede 'saklamak' ve 'biriktirmek' İngilizcede tek kelimeyle karşılanmaz: gizlemek, depolamak, elinde tutmak ve zamanla toplamak için ayrı kelimeler kullanılır. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Gizlice saklamak, istif etmek",
+        "note": "Değerli ya da yasak şeyleri gözden uzak bir yerde saklamayı anlatır. hoard ve stash en yaygınlarıdır; hoard 'yığıp biriktirmek', stash 'bir köşeye gizlemek' gibidir. cache gizli bir yerde saklanan şeylerin kendisine denir.",
+        "words": [
+          {
+            "word": "hoard",
+            "translation": "(değerli şeyleri) biriktirip saklamak, istif etmek",
+            "example": {
+              "quote": "hoarding money/food",
+              "translation": "para/yiyecek istif etmek",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stash",
+            "translation": "gizli bir yere saklamak, gizlemek",
+            "example": {
+              "quote": "The gifts were stashed in the closet.",
+              "translation": "Hediyeler dolabın içine saklanmıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cache",
+            "translation": "gizli bir yerde saklanan şeyler, gizli depo",
+            "example": {
+              "quote": "a weapons cache used by terrorists",
+              "translation": "teröristlerin kullandığı gizli silah deposu",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stow",
+            "translation": "bir yere kaldırmak, yerleştirmek",
+            "example": {
+              "quote": "Luggage may be stowed under the seat.",
+              "translation": "Bavullar koltuğun altına yerleştirilebilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "treasure",
+            "translation": "define, saklanan değerli şeyler",
+            "example": {
+              "quote": "a legend about the pirates' buried/sunken/hidden treasure",
+              "translation": "korsanların gömülü/batık/gizli hazinesi hakkında bir efsane",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Depolamak, stoklamak",
+        "note": "İleride kullanmak için bir yerde tutmayı anlatır. Gizli olması gerekmez. stockpile ve stock büyük miktarda hazır bulundurmak, reserve belirli bir amaç için ayırmak demektir.",
+        "words": [
+          {
+            "word": "store",
+            "translation": "depolamak, kaldırmak",
+            "example": {
+              "quote": "She stores her jewels in a safe.",
+              "translation": "Mücevherlerini kasada saklıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stockpile",
+            "translation": "(ileride kullanmak için) büyük miktarda stok yapmak",
+            "example": {
+              "quote": "The government stockpiled vaccines to prepare for a flu epidemic.",
+              "translation": "Hükümet grip salgınına hazırlanmak için aşı stokladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stock",
+            "translation": "stok bulundurmak, doldurmak",
+            "example": {
+              "quote": "The bar is stocked with beer, wine and liquor.",
+              "translation": "Barda bira, şarap ve içki stoku var.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "reserve",
+            "translation": "belirli bir amaç için ayırmak, saklamak",
+            "example": {
+              "quote": "We will reserve this wine for a special occasion.",
+              "translation": "Bu şarabı özel bir gün için saklayacağız.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deposit",
+            "translation": "bir yere bırakmak, koymak",
+            "example": {
+              "quote": "Please deposit your things in your room and return to the hotel lobby.",
+              "translation": "Lütfen eşyalarınızı odanıza bırakıp otel lobisine dönün.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Elinde tutmak, korumak, kaybetmemek",
+        "note": "Bir şeyi vermeden, satmadan ya da kaybetmeden sahip olmaya devam etmek anlamında 'saklamak'. keep en günlük olanıdır, retain daha resmîdir; preserve ve conserve zarar görmesin diye korumayı anlatır.",
+        "words": [
+          {
+            "word": "keep",
+            "translation": "elinde tutmak, saklamak",
+            "example": {
+              "quote": "She's going to keep the money she found.",
+              "translation": "Bulduğu parayı kendine saklayacak.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "retain",
+            "translation": "elinde tutmak, alıkoymak (resmî)",
+            "example": {
+              "quote": "A landlord may retain part of your deposit if you break the lease.",
+              "translation": "Kira sözleşmesini bozarsan ev sahibi depozitonun bir kısmını alıkoyabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "save",
+            "translation": "(ileride kullanmak için) saklamak, ayırmak",
+            "example": {
+              "quote": "He saves his best jacket for special occasions.",
+              "translation": "En iyi ceketini özel günler için saklar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "preserve",
+            "translation": "korumak, bozulmadan saklamak",
+            "example": {
+              "quote": "The fossil was well preserved.",
+              "translation": "Fosil çok iyi korunmuştu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "conserve",
+            "translation": "korumak, idareli kullanarak tüketmemek",
+            "example": {
+              "quote": "Don't run around too much—you need to conserve your strength.",
+              "translation": "Çok koşuşturma, gücünü korumalısın.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "husband",
+            "translation": "(kaynakları) idareli kullanıp saklamak",
+            "example": {
+              "quote": "The country has husbanded its resources well.",
+              "translation": "Ülke kaynaklarını iyi idare etti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Zamanla biriktirmek, toplamak",
+        "note": "Bir şeyin zamanla artarak çoğalmasını ya da çok miktarda toplamayı anlatır. accumulate ve accrue yavaş yavaş birikmeyi, amass büyük bir servet ya da bilgi toplamayı, collect ve gather farklı yerlerden bir araya getirmeyi anlatır.",
+        "words": [
+          {
+            "word": "accumulate",
+            "translation": "(zamanla) biriktirmek, birikmek",
+            "example": {
+              "quote": "She has slowly accumulated a fortune.",
+              "translation": "Yavaş yavaş bir servet biriktirdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "amass",
+            "translation": "(büyük miktarda) toplamak, yığmak",
+            "example": {
+              "quote": "By the time he was 21, he had already amassed a great fortune.",
+              "translation": "21 yaşına geldiğinde büyük bir servet biriktirmişti bile.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "accrue",
+            "translation": "(faiz vb.) birikmek",
+            "example": {
+              "quote": "I'll get back all the money I invested, plus any interest and dividends that have accrued.",
+              "translation": "Yatırdığım paranın hepsini, biriken faiz ve temettülerle birlikte geri alacağım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "garner",
+            "translation": "toplamak, kazanmak",
+            "example": {
+              "quote": "She garnered more evidence to support her theory.",
+              "translation": "Teorisini desteklemek için daha fazla kanıt topladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "collect",
+            "translation": "toplamak, bir araya getirmek",
+            "example": {
+              "quote": "They collected information about the community.",
+              "translation": "Topluluk hakkında bilgi topladılar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "gather",
+            "translation": "toplamak, derlemek",
+            "example": {
+              "quote": "We gathered (up) wood for the fire.",
+              "translation": "Ateş için odun topladık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "tahmin etmek, sanmak",
+    "summary": "Türkçede 'tahmin etmek' ve 'sanmak' İngilizcede kesinlik derecesine ve resmîlik düzeyine göre ayrılır. Önce varsaymak, sonra bilgisiz tahmin etmek, gelecekle ilgili öngörmek, en son da sanmak ve saymak anlamındaki kelimeler gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Varsaymak, farz etmek",
+        "note": "Kanıt olmadan bir şeyi doğru kabul edip ona göre hareket etmek ya da düşünmek. assume ve presume günlük dilde 'herhalde öyledir' demektir; suppose 'farz edelim ki' diye senaryo kurar; postulate ve hypothesize bilimsel ya da resmî dilde kullanılır.",
+        "words": [
+          {
+            "word": "assume",
+            "translation": "varsaymak, herhalde öyle sanmak",
+            "example": {
+              "quote": "I assumed he was coming, so I was surprised when he didn't show up.",
+              "translation": "Geleceğini varsaydım, bu yüzden ortaya çıkmayınca şaşırdım.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "presume",
+            "translation": "varsaymak, herhalde öyledir diye düşünmek (biraz daha resmî)",
+            "example": {
+              "quote": "I presume (that) the car was very expensive.",
+              "translation": "Arabanın çok pahalı olduğunu varsayıyorum.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suppose",
+            "translation": "farz etmek; sanmak",
+            "example": {
+              "quote": "Suppose a fire broke out. How would we escape?",
+              "translation": "Diyelim ki bir yangın çıktı. Nasıl kaçardık?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "postulate",
+            "translation": "ileri sürmek, bir ilke olarak varsaymak (bilimsel)",
+            "example": {
+              "quote": "Scientists have postulated the existence of water on the planet.",
+              "translation": "Bilim insanları gezegende su bulunduğunu ileri sürdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hypothesize",
+            "translation": "hipotez kurmak, varsayım ileri sürmek (bilimsel)",
+            "example": {
+              "quote": "Psychologists hypothesized that his odd behavior was caused by a chemical imbalance in the brain.",
+              "translation": "Psikologlar, tuhaf davranışlarının beyindeki kimyasal bir dengesizlikten kaynaklandığı hipotezini kurdu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Tahmin etmek, kestirmek",
+        "note": "Elinde kesin bilgi yokken bir sonuca, sayıya ya da sebebe dair fikir yürütmek. guess en günlük olanıdır; surmise, conjecture ve speculate daha yazılı dildedir; estimate ve calculate sayı, miktar ve maliyet için kullanılır.",
+        "words": [
+          {
+            "word": "guess",
+            "translation": "tahmin etmek",
+            "example": {
+              "quote": "Can you guess how many people were there?",
+              "translation": "Orada kaç kişi olduğunu tahmin edebilir misin?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "surmise",
+            "translation": "tahmin etmek, sezip çıkarmak (resmî)",
+            "example": {
+              "quote": "We can only surmise what happened.",
+              "translation": "Ne olduğunu ancak tahmin edebiliriz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "conjecture",
+            "translation": "varsayımda bulunmak, kanıtsız tahmin yürütmek (resmî)",
+            "example": {
+              "quote": "Some have conjectured that the distant planet could sustain life.",
+              "translation": "Bazıları uzaktaki gezegende yaşam olabileceği tahminini yürüttü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "speculate",
+            "translation": "spekülasyon yapmak, tahminler yürütmek",
+            "example": {
+              "quote": "We don't know what happened—we can only speculate.",
+              "translation": "Ne olduğunu bilmiyoruz, sadece tahmin yürütebiliriz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "theorize",
+            "translation": "teori kurmak, olası açıklama öne sürmek",
+            "example": {
+              "quote": "The police theorized that the same person was responsible for both murders.",
+              "translation": "Polis, iki cinayetten de aynı kişinin sorumlu olduğu teorisini öne sürdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "estimate",
+            "translation": "kabaca hesaplamak, tahmin etmek (sayı, maliyet)",
+            "example": {
+              "quote": "We need to estimate how much paint we'll need for the job.",
+              "translation": "İş için ne kadar boyaya ihtiyacımız olacağını tahmin etmemiz gerekiyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "calculate",
+            "translation": "hesaplayıp tahmin etmek",
+            "example": {
+              "quote": "We calculated the cost of new carpeting for the whole house.",
+              "translation": "Bütün ev için yeni halı maliyetini hesapladık.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "divine",
+            "translation": "(kanıtsız) sezmek, içine doğmak",
+            "example": {
+              "quote": "He divined [=(more commonly) sensed] her unhappiness before she said a word.",
+              "translation": "Daha o tek kelime etmeden mutsuzluğunu sezdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Öngörmek, önceden söylemek",
+        "note": "Gelecekte ne olacağını söylemek ya da beklemek. predict ve forecast bunu açıkça söyler (forecast hava durumu ve ekonomide yaygındır); foresee ve anticipate olacak şeyi önceden fark etmektir; expect bir şeyin olmasını beklemektir; project veriye dayanan bir gelecek hesabıdır.",
+        "words": [
+          {
+            "word": "predict",
+            "translation": "tahmin etmek, önceden söylemek",
+            "example": {
+              "quote": "It's hard to predict how the election will turn out.",
+              "translation": "Seçimin nasıl sonuçlanacağını tahmin etmek zor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "forecast",
+            "translation": "öngörmek, tahmin etmek (hava, ekonomi)",
+            "example": {
+              "quote": "They're forecasting rain for this weekend.",
+              "translation": "Bu hafta sonu için yağmur öngörüyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "foresee",
+            "translation": "önceden görmek, öngörmek",
+            "example": {
+              "quote": "We couldn't have foreseen the consequences of our actions.",
+              "translation": "Hareketlerimizin sonuçlarını önceden göremezdik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "anticipate",
+            "translation": "öngörmek, beklemek, hesaba katmak",
+            "example": {
+              "quote": "They do not anticipate [=foresee] any major problems during construction.",
+              "translation": "İnşaat sırasında büyük bir sorun öngörmüyorlar.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "expect",
+            "translation": "beklemek, olacağını düşünmek",
+            "example": {
+              "quote": "Prices are expected to rise.",
+              "translation": "Fiyatların artması bekleniyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "project",
+            "translation": "(veriye dayanarak) öngörmek, hesaplamak",
+            "example": {
+              "quote": "The new building is projected to be finished in the fall.",
+              "translation": "Yeni binanın sonbaharda bitmesi öngörülüyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sanmak, saymak, düşünmek",
+        "note": "Bir şeyin doğru ya da olası olduğuna inanmak. reckon ve figure konuşma dilinde 'bence' demektir; believe ve suspect inanç ya da şüphe belirtir; deem resmî dilde 'saymak, addetmek' anlamındadır; imagine ise 'sanırım' ya da 'gözünde canlandırmak' demektir.",
+        "words": [
+          {
+            "word": "reckon",
+            "translation": "sanmak, bence (konuşma dili, özellikle İngiliz İngilizcesi)",
+            "example": {
+              "quote": "I reckon that we'll have to leave early.",
+              "translation": "Sanırım erken ayrılmamız gerekecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "figure",
+            "translation": "sanmak, düşünmek (konuşma dili, özellikle ABD)",
+            "example": {
+              "quote": "I figured [=thought] he'd get tired of it in a few days.",
+              "translation": "Birkaç gün içinde bundan sıkılacağını düşünmüştüm.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "deem",
+            "translation": "saymak, addetmek (resmî)",
+            "example": {
+              "quote": "The building was deemed [=considered, judged] unsafe after the fire.",
+              "translation": "Bina yangından sonra güvensiz sayıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "believe",
+            "translation": "inanmak, doğru olduğunu düşünmek",
+            "example": {
+              "quote": "Many people seem to believe that theory, but I find it hard/difficult to believe.",
+              "translation": "Birçok kişi bu teoriye inanıyor gibi, ama bana inanması zor geliyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suspect",
+            "translation": "şüphelenmek, ... olduğundan kuşkulanmak",
+            "example": {
+              "quote": "The fire chief suspects arson.",
+              "translation": "İtfaiye şefi kundaklamadan şüpheleniyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "imagine",
+            "translation": "hayal etmek, tahmin etmek",
+            "example": {
+              "quote": "It's hard to imagine what it would be like to be so wealthy.",
+              "translation": "Bu kadar zengin olmanın nasıl bir şey olacağını tahmin etmek zor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "risk almak, göze almak, cesaret etmek",
+    "summary": "Türkçede 'risk almak' ve 'göze almak' İngilizcede neyin riske atıldığına göre değişir: hayat ya da itibar gibi bir şeyi tehlikeye sokmak, para ya da şans oyununa girmek, ya da korkmadan bir işe atılmak. Aşağıdaki kelimeler bu üç kullanıma göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Riske atmak, tehlikeye sokmak",
+        "note": "Bir şeyi (hayatını, itibarını, parayı) kaybetme ihtimaline açık bırakmak. risk en genel olanıdır; jeopardize, endanger ve imperil daha çok resmî ve yazılı dildedir, imperil en edebî olanıdır. compromise ve expose ise bir şeyi zarara açık hâle getirmek anlamında kullanılır.",
+        "words": [
+          {
+            "word": "risk",
+            "translation": "riske atmak, göze almak",
+            "example": {
+              "quote": "She risked her life to save her children.",
+              "translation": "Çocuklarını kurtarmak için hayatını riske attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "hazard",
+            "translation": "riske atmak; (tahmin, görüş) cesaretle öne sürmek",
+            "example": {
+              "quote": "His friend asked him to hazard a small sum in a business venture.",
+              "translation": "Arkadaşı ondan bir iş girişimine küçük bir miktar yatırıp riske atmasını istedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "jeopardize",
+            "translation": "tehlikeye atmak, tehlikeye sokmak",
+            "example": {
+              "quote": "The wrong decision could (seriously) jeopardize your career.",
+              "translation": "Yanlış bir karar kariyerini (ciddi biçimde) tehlikeye atabilir.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "endanger",
+            "translation": "tehlikeye sokmak",
+            "example": {
+              "quote": "The severe drought has endangered crops throughout the area.",
+              "translation": "Şiddetli kuraklık bölgedeki ürünleri tehlikeye soktu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "imperil",
+            "translation": "tehlikeye atmak (edebî, resmî)",
+            "example": {
+              "quote": "The financial health of the company was imperiled by a string of bad investments.",
+              "translation": "Şirketin mali sağlığı bir dizi kötü yatırım yüzünden tehlikeye girdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "compromise",
+            "translation": "zarar görmesine yol açmak, tehlikeye atmak",
+            "example": {
+              "quote": "He refused to do anything that might compromise his reputation/integrity/principles.",
+              "translation": "İtibarına, dürüstlüğüne ya da ilkelerine zarar verebilecek hiçbir şey yapmayı reddetti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "expose",
+            "translation": "(tehlikeye, zarara) açık bırakmak, maruz bırakmak",
+            "example": {
+              "quote": "The workers were exposed to dangerous chemicals.",
+              "translation": "İşçiler tehlikeli kimyasallara maruz bırakıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Şansını denemek, kumara girmek",
+        "note": "Sonucu belirsiz bir şeye bir şey (çoğunlukla para) yatırıp kazanma ya da kaybetme ihtimalini göze almak. bet ve wager bahse girmek içindir, wager daha resmî ya da eskidir. gamble ve stake bir işe her şeyini koymak anlamında da kullanılır. chance 'göze alıp deneyivermek' demektir. speculate borsa ve yatırımda riskli alım satım içindir.",
+        "words": [
+          {
+            "word": "gamble",
+            "translation": "kumar oynamak; (her şeyini) riske atmak",
+            "example": {
+              "quote": "She gambled [=risked] everything she owned to start the business.",
+              "translation": "İşi kurmak için sahip olduğu her şeyi riske attı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "chance",
+            "translation": "göze almak, riske girmek",
+            "example": {
+              "quote": "We knew that the trip was dangerous, but we decided to chance it.",
+              "translation": "Yolculuğun tehlikeli olduğunu biliyorduk ama göze almaya karar verdik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "stake",
+            "translation": "(para, itibar) yatırmak, tehlikeye atmak",
+            "example": {
+              "quote": "He staked [=risked] his reputation on the success of the new plan.",
+              "translation": "İtibarını yeni planın başarısına bahis olarak yatırdı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bet",
+            "translation": "bahse girmek, para yatırmak",
+            "example": {
+              "quote": "He bet $5 on the game.",
+              "translation": "Maça 5 dolarlık bahis oynadı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wager",
+            "translation": "bahse girmek (daha resmî)",
+            "example": {
+              "quote": "She wagered $50 on the game.",
+              "translation": "Maça 50 dolarlık bahse girdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "speculate",
+            "translation": "(borsada) spekülasyon yapmak",
+            "example": {
+              "quote": "speculating on the stock market",
+              "translation": "borsada spekülasyon yapmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Cesaret etmek, yüz vermek",
+        "note": "Korkmadan ya da çekinmeden bir şeye girişmek. dare günlük dilde en yaygın olanıdır ve çoğunlukla olumsuz cümlelerde ('didn't dare') geçer. venture bilinmeyen ya da riskli bir yere ya da işe atılmaktır. brave ve face tehlikeli ya da hoş olmayan bir durumla kararlılıkla karşılaşmaktır. presume 'cüret etmek, haddini aşmak' anlamındadır.",
+        "words": [
+          {
+            "word": "dare",
+            "translation": "cesaret etmek, cüret etmek",
+            "example": {
+              "quote": "No one dared to say anything.",
+              "translation": "Hiç kimse bir şey söylemeye cesaret edemedi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "venture",
+            "translation": "(riskli bir yere ya da işe) girişmek, atılmak",
+            "example": {
+              "quote": "The company is venturing into the computer software industry.",
+              "translation": "Şirket bilgisayar yazılımı sektörüne atılıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "brave",
+            "translation": "(tehlikeyi, kötü havayı) göze almak, göğüslemek",
+            "example": {
+              "quote": "Thousands of fans braved rush-hour traffic to see the concert.",
+              "translation": "Binlerce hayran konseri görmek için yoğun saat trafiğini göze aldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "face",
+            "translation": "(tehlikeyle) yüz yüze gelmek, göğüslemek",
+            "example": {
+              "quote": "You must stand and face the danger.",
+              "translation": "Dimdik durup tehlikeyle yüzleşmelisin.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "presume",
+            "translation": "cüret etmek, haddini aşıp ... demek",
+            "example": {
+              "quote": "How can you presume [=dare] to speak for her?",
+              "translation": "Onun adına konuşmaya nasıl cüret edersin?",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "azalmak, hafiflemek",
+    "summary": "Türkçede 'azalmak' ve 'hafiflemek' İngilizcede neyin azaldığına ve nasıl azaldığına göre değişir: yavaşça sönen bir ilgi, dinen bir fırtına, düşen bir fiyat ya da bilerek azaltılan bir harcama. Aşağıdaki kelimeler bu kullanımlara göre gruplandı. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Yavaş yavaş azalmak, sönmek, zayıflamak",
+        "note": "Bir şeyin (ilgi, nüfus, ışık, güç) zamanla, kendiliğinden ve genellikle sessizce azalmasını anlatır. fade ve wane daha çok sönme ve solma, dwindle ve diminish sayı ve miktar için, ebb ve recede geri çekilme hissi verir.",
+        "words": [
+          {
+            "word": "dwindle",
+            "translation": "gitgide azalmak, erimek",
+            "example": {
+              "quote": "Our energy dwindled as the meeting dragged on.",
+              "translation": "Toplantı uzadıkça enerjimiz azaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "diminish",
+            "translation": "azalmak, küçülmek",
+            "example": {
+              "quote": "The drug's side effects should diminish over time.",
+              "translation": "İlacın yan etkileri zamanla azalmalı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "wane",
+            "translation": "zayıflamak, sönmek (ilgi, popülerlik, ay)",
+            "example": {
+              "quote": "The scandal caused her popularity to wane.",
+              "translation": "Skandal, popülerliğinin azalmasına neden oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fade",
+            "translation": "solmak, silinip gitmek",
+            "example": {
+              "quote": "We watched the ship gradually fade from view as it sailed away.",
+              "translation": "Gemi yol aldıkça gözden yavaş yavaş kayboluşunu izledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ebb",
+            "translation": "gerilemek, kötüye gitmek (edebi)",
+            "example": {
+              "quote": "Their fortunes began to ebb.",
+              "translation": "Servetleri azalmaya başladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "recede",
+            "translation": "geri çekilmek, hafiflemek",
+            "example": {
+              "quote": "The pain from my headache slowly began to recede.",
+              "translation": "Baş ağrımın acısı yavaş yavaş çekilmeye başladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Şiddeti azalmak, dinmek (acı, fırtına, öfke, gerilim)",
+        "note": "Ağrı, rüzgâr, öfke, gerilim gibi yoğun bir şeyin şiddetinin düşüp sakinleşmesi için kullanılır. subside ve abate günlük dilde de yazıda da geçer, ease ve relent daha yumuşaktır.",
+        "words": [
+          {
+            "word": "subside",
+            "translation": "dinmek, yatışmak",
+            "example": {
+              "quote": "The pain/swelling will subside in a couple of hours.",
+              "translation": "Ağrı/şişlik birkaç saat içinde geçecek.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "abate",
+            "translation": "dinmek, hafiflemek (resmî)",
+            "example": {
+              "quote": "We waited for the wind/storm to abate.",
+              "translation": "Rüzgârın/fırtınanın dinmesini bekledik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "ease",
+            "translation": "yatışmak, gevşemek",
+            "example": {
+              "quote": "Tensions have eased in recent weeks.",
+              "translation": "Gerilim son haftalarda yatıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dissipate",
+            "translation": "dağılıp yok olmak",
+            "example": {
+              "quote": "Her anger began to dissipate after a while.",
+              "translation": "Öfkesi bir süre sonra dağılmaya başladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "relent",
+            "translation": "dinmek, şiddetini yitirmek",
+            "example": {
+              "quote": "The winds would not relent.",
+              "translation": "Rüzgârlar dinmek bilmiyordu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slacken",
+            "translation": "yavaşlamak, gevşemek",
+            "example": {
+              "quote": "The wind slackened (off) and the sky cleared.",
+              "translation": "Rüzgâr hafifledi ve gökyüzü açıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sayı, miktar, değer düşmek",
+        "note": "Fiyat, satış, nüfus, sıcaklık gibi ölçülebilir şeylerin düşmesi. decrease ve decline nötrdür, drop ve fall günlük konuşmada yaygındır, plummet ve plunge ani ve sert düşüş, slump kötü bir döneme girmeyi anlatır.",
+        "words": [
+          {
+            "word": "decrease",
+            "translation": "azalmak",
+            "example": {
+              "quote": "Sales decreased by five percent this year.",
+              "translation": "Satışlar bu yıl yüzde beş azaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "decline",
+            "translation": "düşmek, gerilemek",
+            "example": {
+              "quote": "Oil prices continue to decline.",
+              "translation": "Petrol fiyatları düşmeye devam ediyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "drop",
+            "translation": "düşmek",
+            "example": {
+              "quote": "Increased competition has caused prices to drop.",
+              "translation": "Artan rekabet fiyatların düşmesine neden oldu.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "fall",
+            "translation": "düşmek",
+            "example": {
+              "quote": "The temperature fell after dark.",
+              "translation": "Hava karardıktan sonra sıcaklık düştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shrink",
+            "translation": "küçülmek, azalmak",
+            "example": {
+              "quote": "The town's population shrank during the war.",
+              "translation": "Kasabanın nüfusu savaş sırasında azaldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "plummet",
+            "translation": "birden çakılmak, sert düşmek",
+            "example": {
+              "quote": "Stock prices plummeted 40 percent during the scandal.",
+              "translation": "Skandal sırasında hisse fiyatları yüzde 40 çakıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "plunge",
+            "translation": "birden dibe vurmak",
+            "example": {
+              "quote": "The stock market plunged yesterday.",
+              "translation": "Borsa dün sert düştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "slump",
+            "translation": "dibe vurmak, durgunluğa girmek",
+            "example": {
+              "quote": "Real estate prices slumped during the recession.",
+              "translation": "Emlak fiyatları durgunluk döneminde düştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Bilerek azaltmak, hafifletmek",
+        "note": "Özne bir şeyi kendisi azaltır veya hafifletir. reduce ve lower sayı ve miktar için, curtail kısıtlama anlamıyla, alleviate ve mitigate acı ve zarar için, dampen coşku ve istek için kullanılır.",
+        "words": [
+          {
+            "word": "reduce",
+            "translation": "azaltmak",
+            "example": {
+              "quote": "We are trying to reduce our debt.",
+              "translation": "Borcumuzu azaltmaya çalışıyoruz.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lessen",
+            "translation": "azaltmak, hafifletmek",
+            "example": {
+              "quote": "Medication helps lessen the severity of the symptoms.",
+              "translation": "İlaç belirtilerin şiddetini azaltmaya yardımcı olur.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "lower",
+            "translation": "düşürmek, indirmek",
+            "example": {
+              "quote": "Fuel prices have been lowered in recent weeks.",
+              "translation": "Yakıt fiyatları son haftalarda düşürüldü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "curtail",
+            "translation": "kısmak, kısıtlamak",
+            "example": {
+              "quote": "School activities are being curtailed due to a lack of funds.",
+              "translation": "Okul etkinlikleri para yetersizliği nedeniyle kısılıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "alleviate",
+            "translation": "hafifletmek, dindirmek",
+            "example": {
+              "quote": "finding ways to alleviate stress",
+              "translation": "stresi hafifletmenin yollarını bulmak",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mitigate",
+            "translation": "hafifletmek, zararı azaltmak (resmî)",
+            "example": {
+              "quote": "Emergency funds are being provided to help mitigate the effects of the disaster.",
+              "translation": "Afetin etkilerini hafifletmeye yardımcı olmak için acil fon sağlanıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "dampen",
+            "translation": "köreltmek, azaltmak (heves, coşku)",
+            "example": {
+              "quote": "We wouldn't let the bad weather dampen our excitement/enthusiasm/spirits.",
+              "translation": "Kötü havanın heyecanımızı/hevesimizi/neşemizi kırmasına izin vermedik.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
+  },
+  {
+    "tr": "gizlemek, örtmek",
+    "summary": "Türkçede 'gizlemek, örtmek' hem bir şeyin üstünü kapatmayı hem de onu görünmez ya da bilinmez kılmayı anlatır. İngilizcede bu üç ayrı iş için farklı kelimeler kullanılır. Üstünü kaplamak, saklamak ve kılık ya da maske ardına gizlemek. Kelimeye dokununca örnek cümle açılır.",
+    "groups": [
+      {
+        "label": "Kapatmak, örtmek (üstünü kaplamak)",
+        "note": "Bir şeyin üstünü bir tabaka, sis, kar ya da kumaşla örtmek. Çoğu zaman doğa, hava durumu ve manzara anlatılırken kullanılır. shroud ve veil edebi ve yarı gizleyici, blanket ve smother kalın bir tabaka halinde kaplama anlamındadır.",
+        "words": [
+          {
+            "word": "cover",
+            "translation": "örtmek, kapatmak (en genel)",
+            "example": {
+              "quote": "He covered his face with his hands.",
+              "translation": "Yüzünü elleriyle kapattı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "shroud",
+            "translation": "sarmak, bürümek (sis, gizem)",
+            "example": {
+              "quote": "The mountains were shrouded in fog.",
+              "translation": "Dağları sis bürümüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "veil",
+            "translation": "örtmek, hafifçe gizlemek",
+            "example": {
+              "quote": "Haze veiled the landscape.",
+              "translation": "Pus manzarayı örtmüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "blanket",
+            "translation": "kalın bir tabaka halinde kaplamak",
+            "example": {
+              "quote": "Confetti blanketed the sidewalks.",
+              "translation": "Konfetiler kaldırımları kapladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "envelop",
+            "translation": "tamamen sarmak, kuşatmak",
+            "example": {
+              "quote": "Mist enveloped the mountains.",
+              "translation": "Sis dağları tamamen sardı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "smother",
+            "translation": "(bol bir şeyle) boğmak, kaplamak",
+            "example": {
+              "quote": "The potatoes were smothered in gravy.",
+              "translation": "Patatesler sosa bulanmıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Saklamak, gizlemek, görünmez kılmak",
+        "note": "Bir şeyi görülmesin ya da bilinmesin diye saklamak. hide en günlük ve en yaygın olanıdır, conceal daha resmî ve kasıtlıdır. obscure ve cloud bir şeyi görünmez ya da anlaşılmaz hâle getirir, bury gömerek saklar, suppress haberi ya da duyguyu bastırır.",
+        "words": [
+          {
+            "word": "hide",
+            "translation": "saklamak, gizlemek (en genel)",
+            "example": {
+              "quote": "She hid the gifts under the bed.",
+              "translation": "Hediyeleri yatağın altına sakladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "conceal",
+            "translation": "gizlemek (daha resmî, kasıtlı)",
+            "example": {
+              "quote": "The editorial accused the government of concealing the truth.",
+              "translation": "Başyazı hükümeti gerçeği gizlemekle suçladı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "obscure",
+            "translation": "görünmez ya da anlaşılmaz kılmak, örtmek",
+            "example": {
+              "quote": "Low clouds obscured the mountains.",
+              "translation": "Alçak bulutlar dağları görünmez kıldı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "bury",
+            "translation": "gömmek, gömerek saklamak",
+            "example": {
+              "quote": "He buried the money in the backyard.",
+              "translation": "Parayı arka bahçeye gömdü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cloud",
+            "translation": "bulandırmak, karıştırmak",
+            "example": {
+              "quote": "These new ideas only cloud the issue further.",
+              "translation": "Bu yeni fikirler konuyu daha da bulandırıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "suppress",
+            "translation": "örtbas etmek, bastırmak",
+            "example": {
+              "quote": "The governor tried to suppress the news.",
+              "translation": "Vali haberi örtbas etmeye çalıştı.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Kılık değiştirmek, maskelemek, kamufle etmek",
+        "note": "Gerçek yüzünü, sesini ya da duygusunu başka bir görünüşün arkasına saklamak. disguise ve mask hem somut hem duygular için kullanılır. camouflage çevreye karışarak saklanmaktır. cloak, guise ve cover-up daha çok niyet, gerçek ya da suçu kapatan yüzeysel bir görünüşü anlatır.",
+        "words": [
+          {
+            "word": "disguise",
+            "translation": "kılık değiştirmek, gizlemek",
+            "example": {
+              "quote": "She disguised herself as a musician to get into the concert hall early.",
+              "translation": "Konser salonuna erken girmek için kendini müzisyen gibi gösterdi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "mask",
+            "translation": "maskelemek, örtmek (koku, duygu)",
+            "example": {
+              "quote": "She masked her anger with a smile.",
+              "translation": "Öfkesini bir gülümsemeyle maskeledi.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "camouflage",
+            "translation": "kamufle etmek, görünmez kılmak",
+            "example": {
+              "quote": "The swimming pool was camouflaged by a hedge.",
+              "translation": "Yüzme havuzu bir çitle gizlenmişti.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cloak",
+            "translation": "perdelemek, örtmek (gizem, sır)",
+            "example": {
+              "quote": "The plans were cloaked in secrecy.",
+              "translation": "Planlar gizlilik perdesiyle örtülmüştü.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "guise",
+            "translation": "sahte görünüş, kılık",
+            "example": {
+              "quote": "She swindles people under the guise of friendship.",
+              "translation": "İnsanları dostluk kılığı altında dolandırıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          },
+          {
+            "word": "cover-up",
+            "translation": "örtbas, kapatma girişimi",
+            "example": {
+              "quote": "The report exposes an attempted cover-up of the accident.",
+              "translation": "Rapor kazayı örtbas etme girişimini ortaya çıkarıyor.",
+              "source": "Merriam-Webster Learner's Dictionary"
+            }
+          }
+        ]
+      }
+    ],
+    "sourceNote": "Kelimelerin anlamları ve örnek cümleleri Merriam-Webster Learner's Dictionary'den alındı; gruplama ve Türkçe açıklamalar kelimelerin kullanımına göre yapıldı."
   }
 ]

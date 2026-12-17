@@ -9810,5 +9810,1187 @@
       }
     ],
     "sourceNote": "Tanım, örnekler ve eş anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "elevate": {
+    "kind": "verb",
+    "unit": "Hareket ve değişim",
+    "ipa": "/ˈeləveɪt/ · ABD /ˈɛləˌveɪt/",
+    "translation": "(fiil) yükseltmek, kaldırmak · artırmak · terfi ettirmek, daha üst bir konuma getirmek · (ruhen) yüceltmek, manevi olarak yükseltmek",
+    "definition": "to lift (something) up; to increase the level of (something) to make (something) higher; to raise (someone) to a higher rank or level; to improve the mind or mood of (someone) (somewhat formal).",
+    "grammar": "elevates, elevated, elevating · geçişli fiil (+ nesne) · elevate someone to + rütbe/konum (elevate him to chairman) · edilgen yapıda sık: be elevated to · elevate the heart rate, elevate the spirit gibi nesneyle kullanılır · 'raise' veya 'lift'ten daha resmî.",
+    "forms": [
+      {
+        "word": "elevated",
+        "kind": "sıfat",
+        "translation": "yükseltilmiş, yüksek; (düzey) yüksek, artmış"
+      },
+      {
+        "word": "elevating",
+        "kind": "sıfat",
+        "translation": "ruhu yücelten, insanı yükselten",
+        "example": {
+          "quote": "It was an elevating [=uplifting] experience.",
+          "translation": "Ruhu yücelten bir deneyimdi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "elevation",
+        "kind": "isim",
+        "translation": "yükseklik, rakım; yükselme, terfi"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Kaldırmak, yukarı çıkarmak",
+        "words": [
+          "lift",
+          "raise",
+          "hoist",
+          "heighten",
+          "boost",
+          "heave",
+          "uplift"
+        ],
+        "note": "Fiziksel olarak yukarı kaldırma. elevate bunlara göre daha resmî ve kitabî durur; günlük dilde çoğunlukla raise ya da lift denir."
+      },
+      {
+        "label": "Terfi ettirmek",
+        "words": [
+          "advance",
+          "promote",
+          "raise",
+          "upgrade"
+        ],
+        "note": "Rütbe ya da konumda yükseltme. elevate genellikle büyük bir törensel yükselişi (kardinalliğe elevate etmek gibi) anlatır."
+      },
+      {
+        "label": "Yüceltmek, değer vermek",
+        "words": [
+          "exalt",
+          "glorify",
+          "ennoble",
+          "dignify",
+          "enshrine",
+          "deify"
+        ],
+        "note": "Bir şeye yüksek değer ya da statü atfetmek. elevate daha nötrdür, exalt ve deify çok daha abartılı bir övgüdür."
+      },
+      {
+        "label": "Sevinçlendirmek",
+        "words": [
+          "elate",
+          "exhilarate",
+          "enrapture",
+          "transport"
+        ],
+        "note": "Ruh halini coşkuyla yükseltmek. elevate burada daha yumuşak, 'ruhu yüceltmek' tonundadır."
+      }
+    ],
+    "antonyms": [
+      "lower",
+      "drop",
+      "demote",
+      "degrade",
+      "depress"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Alçaltmak, indirmek",
+        "words": [
+          "lower",
+          "drop"
+        ],
+        "note": "Fiziksel olarak aşağı indirmek: elevate'in doğrudan karşıtı."
+      },
+      {
+        "label": "Rütbe düşürmek, küçültmek",
+        "words": [
+          "demote",
+          "downgrade",
+          "reduce",
+          "degrade",
+          "abase",
+          "humble"
+        ],
+        "note": "Konumu ya da değeri düşürmek. elevate değeri artırır, bunlar eksiltir."
+      },
+      {
+        "label": "Moral bozmak",
+        "words": [
+          "depress",
+          "demoralize",
+          "dishearten",
+          "sadden"
+        ],
+        "note": "Ruh halini çökertmek: elevate'in 'ruhu yüceltmek' anlamının tersi."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "elevate someone to (the position of)",
+        "translation": "birini (…) konumuna yükseltmek"
+      },
+      {
+        "phrase": "elevate the heart rate",
+        "translation": "kalp atış hızını artırmak"
+      },
+      {
+        "phrase": "elevate your leg",
+        "translation": "bacağını yukarı kaldırmak"
+      },
+      {
+        "phrase": "elevate the spirit",
+        "translation": "ruhu yüceltmek"
+      },
+      {
+        "phrase": "elevate blood pressure",
+        "translation": "tansiyonu yükseltmek"
+      },
+      {
+        "phrase": "elevate someone's mood",
+        "translation": "birinin moralini yükseltmek"
+      },
+      {
+        "phrase": "elevate something to an art (form)",
+        "translation": "bir şeyi sanat düzeyine çıkarmak"
+      },
+      {
+        "phrase": "elevated levels",
+        "translation": "yükselmiş düzeyler"
+      },
+      {
+        "phrase": "elevated temperature",
+        "translation": "yüksek ateş / yükselmiş sıcaklık"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The doctor told her to elevate [=raise] her leg.",
+        "translation": "Doktor ona bacağını yukarı kaldırmasını söyledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "exercises that elevate the heart rate",
+        "translation": "kalp atış hızını artıran egzersizler",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was elevated to (the position of) chairman. = He was elevated to the chairmanship.",
+        "translation": "Başkanlığa yükseltildi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A great book can both elevate and entertain its readers.",
+        "translation": "Harika bir kitap okurunu hem ruhen yükseltebilir hem eğlendirebilir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A great book can elevate the human spirit.",
+        "translation": "Harika bir kitap insan ruhunu yüceltebilir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the old trick of using a fat phone book to elevate a child to a more comfortable position at the table",
+        "translation": "bir çocuğu masada daha rahat oturtmak için kalın bir telefon rehberi koyma eski hilesi",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "the announcement that the pope will elevate several prelates to the rank of cardinal",
+        "translation": "papanın birkaç ruhban görevlisini kardinal rütbesine yükselteceği duyurusu",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "a decade in which greed and selfishness were elevated to the rank of virtues",
+        "translation": "açgözlülükle bencilliğin erdem mertebesine çıkarıldığı bir on yıl",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "His nature was not changed by one hour of solemn prayer: it was only elevated.",
+        "translation": "Onun doğası bir saatlik ciddi duayla değişmemişti; yalnızca yücelmişti.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "Lord Henry elevated his eyebrows and looked at him in amazement through the thin blue wreaths of smoke that curled up in such fanciful whorls from his heavy, opium-tainted cigarette.",
+        "translation": "Lord Henry kaşlarını kaldırdı ve afyon kokulu ağır sigarasından öyle tuhaf kıvrımlarla yükselen ince mavi duman halkalarının ardından şaşkınlıkla ona baktı.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "Elton had only drunk wine enough to elevate his spirits, not at all to confuse his intellects.",
+        "translation": "Elton ancak neşesini yükseltecek kadar şarap içmişti; aklını karıştıracak kadar değil.",
+        "source": "Jane Austen · Emma",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I'm just tryna make a way, just tryna elevate",
+        "translation": "Sadece bir yol açmaya, yükselmeye çalışıyorum.",
+        "source": "JayDaYoungan · Elevate · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "alleviate": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/əˈliːvieɪt/ · ABD /əˈliːviˌeɪt/",
+    "translation": "(fiil) hafifletmek, azaltmak, dindirmek (acı, sıkıntı, yük)",
+    "definition": "to reduce the pain or trouble of (something) to make (something) less painful, difficult, or severe.",
+    "grammar": "alleviates, alleviated, alleviating · geçişli fiil (+ nesne) · nesne genelde pain, suffering, stress, poverty, symptoms, traffic gibi olumsuz bir şeydir · sorunu tamamen çözmez, hafifletir (alleviate ≠ eliminate) · resmî ve yazılı dilde yaygın.",
+    "forms": [
+      {
+        "word": "alleviation",
+        "kind": "isim",
+        "translation": "hafifletme, dindirme",
+        "example": {
+          "quote": "the alleviation of suffering/poverty",
+          "translation": "acının/yoksulluğun hafifletilmesi",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Hafifletmek, rahatlatmak",
+        "words": [
+          "ease",
+          "relieve",
+          "soothe",
+          "assuage",
+          "allay",
+          "mitigate",
+          "palliate",
+          "mollify"
+        ],
+        "note": "alleviate acıyı ya da sıkıntıyı azaltır. ease ve relieve günlük dilde daha yaygındır; assuage ve allay duygu (korku, öfke) için, palliate ise geçici hafifletme için uygundur."
+      },
+      {
+        "label": "Azaltmak",
+        "words": [
+          "abate",
+          "lighten",
+          "moderate",
+          "soften",
+          "temper"
+        ],
+        "note": "Şiddeti düşürmek. alleviate bunlardan farklı olarak mutlaka çekilen bir acıyı ya da zorluğu hafifletmeyi anlatır."
+      },
+      {
+        "label": "Düzeltmek, iyileştirmek",
+        "words": [
+          "cure",
+          "heal",
+          "remedy",
+          "improve",
+          "ameliorate"
+        ],
+        "note": "alleviate sorunu çözmez, yalnızca hafifletir; cure ve remedy ise kökten çözümdür."
+      }
+    ],
+    "antonyms": [
+      "aggravate",
+      "exacerbate",
+      "intensify",
+      "heighten"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kötüleştirmek",
+        "words": [
+          "aggravate",
+          "exacerbate"
+        ],
+        "note": "Bir sorunu daha ağır hâle getirmek: alleviate'in doğrudan karşıtı."
+      },
+      {
+        "label": "Şiddetlendirmek",
+        "words": [
+          "heighten",
+          "intensify",
+          "sharpen"
+        ],
+        "note": "Bir şeyin yoğunluğunu artırmak; kötü şeyler için kullanıldığında alleviate'in tersi olur."
+      },
+      {
+        "label": "Zarar vermek",
+        "words": [
+          "harm",
+          "hurt",
+          "impair",
+          "injure"
+        ],
+        "note": "Acıyı hafifletmek yerine yeni zarar vermek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "alleviate poverty",
+        "translation": "yoksulluğu azaltmak"
+      },
+      {
+        "phrase": "alleviate pain",
+        "translation": "acıyı hafifletmek"
+      },
+      {
+        "phrase": "alleviate suffering",
+        "translation": "ıstırabı dindirmek"
+      },
+      {
+        "phrase": "alleviate stress",
+        "translation": "stresi azaltmak"
+      },
+      {
+        "phrase": "alleviate symptoms",
+        "translation": "belirtileri hafifletmek"
+      },
+      {
+        "phrase": "alleviate traffic",
+        "translation": "trafiği rahatlatmak"
+      },
+      {
+        "phrase": "alleviate problems",
+        "translation": "sorunları hafifletmek"
+      },
+      {
+        "phrase": "help alleviate",
+        "translation": "hafifletmeye yardımcı olmak"
+      },
+      {
+        "phrase": "alleviate human suffering",
+        "translation": "insan acısını hafifletmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The doctor tried to alleviate [=relieve] her symptoms/suffering.",
+        "translation": "Doktor onun belirtilerini/acısını hafifletmeye çalıştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "finding ways to alleviate stress",
+        "translation": "stresi azaltmanın yollarını bulmak",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The new tunnel should alleviate [=lessen, reduce] traffic on the bridge.",
+        "translation": "Yeni tünel köprüdeki trafiği azaltmalı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "government programs that are intended to alleviate [=reduce] poverty",
+        "translation": "yoksulluğu azaltmayı amaçlayan hükûmet programları",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a car pool alleviates some of the stress of driving the kids to and from school every day",
+        "translation": "ortak araç kullanımı, çocukları her gün okula götürüp getirmenin stresinin bir kısmını hafifletiyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "I replied, that nothing ailed me save anxiety of mind, which I hoped soon to alleviate.",
+        "translation": "Zihnimdeki kaygıdan başka bir derdim olmadığını, onu da yakında hafifletmeyi umduğumu söyledim.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "she only filled her head in order to alleviate the weight on her heart.",
+        "translation": "kafasını yalnızca yüreğindeki yükü hafifletmek için doldurdu.",
+        "source": "Alexandre Dumas · The Count of Monte Cristo",
+        "url": "https://www.gutenberg.org/ebooks/1184"
+      },
+      {
+        "quote": "It may be that if we knew more of such strange afflictions we might be the better able to alleviate their intensity.",
+        "translation": "Belki bu tuhaf dertleri daha iyi tanısaydık, şiddetlerini hafifletmeye daha çok gücümüz yeterdi.",
+        "source": "Charles Dickens · Bleak House",
+        "url": "https://www.gutenberg.org/ebooks/1023"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Save me from myself and alleviate the pain",
+        "translation": "Beni kendimden kurtar ve acımı dindir.",
+        "source": "Imminence · Alleviate · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "alibi": {
+    "kind": "noun",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ˈæləbaɪ/ · ABD /ˈæləˌbaɪ/",
+    "translation": "(isim) suç anında başka yerde bulunduğunu kanıtlayan savunma, mazeret · bahane, özür",
+    "definition": "Noun: a claim that you cannot be guilty of a crime because you were somewhere else when the crime was committed; an excuse for not being somewhere or doing something.",
+    "grammar": "çoğul: alibis · sayılabilir isim · have an alibi, provide/establish an alibi, an alibi for (something) · hukukta 'olay anında başka yerdeydim' savunması; günlük dilde 'bahane' anlamı da var.",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Bahane, mazeret",
+        "words": [
+          "excuse",
+          "reason",
+          "justification",
+          "apology",
+          "defense",
+          "plea"
+        ],
+        "note": "Kusuru ortadan kaldıran açıklama. alibi bunlardan farklı olarak asıl anlamında 'olay anında başka yerdeydim' kanıtıdır, genel bir bahane değil."
+      },
+      {
+        "label": "Kılıf, sahte gerekçe",
+        "words": [
+          "pretext",
+          "pretense",
+          "guise",
+          "cop-out",
+          "rationalization"
+        ],
+        "note": "Gerçek nedeni örten uydurma gerekçe; alibi'nin 'bahane' anlamına yakın ama daha olumsuz."
+      }
+    ],
+    "antonyms": [
+      "confession",
+      "acknowledgment"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İtiraf",
+        "words": [
+          "confession",
+          "acknowledgment",
+          "atonement"
+        ],
+        "note": "Suçu ya da kusuru kabul etmek: alibi kendini temize çıkarırken bunlar sorumluluğu üstlenir."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a perfect alibi",
+        "translation": "kusursuz alibi"
+      },
+      {
+        "phrase": "an airtight alibi",
+        "translation": "çürütülemez alibi"
+      },
+      {
+        "phrase": "a solid alibi",
+        "translation": "sağlam alibi"
+      },
+      {
+        "phrase": "a false alibi",
+        "translation": "sahte alibi"
+      },
+      {
+        "phrase": "a convenient alibi",
+        "translation": "işine gelen bahane"
+      },
+      {
+        "phrase": "an alibi for",
+        "translation": "(…) için alibi / bahane"
+      },
+      {
+        "phrase": "alibi witness",
+        "translation": "alibi tanığı"
+      },
+      {
+        "phrase": "alibi defense",
+        "translation": "alibi savunması"
+      },
+      {
+        "phrase": "make up an alibi",
+        "translation": "alibi / bahane uydurmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Nobody could confirm his alibi that he was at the movies.",
+        "translation": "Kimse sinemada olduğu yönündeki alibisini doğrulayamadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He has an ironclad/perfect alibi. [=an alibi that cannot be proved false]",
+        "translation": "Çürütülemez/kusursuz bir alibisi var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She made up an alibi for why she missed the meeting.",
+        "translation": "Toplantıyı neden kaçırdığına dair bir bahane uydurdu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a student who always has a very creative alibi for undone homework or late papers",
+        "translation": "yapılmamış ödev ya da geç teslim edilen kâğıtlar için hep çok yaratıcı bir bahanesi olan öğrenci",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "He was able to prove an alibi which could not be shaken.",
+        "translation": "Sarsılmaz bir alibi kanıtlayabildi.",
+        "source": "Arthur Conan Doyle · The Sign of the Four",
+        "url": "https://www.gutenberg.org/ebooks/2097"
+      },
+      {
+        "quote": "Yes, used to carry punched tickets to prove an alibi if they arrested you for murder somewhere.",
+        "translation": "Evet, bir yerde cinayetten tutuklanırsan alibini kanıtlamak için delikli biletler taşırdı.",
+        "source": "James Joyce · Ulysses",
+        "url": "https://www.gutenberg.org/ebooks/4300"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Stay with me tonight, I'll be your alibi",
+        "translation": "Bu gece benimle kal, alibin ben olurum.",
+        "source": "Krewella · Alibi · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "plea": {
+    "kind": "noun",
+    "unit": "Hukuk ve suç",
+    "ipa": "/pliː/ · ABD /ˈpliː/",
+    "translation": "(isim) yalvarış, rica, çağrı · (hukuk) suçlamaya verilen cevap (suçlu/suçsuz beyanı) · bahane, gerekçe",
+    "definition": "Noun: a serious and emotional request for something; (law) a statement in which a person accused of a crime says in court that he or she is guilty or not guilty; a reason or excuse for committing a crime.",
+    "grammar": "çoğul: pleas · sayılabilir isim · a plea for (help/mercy), a plea to (someone) to do something · hukukta: enter a plea of guilty/not guilty, plea bargain, cop a plea · on the plea of (…) = (…) gerekçesiyle (eski/resmî) · fiili: plead (pleads, pleaded/pled).",
+    "forms": [
+      {
+        "word": "plead",
+        "kind": "fiil",
+        "translation": "yalvarmak, rica etmek; (mahkemede) savunma yapmak, suçlu/suçsuz olduğunu beyan etmek"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Yalvarış, rica",
+        "words": [
+          "appeal",
+          "entreaty",
+          "petition",
+          "supplication",
+          "prayer",
+          "cry"
+        ],
+        "note": "İçten ve ısrarlı istek. plea bunlar arasında en genel olanıdır; supplication ve entreaty daha edebî ve daha yalvarırcasınadır."
+      },
+      {
+        "label": "Bahane, gerekçe",
+        "words": [
+          "excuse",
+          "alibi",
+          "defense",
+          "justification",
+          "reason",
+          "apology"
+        ],
+        "note": "Kusuru hafifleten açıklama. plea'nın bu anlamı daha çok 'on the plea of' gibi kalıplarda görülür."
+      },
+      {
+        "label": "Kılıf",
+        "words": [
+          "pretext",
+          "pretense",
+          "rationalization",
+          "cop-out"
+        ],
+        "note": "Gerçek nedeni gizleyen gerekçe; plea nötr, bunlar suçlayıcı bir tondadır."
+      }
+    ],
+    "antonyms": [
+      "demand",
+      "refusal"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Talep",
+        "words": [
+          "demand",
+          "insistence",
+          "claim"
+        ],
+        "note": "Yalvarmak yerine hak iddia etmek: plea alttan alan, demand emreden bir tondadır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a plea for help",
+        "translation": "yardım çağrısı"
+      },
+      {
+        "phrase": "a plea for mercy",
+        "translation": "merhamet dileği"
+      },
+      {
+        "phrase": "an impassioned plea",
+        "translation": "tutkulu bir yakarış"
+      },
+      {
+        "phrase": "a desperate plea",
+        "translation": "çaresiz bir yalvarış"
+      },
+      {
+        "phrase": "a guilty plea",
+        "translation": "suçunu kabul beyanı"
+      },
+      {
+        "phrase": "enter a plea of not guilty",
+        "translation": "suçsuzluk beyanında bulunmak"
+      },
+      {
+        "phrase": "plea bargain",
+        "translation": "savcılıkla pazarlıklı anlaşma"
+      },
+      {
+        "phrase": "plea agreement",
+        "translation": "savunma anlaşması"
+      },
+      {
+        "phrase": "an insanity plea",
+        "translation": "akıl hastalığı savunması"
+      },
+      {
+        "phrase": "cop a plea",
+        "translation": "daha hafif ceza için suçu kabul etmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "We are making a plea to all companies to stop polluting the environment.",
+        "translation": "Tüm şirketlere çevreyi kirletmeyi bırakmaları için çağrıda bulunuyoruz.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "No one heard his pleas for help.",
+        "translation": "Yardım çığlıklarını kimse duymadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the prisoner's passionate/desperate/fervent plea for mercy",
+        "translation": "mahkûmun tutkulu/çaresiz/hararetli merhamet yakarışı",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The defendant entered a plea of not guilty.",
+        "translation": "Sanık suçsuz olduğunu beyan etti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He murdered his wife and got off on an insanity plea. [=the court said that he was not guilty because he was insane]",
+        "translation": "Karısını öldürdü ve akıl hastalığı savunmasıyla yırttı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the captive made an impassioned plea for his life to be spared",
+        "translation": "esir, hayatının bağışlanması için tutkulu bir yakarışta bulundu",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "my only plea is that I've been overworked lately",
+        "translation": "tek bahanem son zamanlarda çok yoruldum olması",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "We excused her, to a certain extent, on the plea of ill-health: she was dwindling and fading before our eyes.",
+        "translation": "Onu, belli ölçüde sağlığının kötülüğünü gerekçe göstererek hoş gördük: gözümüzün önünde eriyip soluyordu.",
+        "source": "Emily Brontë · Wuthering Heights",
+        "url": "https://www.gutenberg.org/ebooks/768"
+      },
+      {
+        "quote": "Miss Fairfax’s recent illness had offered a fair plea for Mrs.",
+        "translation": "Miss Fairfax'ın yakın zamandaki hastalığı Mrs. için makul bir gerekçe sunmuştu.",
+        "source": "Jane Austen · Emma",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "coercion": {
+    "kind": "noun",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/kəʊˈɜːʃən/ · ABD /koʊˈɚʃən/",
+    "translation": "(isim) zorlama, baskı, cebir (güç ya da tehditle bir şeyi yaptırma)",
+    "definition": "Noun: the act of making someone do something by using force or threats; the use of power to impose one's will on another.",
+    "grammar": "sayılamaz isim · by/under coercion, without coercion, use coercion to do something · fiili: coerce (coerces, coerced, coercing), çoğunlukla coerce someone into doing something · sıfatı: coercive · resmî, hukuk ve siyaset dilinde yaygın.",
+    "forms": [
+      {
+        "word": "coerce",
+        "kind": "fiil",
+        "translation": "zorlamak, baskıyla yaptırmak",
+        "example": {
+          "quote": "He was coerced into signing the confession.",
+          "translation": "İtirafı imzalamaya zorlandı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "coercive",
+        "kind": "sıfat",
+        "translation": "zorlayıcı, baskıcı"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Zorlama, baskı",
+        "words": [
+          "compulsion",
+          "constraint",
+          "duress",
+          "force",
+          "pressure",
+          "arm-twisting"
+        ],
+        "note": "Birini istemediği şeyi yapmaya sürüklemek. coercion tehdit ya da güçle zorlamayı vurgular; duress özellikle hukukta baskı altında verilen rıza için kullanılır."
+      },
+      {
+        "label": "Gözdağı",
+        "words": [
+          "intimidation",
+          "bullying",
+          "browbeating",
+          "threat",
+          "menace"
+        ],
+        "note": "Korku salarak boyun eğdirme; coercion bunun sonucunda birine bir şeyi yaptırmaktır."
+      }
+    ],
+    "antonyms": [
+      "consent",
+      "persuasion",
+      "agreement"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Rıza",
+        "words": [
+          "agreement",
+          "approval",
+          "consent",
+          "permission"
+        ],
+        "note": "Kişinin kendi isteğiyle onay vermesi: coercion'ın tam karşıtı."
+      },
+      {
+        "label": "İkna",
+        "words": [
+          "convincing",
+          "persuasion",
+          "reason",
+          "suasion"
+        ],
+        "note": "Zorla değil, akılla ve söyleyerek yönlendirmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "physical coercion",
+        "translation": "fiziksel baskı"
+      },
+      {
+        "phrase": "economic coercion",
+        "translation": "ekonomik baskı"
+      },
+      {
+        "phrase": "political coercion",
+        "translation": "siyasi baskı"
+      },
+      {
+        "phrase": "sexual coercion",
+        "translation": "cinsel zorlama"
+      },
+      {
+        "phrase": "psychological coercion",
+        "translation": "psikolojik baskı"
+      },
+      {
+        "phrase": "military coercion",
+        "translation": "askerî zorlama"
+      },
+      {
+        "phrase": "by/under coercion",
+        "translation": "baskı altında / zorla"
+      },
+      {
+        "phrase": "without coercion",
+        "translation": "zorlama olmaksızın"
+      },
+      {
+        "phrase": "use coercion",
+        "translation": "zor kullanmak, baskı uygulamak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "They used coercion to obtain the confession.",
+        "translation": "İtirafı almak için baskı kullandılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Soldiers coerced the residents into giving them food.",
+        "translation": "Askerler halkı zorla yiyecek vermeye mecbur bıraktı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a promise obtained by coercion is never binding",
+        "translation": "zorlamayla alınmış bir söz asla bağlayıcı değildir",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "While you looked so, I should be certain that whatever charter you might grant under coercion, your first act, when released, would be to violate its conditions.",
+        "translation": "Sen öyle bakarken, baskı altında hangi güvenceyi versen, serbest kaldığında ilk işinin onun şartlarını çiğnemek olacağından emin olurdum.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "For there was then no government by Coercion, but only by Doctrine, and Perswading.",
+        "translation": "Çünkü o zamanlar zorlamayla yönetim yoktu; yalnızca öğreti ve ikna vardı.",
+        "source": "Thomas Hobbes · Leviathan",
+        "url": "https://www.gutenberg.org/ebooks/3207"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "tread": {
+    "kind": "verb · noun",
+    "unit": "Hareket ve değişim",
+    "ipa": "/ˈtrɛd/ · ABD /ˈtrɛd/",
+    "translation": "(fiil) yürümek, basmak, çiğnemek, ezmek · (isim) ayak sesi, yürüyüş tarzı, lastik sırtı/diş deseni, taban deseni, merdiven basamağı",
+    "definition": "Verb: to walk; to walk on or along something; to form a path by walking; to crush or press something with your feet. Noun: the part of a tire or shoe that touches the ground, the part of a stair that you step on, or the way someone walks or the sound made by walking.",
+    "grammar": "Düzensiz fiil: tread – trod – trodden (ABD'de trod da kullanılır); treads, treading · geçişsiz (tread on the grass) ve geçişli (tread a path, tread grapes) kullanılır · tread on/upon + şey: üstüne basmak · mecazen tread carefully/lightly: dikkatli ilerlemek · isim olarak sayılabilir (treads) ama 'ayak sesi' anlamında genelde tekil: a heavy tread",
+    "forms": [
+      {
+        "word": "trod",
+        "kind": "fiil (geçmiş zaman)",
+        "translation": "bastı, yürüdü",
+        "example": {
+          "quote": "They slowly trod back to the camp.",
+          "translation": "Yavaş yavaş kampa geri yürüdüler.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "trodden",
+        "kind": "fiil (geçmiş ortaç)",
+        "translation": "basılmış, çiğnenmiş",
+        "example": {
+          "quote": "Countless footsteps have trodden a path to their door.",
+          "translation": "Sayısız ayak izi kapılarına giden bir patika açmış.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "retread",
+        "kind": "isim",
+        "translation": "kaplama lastik"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Yürümek",
+        "words": [
+          "walk",
+          "step",
+          "pad",
+          "traipse",
+          "stride",
+          "stroll"
+        ],
+        "note": "Hepsi yürümeyi anlatır; tread ayağı yere basış biçimini öne çıkarır, çoğu zaman dikkatli ya da ağır bir yürüyüş sezdirir."
+      },
+      {
+        "label": "Ezmek, çiğnemek",
+        "words": [
+          "trample",
+          "tromp",
+          "stomp",
+          "tramp"
+        ],
+        "note": "Ayakla bastırıp ezme anlamında tread'e yakındır; trample daha sert ve zarar vericidir."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "tread carefully / lightly",
+        "translation": "dikkatli / ihtiyatlı davranmak"
+      },
+      {
+        "phrase": "tread water",
+        "translation": "ayakta su çiğnemek; yerinde saymak"
+      },
+      {
+        "phrase": "tread on someone's toes",
+        "translation": "birinin alanına girip onu kızdırmak"
+      },
+      {
+        "phrase": "tread the boards",
+        "translation": "sahnede oyunculuk yapmak"
+      },
+      {
+        "phrase": "tread on the grass",
+        "translation": "çimlere basmak"
+      },
+      {
+        "phrase": "tread a fine line",
+        "translation": "ince bir çizgide yürümek"
+      },
+      {
+        "phrase": "heavy tread",
+        "translation": "ağır ayak sesi"
+      },
+      {
+        "phrase": "soft / light tread",
+        "translation": "hafif ayak sesi"
+      },
+      {
+        "phrase": "measured tread",
+        "translation": "ölçülü adımlar"
+      },
+      {
+        "phrase": "tire tread",
+        "translation": "lastik diş deseni"
+      },
+      {
+        "phrase": "tread warily",
+        "translation": "tedbirli adım atmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Don't tread on the grass.",
+        "translation": "Çimlere basmayın.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He has gone where others fear to tread. [=he has done things that other people are afraid to do]",
+        "translation": "Başkalarının girmeye cesaret edemediği yerlere gitti. [= başkalarının yapmaya korktuğu şeyleri yaptı]",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "If you're thinking about asking for a raise, I advise you to tread lightly. [=to proceed carefully]",
+        "translation": "Zam istemeyi düşünüyorsan sana dikkatli ilerlemeni öneririm.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The company is treading a fine line between tradition and innovation.",
+        "translation": "Şirket gelenek ile yenilik arasında ince bir çizgide yürüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "treading grapes for wine",
+        "translation": "şarap için üzüm çiğnemek",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I'm just treading water financially right now.",
+        "translation": "Maddi olarak şu an sadece yerimde sayıyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The treads of the tires were badly worn.",
+        "translation": "Lastiklerin diş desenleri iyice aşınmıştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a light/heavy tread [=step]",
+        "translation": "hafif / ağır ayak sesi",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "In the middle of the night he heard a soft tread pass his door, so he rose and, looking out, was surprised to see his cousin walking very stealthily along the passage until she disappeared into your dressing-room.",
+        "translation": "Gecenin ortasında kapısının önünden geçen hafif bir ayak sesi duydu; kalkıp dışarı baktığında kuzeninin koridorda son derece sinsi adımlarla yürüyüp sizin soyunma odanıza girerek gözden kaybolduğunu görünce şaşırdı.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      },
+      {
+        "quote": "There he paused, hearing the slow heavy tread of the policeman on the pavement outside and seeing the flash of the bull’s-eye reflected in the window.",
+        "translation": "Orada durakladı; dışarıdaki kaldırımda polisin ağır ve yavaş ayak seslerini duyuyor, penceredeki fener ışığının yansımasını görüyordu.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "It made me unhappy, because I was afraid of treading on it.",
+        "translation": "Beni mutsuz etti, çünkü ona basmaktan korkuyordum.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Fools rush in / Where angels fear to tread",
+        "translation": "Aptallar atılır içeri, melekler adım atmaya çekindiği yere.",
+        "source": "Disclosure · Where Angels Fear To Tread · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkı Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "tinge": {
+    "kind": "noun · verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈtɪndʒ/ · ABD /ˈtɪndʒ/",
+    "translation": "(isim) hafif renk tonu, ince bir iz, azıcık (his, nitelik) · (fiil) hafifçe renklendirmek; (duygu/nitelik) bir iz katmak, sindirmek",
+    "definition": "Noun: a slight color, flavor, or quality. Verb: to give a small amount of color to something; to give a small amount of some quality to something.",
+    "grammar": "tinges, tinged, tingeing/tinging · isim sayılabilir: a tinge of regret · fiil geçişlidir, çoğunlukla edilgen: be tinged with sadness / sarcasm; be tinged in yellow · a tinge of + isim: bir tutam, hafif bir iz",
+    "forms": [
+      {
+        "word": "tinged",
+        "kind": "sıfat",
+        "translation": "hafif renk/iz taşıyan",
+        "example": {
+          "quote": "The sky was tinged with red.",
+          "translation": "Gökyüzü hafif bir kızıllıkla boyanmıştı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Renk tonu",
+        "words": [
+          "cast",
+          "color",
+          "hue",
+          "shade",
+          "tint",
+          "tone",
+          "tincture"
+        ],
+        "note": "tinge çok hafif, neredeyse fark edilmeyen bir renk ya da ize işaret eder; hue/shade genel bir renk tonudur."
+      },
+      {
+        "label": "Renklendirmek",
+        "words": [
+          "color",
+          "dye",
+          "stain",
+          "tint",
+          "tincture",
+          "pigment"
+        ],
+        "note": "Fiil olarak tinge sadece azıcık renk verir; dye ve stain daha kalıcı ve belirgin renklendirmedir."
+      }
+    ],
+    "antonyms": [
+      "decolorize"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Rengi gidermek",
+        "words": [
+          "decolorize",
+          "blanch",
+          "bleach",
+          "whiten"
+        ],
+        "note": "Webster'ın zıt ve yakın zıt sözcükleri: tinge renk eklerken bunlar rengi alır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a tinge of sadness / regret",
+        "translation": "hafif bir hüzün / pişmanlık"
+      },
+      {
+        "phrase": "a tinge of colour",
+        "translation": "hafif bir renk"
+      },
+      {
+        "phrase": "a slight tinge",
+        "translation": "belli belirsiz bir ton"
+      },
+      {
+        "phrase": "a faint tinge",
+        "translation": "silik bir iz"
+      },
+      {
+        "phrase": "reddish tinge",
+        "translation": "kırmızımsı ton"
+      },
+      {
+        "phrase": "bluish tinge",
+        "translation": "mavimsi ton"
+      },
+      {
+        "phrase": "tinged with sarcasm",
+        "translation": "hafif alaycı"
+      },
+      {
+        "phrase": "tinged with red",
+        "translation": "hafif kızıl"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "showing a tinge of color",
+        "translation": "hafif bir renk belirtisi gösteren",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "dark hair with reddish tinges",
+        "translation": "kızıl yansımalı koyu saç",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a tinge [=hint] of mystery/regret",
+        "translation": "hafif bir gizem / pişmanlık havası",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The ink tinged his fingers blue.",
+        "translation": "Mürekkep parmaklarını hafifçe maviye boyadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her days were tinged with sadness.",
+        "translation": "Günlerine hafif bir hüzün siniyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a comment tinged with sarcasm [=a somewhat sarcastic comment]",
+        "translation": "hafif alaycı bir yorum",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "there's a bluish tinge to your lips—you must be freezing!",
+        "translation": "Dudakların morarmış gibi, çok üşümüş olmalısın!",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "For a moment he had staggered and nearly fallen, but the brandy brought a tinge of colour into his cheeks, and he sat staring with frightened eyes at his accuser.",
+        "translation": "Bir an sendeleyip neredeyse düşecekti, ama konyak yanaklarına biraz renk getirdi ve korku dolu gözlerle suçlayıcısına bakakaldı.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      },
+      {
+        "quote": "It was with a feeling of personal pride that I could see a faint tinge of colour steal back into the pallid cheeks and lips.",
+        "translation": "Solgun yanaklara ve dudaklara yavaş yavaş hafif bir rengin geri döndüğünü görmek bana kişisel bir gurur verdi.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "The secret lay in the tinge of recklessness imparted to his career and character by the sense that he had been made to miss his true destiny through the prejudices of his family.",
+        "translation": "Sır, ailesinin önyargıları yüzünden gerçek kaderini kaçırdığı duygusunun kariyerine ve karakterine kattığı hafif pervasızlık tonunda yatıyordu.",
+        "source": "Thomas Hardy · Tess of the d'Urbervilles: A Pure Woman",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

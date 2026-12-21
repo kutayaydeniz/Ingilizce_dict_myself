@@ -10992,5 +10992,1165 @@
     ],
     "lyrics": [],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "notable": {
+    "kind": "adjective · noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/ˈnoʊtəbəl/ · ABD /ˈnoʊtəbəl/",
+    "translation": "(sıfat) dikkate değer, kayda değer; saygın, tanınmış · (isim) ünlü kişi, önde gelen isim",
+    "definition": "Adjective: unusual and worth noticing; very successful or respected. Noun: a famous or important person.",
+    "grammar": "more notable, most notable · sıfat: a notable example/exception/achievement, notable for (something) · isim sayılabilir, çoğunlukla çoğul: notables (ünlüler, ileri gelenler) · 'noticeable' (göze çarpan) ile karıştırılmasın; notable olumlu bir değer taşır.",
+    "forms": [
+      {
+        "word": "notably",
+        "kind": "zarf",
+        "translation": "özellikle, dikkate değer biçimde",
+        "example": {
+          "quote": "The report was notably silent on the subject.",
+          "translation": "Rapor bu konuda dikkat çekici biçimde sessiz kaldı.",
+          "source": "Wordroom"
+        }
+      },
+      {
+        "word": "notability",
+        "kind": "isim",
+        "translation": "tanınmışlık, önem"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Seçkin, tanınmış",
+        "words": [
+          "distinguished",
+          "eminent",
+          "illustrious",
+          "outstanding",
+          "prestigious",
+          "preeminent"
+        ],
+        "note": "Saygınlık ve başarı vurgular; notable bunlardan daha yumuşak, 'adı anılmaya değer' demektir."
+      },
+      {
+        "label": "Anılmaya değer",
+        "words": [
+          "memorable",
+          "noteworthy",
+          "remarkable",
+          "mentionable",
+          "citable"
+        ],
+        "note": "Bir şeyin söz etmeye değer olduğunu söyler; notable en çok noteworthy'ye yakındır."
+      },
+      {
+        "label": "Ünlü kişi (isim)",
+        "words": [
+          "celebrity",
+          "figure",
+          "luminary",
+          "personage",
+          "VIP",
+          "star"
+        ],
+        "note": "notable isim olarak ünlüden çok 'önemli, tanınmış kişi' demektir; çoğunlukla çoğul kullanılır."
+      }
+    ],
+    "antonyms": [
+      "unremarkable",
+      "ordinary",
+      "insignificant",
+      "obscure"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Sıradan",
+        "words": [
+          "average",
+          "ordinary",
+          "routine",
+          "run-of-the-mill",
+          "unexceptional"
+        ],
+        "note": "Hiçbir özelliğiyle öne çıkmayan."
+      },
+      {
+        "label": "Önemsiz, bilinmeyen",
+        "words": [
+          "insignificant",
+          "minor",
+          "unimportant",
+          "obscure",
+          "unsung"
+        ],
+        "note": "Önem ya da tanınmışlık bakımından geride kalan."
+      },
+      {
+        "label": "Unutulur",
+        "words": [
+          "forgettable",
+          "unmemorable",
+          "unremarkable"
+        ],
+        "note": "Webster'ın zıt anlamlıları: akılda kalmayan."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "notable exception",
+        "translation": "dikkate değer istisna"
+      },
+      {
+        "phrase": "notable example",
+        "translation": "dikkat çekici örnek"
+      },
+      {
+        "phrase": "notable achievement",
+        "translation": "kayda değer başarı"
+      },
+      {
+        "phrase": "notable feature",
+        "translation": "öne çıkan özellik"
+      },
+      {
+        "phrase": "notable for",
+        "translation": "…-i ile tanınan"
+      },
+      {
+        "phrase": "notable absence",
+        "translation": "göze çarpan eksiklik"
+      },
+      {
+        "phrase": "notable success",
+        "translation": "dikkate değer başarı"
+      },
+      {
+        "phrase": "local notables",
+        "translation": "yerel ileri gelenler"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "a notable example/improvement",
+        "translation": "dikkate değer bir örnek / gelişme",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "There are a few notable exceptions.",
+        "translation": "Dikkate değer birkaç istisna var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a notable author",
+        "translation": "tanınmış, saygın bir yazar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The guest list included such notables as the President and First Lady.",
+        "translation": "Davetli listesinde Başkan ve First Lady gibi önde gelen isimler vardı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They introduced her to all the local notables.",
+        "translation": "Onu yöredeki bütün ileri gelenlerle tanıştırdılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a panel made up of notable authorities on the virus",
+        "translation": "virüs konusunda saygın uzmanlardan oluşan bir panel",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "London was startled by a crime of singular ferocity and rendered all the more notable by the high position of the victim.",
+        "translation": "Londra, eşine az rastlanır bir vahşetteki bir cinayetle sarsıldı; kurbanın yüksek mevkii de olayı daha da dikkat çekici kıldı.",
+        "source": "Robert Louis Stevenson · The strange case of Dr. Jekyll and Mr. Hyde",
+        "url": "https://www.gutenberg.org/ebooks/43"
+      },
+      {
+        "quote": "at which Russian notables and his own would mingle",
+        "translation": "Rus ileri gelenleriyle kendi adamlarının bir araya geleceği",
+        "source": "graf Leo Tolstoy · War and Peace",
+        "url": "https://www.gutenberg.org/ebooks/2600"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "imbue": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ɪmˈbjuː/ · ABD /ɪmˈbjuː/",
+    "translation": "(fiil) aşılamak, doldurmak, (bir duygu ya da nitelikle) yüklemek, işlemek",
+    "definition": "To cause (someone or something) to be deeply affected by a feeling or to have a certain quality.",
+    "grammar": "imbues, imbued, imbuing · geçişli fiil · imbue someone/something with something · çoğunlukla edilgen: be imbued with (…ile dolu olmak) · resmî ve yazı dili.",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Aşılamak",
+        "words": [
+          "inculcate",
+          "infuse",
+          "ingrain",
+          "instill",
+          "implant"
+        ],
+        "note": "Bir düşünceyi ya da değeri yerleştirmek; imbue ise kişiyi ya da şeyi o niteliğe bürüyüp doldurur."
+      },
+      {
+        "label": "Doldurmak, sinmek",
+        "words": [
+          "steep",
+          "suffuse",
+          "saturate",
+          "permeate",
+          "pervade",
+          "fill"
+        ],
+        "note": "Bir şeyin her yerine yayılmak; imbue bu yayılmayı çoğunlukla duygu ya da değer için kullanır."
+      },
+      {
+        "label": "Yatırım yapmak, donatmak",
+        "words": [
+          "endue",
+          "invest",
+          "charge",
+          "animate",
+          "invigorate"
+        ],
+        "note": "Birine bir nitelik ya da güç vermek."
+      }
+    ],
+    "antonyms": [
+      "deprive",
+      "divest",
+      "strip"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Yoksun bırakmak",
+        "words": [
+          "deprive",
+          "divest",
+          "strip",
+          "empty",
+          "remove"
+        ],
+        "note": "Webster'ın yakın zıtları: bir niteliği almak, boşaltmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "imbue with meaning",
+        "translation": "anlamla doldurmak"
+      },
+      {
+        "phrase": "imbue someone with confidence",
+        "translation": "birine güven aşılamak"
+      },
+      {
+        "phrase": "be imbued with",
+        "translation": "…ile dolu olmak"
+      },
+      {
+        "phrase": "imbued with a sense of",
+        "translation": "…duygusuyla dolu"
+      },
+      {
+        "phrase": "imbue with significance",
+        "translation": "önem kazandırmak"
+      },
+      {
+        "phrase": "imbue a work with",
+        "translation": "bir esere … katmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "A feeling of optimism imbues her works.",
+        "translation": "Eserlerine bir iyimserlik duygusu sinmiş.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "His war experiences imbued in him [=caused him to feel] a strong sense of patriotism.",
+        "translation": "Savaş deneyimleri ona güçlü bir vatanseverlik duygusu aşıladı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "His war experiences imbued him with a strong sense of patriotism.",
+        "translation": "Savaş deneyimleri ona güçlü bir vatanseverlik duygusu aşıladı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was imbued with a strong sense of patriotism. [=he felt very patriotic]",
+        "translation": "Güçlü bir vatanseverlik duygusuyla doluydu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "her training at the school for the deaf imbued her with a sense of purpose that she had never known before",
+        "translation": "işitme engelliler okulundaki eğitimi ona daha önce hiç tanımadığı bir amaç duygusu kazandırdı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "I have described myself as always having been imbued with a fervent longing to penetrate the secrets of nature.",
+        "translation": "Kendimi, doğanın sırlarına nüfuz etmeye dair ateşli bir özlemle hep dolu biri olarak anlattım.",
+        "source": "Mary Wollstonecraft Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      },
+      {
+        "quote": "But, imbued from her childhood with a brooding sense of wrong, and an inveterate hatred of a class, opportunity had developed her into a tigress.",
+        "translation": "Ama çocukluğundan beri içine işlemiş kasvetli bir haksızlık duygusu ve bir sınıfa karşı kökleşmiş bir nefretle dolu olan bu kadını fırsat bir dişi kaplana dönüştürmüştü.",
+        "source": "Charles Dickens · A Tale of Two Cities",
+        "url": "https://www.gutenberg.org/ebooks/98"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Fog imbued with light and emptiness",
+        "translation": "Işık ve boşlukla dolmuş sis",
+        "source": "The Microphones · Microphones in 2020 · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "subservience": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/səbˈsɚviəns/ · ABD /səbˈsɚvijəns/",
+    "translation": "(isim) boyun eğmişlik, itaatkârlık, dalkavukça bağımlılık; (biri ya da bir şey karşısında) ikinci planda kalma",
+    "definition": "The state of being very willing or too willing to obey someone else, or of being less important than something or someone else (from the adjective subservient).",
+    "grammar": "Sayılamaz isim · subservience to someone/something (…e boyun eğme) · sıfatı subservient (be subservient to) · olumsuz çağrışımlı: gereğinden fazla itaat. Webster Learner's'da ayrı madde değil, subservient maddesinin türevi.",
+    "forms": [
+      {
+        "word": "subservient",
+        "kind": "sıfat",
+        "ipa": "/səbˈsɚvijənt/",
+        "translation": "boyun eğen, itaatkâr; ikinci planda olan",
+        "example": {
+          "quote": "She refused to be subservient to her husband.",
+          "translation": "Kocasına boyun eğmeyi reddetti.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Dalkavukluk",
+        "words": [
+          "servility",
+          "obsequiousness",
+          "submissiveness",
+          "docility"
+        ],
+        "note": "Webster'a göre servility ve obsequiousness yakın anlamlıdır; subservience daha çok güç ilişkisindeki boyun eğişi anlatır."
+      },
+      {
+        "label": "İtaat",
+        "words": [
+          "obedience",
+          "deference",
+          "compliance",
+          "submission"
+        ],
+        "note": "Daha nötr sözcükler; subservience'ta aşırılık ve gönülsüzlük tonu vardır."
+      }
+    ],
+    "antonyms": [
+      "independence",
+      "dominance",
+      "assertiveness"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Bağımsızlık ve baskınlık",
+        "words": [
+          "independence",
+          "dominance",
+          "assertiveness",
+          "defiance",
+          "autonomy"
+        ],
+        "note": "Boyun eğmenin karşıtı: kendi sözünü geçirmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "complete subservience",
+        "translation": "tam bir boyun eğiş"
+      },
+      {
+        "phrase": "political subservience",
+        "translation": "siyasi bağımlılık"
+      },
+      {
+        "phrase": "total subservience",
+        "translation": "mutlak itaat"
+      },
+      {
+        "phrase": "female subservience",
+        "translation": "kadının boyun eğmişliği"
+      },
+      {
+        "phrase": "blind subservience",
+        "translation": "körü körüne itaat"
+      },
+      {
+        "phrase": "subservience to",
+        "translation": "…e boyun eğme"
+      },
+      {
+        "phrase": "abject subservience",
+        "translation": "sefil bir boyun eğiş"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She left her first husband because he wanted a subservient [=submissive] wife.",
+        "translation": "İlk kocasını, itaatkâr bir eş istediği için terk etti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She refused to take/accept/play a subservient role in their marriage.",
+        "translation": "Evliliklerinde ikinci plandaki bir rolü üstlenmeyi reddetti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He believes that rights of individuals should be subservient to the rights of society as a whole.",
+        "translation": "Bireylerin haklarının bir bütün olarak toplumun haklarına tabi olması gerektiğine inanıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "There was hardly ever so much unanimity among them as in the opinion that Lydgate was an arrogant young fellow, and yet ready for the sake of ultimately predominating to show a crawling subservience to Bulstrode.",
+        "translation": "Aralarında hiçbir şeyde bu kadar fikir birliği yoktu: Lydgate küstah bir gençti, üstelik sonunda baskın çıkmak uğruna Bulstrode’a sürünürcesine boyun eğmeye de hazırdı.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      {
+        "quote": "Here, as elsewhere, he was surrounded by an atmosphere of subservience to his wealth, and being in the habit of lording it over these people, he treated them with absent-minded contempt.",
+        "translation": "Burada da her yerde olduğu gibi, servetine karşı bir boyun eğişin ortasındaydı; bu insanlara hükmetmeye alışık olduğundan onlara dalgın bir küçümsemeyle davranıyordu.",
+        "source": "graf Leo Tolstoy · War and Peace",
+        "url": "https://www.gutenberg.org/ebooks/2600"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "No more subservience",
+        "translation": "Artık boyun eğmek yok",
+        "source": "Arch Enemy · The World Is Yours · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "complementary": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˌkɑːmpləˈmentəri/ · ABD /ˌkɑːmpləˈmɛntəri/",
+    "translation": "(sıfat) tamamlayıcı, birbirini bütünleyen, uyumlu; (tıp) alternatif, tamamlayıcı",
+    "definition": "Completing something else or making it better; used of two things when each adds something to the other; going together well; not traditional.",
+    "grammar": "more complementary, most complementary · complementary to (…i tamamlayan) · iki şey arasında karşılıklı ilişki anlatır · DİKKAT: complimentary (iltifat dolu; bedava) ile karıştırılır; Türkçede 'complementary breakfast' diye yazılan şey genelde complimentary'dir.",
+    "forms": [
+      {
+        "word": "complement",
+        "kind": "isim · fiil",
+        "translation": "tamamlayıcı unsur; tamamlamak"
+      },
+      {
+        "word": "complementarity",
+        "kind": "isim",
+        "translation": "tamamlayıcılık"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Birbirini bütünleyen",
+        "words": [
+          "correlative",
+          "reciprocal",
+          "supplemental",
+          "supplementary"
+        ],
+        "note": "Webster: bir şeyin diğerini tamamladığı ilişki; supplementary ise sadece eklenen şeydir, complementary karşılıklı bütünlüğü vurgular."
+      },
+      {
+        "label": "Uyumlu, iş birliği içinde",
+        "words": [
+          "cooperative",
+          "mutual",
+          "symbiotic",
+          "combined",
+          "joint"
+        ],
+        "note": "Birlikte iyi çalışma anlamına yaklaşır."
+      }
+    ],
+    "antonyms": [
+      "noncomplementary",
+      "conflicting",
+      "incompatible"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Uyumsuz",
+        "words": [
+          "noncomplementary",
+          "nonreciprocal",
+          "conflicting",
+          "incompatible"
+        ],
+        "note": "Birbirini tamamlamayan ya da çatışan."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "complementary colors",
+        "translation": "tamamlayıcı renkler"
+      },
+      {
+        "phrase": "complementary medicine",
+        "translation": "tamamlayıcı tıp"
+      },
+      {
+        "phrase": "complementary therapies",
+        "translation": "tamamlayıcı tedaviler"
+      },
+      {
+        "phrase": "complementary roles",
+        "translation": "birbirini tamamlayan roller"
+      },
+      {
+        "phrase": "complementary strand",
+        "translation": "tamamlayıcı iplik (DNA)"
+      },
+      {
+        "phrase": "complementary skills",
+        "translation": "birbirini bütünleyen beceriler"
+      },
+      {
+        "phrase": "mutually complementary",
+        "translation": "karşılıklı olarak tamamlayıcı"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She wore a new outfit with a complementary scarf.",
+        "translation": "Yeni kıyafetini ona yakışan bir eşarpla tamamlamıştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The print and online publications are complementary, not competitive.",
+        "translation": "Basılı ve çevrimiçi yayınlar birbirinin rakibi değil, tamamlayıcısı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The company owes its success to the complementary talents of its co-owners.",
+        "translation": "Şirket başarısını ortaklarının birbirini tamamlayan yeteneklerine borçlu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "My spouse and I have complementary goals.",
+        "translation": "Eşimle benim hedeflerimiz birbirini tamamlıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "complementary flavors",
+        "translation": "birbirine yakışan tatlar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "complementary medicine [=alternative medicine; methods of healing or treating disease that are different from the usual methods taught in Western medical schools]",
+        "translation": "tamamlayıcı tıp",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the complementary contributions of the cooking and cleanup committees were essential to the success of the church barbecue",
+        "translation": "yemek ve temizlik komitelerinin birbirini tamamlayan katkıları kilise mangalının başarısı için şarttı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A sceptic who adheres to a believer is as simple as the law of complementary colors.",
+        "translation": "Bir inançlıya bağlanan şüpheci, tamamlayıcı renkler yasası kadar basittir.",
+        "source": "Victor Hugo · Les Misérables",
+        "url": "https://www.gutenberg.org/ebooks/135"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I don't understand about complementary colors",
+        "translation": "Tamamlayıcı renkler konusunu anlamıyorum",
+        "source": "Fiona Apple · Red Red Red · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "intrinsic": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ɪnˈtrɪnzɪk/ · ABD /ɪnˈtrɪnzɪk/",
+    "translation": "(sıfat) içsel, doğuştan gelen, özünde olan, asıl",
+    "definition": "Belonging to the essential nature of a thing; occurring as a natural part of something.",
+    "grammar": "Dereceli kullanılmaz, çoğunlukla isimden önce gelir · intrinsic to (…e özgü, …in ayrılmaz parçası) · zıddı extrinsic · intrinsic motivation (içsel güdülenme), intrinsic value (öz değer).",
+    "forms": [
+      {
+        "word": "intrinsically",
+        "kind": "zarf",
+        "ipa": "/ɪnˈtrɪnzɪkli/",
+        "translation": "özünde, doğası gereği",
+        "example": {
+          "quote": "an intrinsically difficult language",
+          "translation": "doğası gereği zor bir dil",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Doğuştan, özünde",
+        "words": [
+          "inherent",
+          "innate",
+          "inborn",
+          "inbred",
+          "natural",
+          "native"
+        ],
+        "note": "Bir şeyin ayrılmaz niteliği; intrinsic özellikle 'dışarıdan gelmeyen, öz' vurgusu taşır."
+      },
+      {
+        "label": "Ayrılmaz, temel",
+        "words": [
+          "essential",
+          "integral",
+          "constitutive",
+          "built-in",
+          "fundamental"
+        ],
+        "note": "Bütünün olmazsa olmaz parçası."
+      },
+      {
+        "label": "Yerleşmiş",
+        "words": [
+          "ingrained",
+          "deep-rooted",
+          "hardwired",
+          "immanent"
+        ],
+        "note": "İçine işlemiş, kökleşmiş."
+      }
+    ],
+    "antonyms": [
+      "extrinsic",
+      "extraneous",
+      "adventitious"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Dışsal",
+        "words": [
+          "extrinsic",
+          "extraneous",
+          "adventitious",
+          "external",
+          "superficial"
+        ],
+        "note": "Dışarıdan gelen ya da özün parçası olmayan."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "intrinsic value",
+        "translation": "öz değer"
+      },
+      {
+        "phrase": "intrinsic motivation",
+        "translation": "içsel güdülenme"
+      },
+      {
+        "phrase": "intrinsic worth",
+        "translation": "asıl değer"
+      },
+      {
+        "phrase": "intrinsic factor",
+        "translation": "içsel etken"
+      },
+      {
+        "phrase": "intrinsic nature",
+        "translation": "öz doğa"
+      },
+      {
+        "phrase": "intrinsic to",
+        "translation": "…in ayrılmaz parçası"
+      },
+      {
+        "phrase": "intrinsic interest",
+        "translation": "doğal ilgi"
+      },
+      {
+        "phrase": "intrinsic properties",
+        "translation": "öz nitelikler"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "the intrinsic value of a gem",
+        "translation": "bir mücevherin öz değeri",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the intrinsic brightness of a star",
+        "translation": "bir yıldızın öz parlaklığı",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "intrinsic beauty",
+        "translation": "içsel güzellik",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Creativity is intrinsic to human nature.",
+        "translation": "Yaratıcılık insan doğasının ayrılmaz parçasıdır.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the question of whether people have an intrinsic sense of right and wrong",
+        "translation": "insanların doğuştan bir doğru-yanlış duygusu olup olmadığı sorusu",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "It was almost foreign to her intrinsic nature.",
+        "translation": "Bu, onun öz doğasına neredeyse yabancıydı.",
+        "source": "Thomas Hardy · Far from the Madding Crowd",
+        "url": "https://www.gutenberg.org/ebooks/27"
+      },
+      {
+        "quote": "I wonder if there is real intrinsic beauty in the old soup-plates, beer-mugs, and candle-snuffers that we prize so now, or if it is only the halo of age glowing around them that gives them their charms in our eyes.",
+        "translation": "Şimdi bu kadar değer verdiğimiz eski çorba tabaklarında, bira kupalarında ve mum söndürücülerde gerçek bir içsel güzellik mi var, yoksa gözümüzde onlara cazibe veren yalnızca çevrelerinde parlayan yaşlılık haresi mi, merak ediyorum.",
+        "source": "Jerome K. Jerome · Three men in a boat (to say nothing of the dog)",
+        "url": "https://www.gutenberg.org/ebooks/308"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "tenet": {
+    "kind": "noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈtenət/ · ABD /ˈtɛnət/",
+    "translation": "ilke, temel inanç, öğreti",
+    "definition": "A belief or idea that is very important to a group.",
+    "grammar": "çoğul: tenets · sayılabilir isim · resmî dil · genelde çoğul kullanılır: the tenets of a religion · tipik kalıp: tenet of + grup/öğreti (the tenets of Islam), basic/central/key tenet · 'tenant' (kiracı) ile karıştırılmamalı.",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "İlke ve inanç",
+        "words": [
+          "principle",
+          "belief",
+          "doctrine",
+          "creed",
+          "dogma"
+        ],
+        "note": "tenet bir grubun, öğretinin ya da kurumun dayandığı temel görüşü anlatır; doctrine tüm öğretiyi, dogma tartışılmaz kabul edilen inancı, tenet ise bu bütünün tek bir temel taşını gösterir."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "basic tenet",
+        "translation": "temel ilke"
+      },
+      {
+        "phrase": "central tenet",
+        "translation": "merkezî ilke"
+      },
+      {
+        "phrase": "fundamental tenet",
+        "translation": "köklü ilke"
+      },
+      {
+        "phrase": "cardinal tenet",
+        "translation": "başlıca ilke"
+      },
+      {
+        "phrase": "key tenet",
+        "translation": "anahtar ilke"
+      },
+      {
+        "phrase": "religious tenets",
+        "translation": "dinî öğretiler"
+      },
+      {
+        "phrase": "abide by a tenet",
+        "translation": "bir ilkeye bağlı kalmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "the central tenets of a religion",
+        "translation": "bir dinin temel ilkeleri",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "one of the basic tenets of the fashion industry",
+        "translation": "moda sektörünün temel ilkelerinden biri",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He refused to abide by one of the basic tenets of the fashion industry.",
+        "translation": "Moda sektörünün temel ilkelerinden birine uymayı reddetti.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "She instructed her daughter in the tenets of her religion and taught her to aspire to higher powers of intellect and an independence of spirit forbidden to the female followers of Muhammad.",
+        "translation": "Kızına dininin öğretilerini öğretti ve ona, Müslüman kadınlara yasak olan yüksek bir zekâya ve ruh bağımsızlığına özlem duymayı da öğretti.",
+        "source": "Mary Wollstonecraft Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      },
+      {
+        "quote": "…rather than any adhesion to particular tenets.",
+        "translation": "…belirli öğretilere bağlılıktan ziyade.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz ve örnekler Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; eş anlamlılar Wordroom'a aittir. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "predispose": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˌpriːdɪˈspəʊz/ · ABD /ˌpriːdɪˈspoʊz/",
+    "translation": "yatkın kılmak, eğilim yaratmak, önceden hazırlamak",
+    "definition": "To cause (someone) to be more likely to behave in a particular way or to be affected by a particular condition.",
+    "grammar": "predisposes, predisposed, predisposing · geçişli fiil (+ obj) · resmî dil · kalıp: predispose someone to/toward something, predispose someone to do/doing · çoğunlukla edilgen sıfat gibi: be predisposed to/toward (genetically predisposed to) · isim: predisposition.",
+    "forms": [
+      {
+        "word": "predisposed",
+        "kind": "sıfat",
+        "translation": "yatkın, eğilimli",
+        "example": {
+          "quote": "He believes that some people are predisposed to/toward criminal behavior.",
+          "translation": "Bazı insanların suç işlemeye yatkın olduğuna inanıyor.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "predisposition",
+        "kind": "isim",
+        "ipa": "/ˌpriːˌdɪspəˈzɪʃən/",
+        "translation": "yatkınlık, eğilim",
+        "example": {
+          "quote": "He has a predisposition to be cynical.",
+          "translation": "Alaycı olmaya yatkın.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Eğilim yaratmak",
+        "words": [
+          "incline",
+          "dispose",
+          "prime",
+          "prejudice"
+        ],
+        "note": "predispose, bir şeye karşı önceden eğilim ya da yatkınlık oluşturmak demektir; incline daha hafiftir, prejudice ise genellikle önyargı yaratma anlamına gelir. Hastalık bağlamında 'yatkın kılmak' anlamı predispose'a özgüdür. (Wordroom)"
+      }
+    ],
+    "antonyms": [
+      "protect",
+      "immunize"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Korumak",
+        "words": [
+          "protect",
+          "immunize",
+          "shield"
+        ],
+        "note": "predispose bir hastalığa ya da davranışa yatkın kılarken bunlar tersine koruma sağlar. (Wordroom)"
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "predispose someone to something",
+        "translation": "birini bir şeye yatkın kılmak"
+      },
+      {
+        "phrase": "genetically predisposed",
+        "translation": "genetik olarak yatkın"
+      },
+      {
+        "phrase": "predispose patients",
+        "translation": "hastaları yatkın kılmak"
+      },
+      {
+        "phrase": "predispose individuals to disease",
+        "translation": "bireyleri hastalığa yatkın kılmak"
+      },
+      {
+        "phrase": "predispose toward",
+        "translation": "…-e doğru eğilim yaratmak"
+      },
+      {
+        "phrase": "factors that predispose",
+        "translation": "yatkınlık yaratan etkenler"
+      },
+      {
+        "phrase": "may predispose",
+        "translation": "yatkın kılabilir"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Past experiences have predisposed her to distrust people.",
+        "translation": "Geçmiş deneyimleri onu insanlara güvenmemeye yatkın hâle getirdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Researchers have identified a gene that may predispose some people to (develop/developing) the disease.",
+        "translation": "Araştırmacılar, bazı insanları hastalığa yatkın kılabilecek bir gen belirledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Researchers have determined that some patients are genetically predisposed to (develop/developing) the disease.",
+        "translation": "Araştırmacılar, bazı hastaların hastalığa genetik olarak yatkın olduğunu saptadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Researchers have identified a gene that may predispose some people to the disease.",
+        "translation": "Araştırmacılar, bazı insanları hastalığa yatkın kılabilecek bir gen belirledi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Semi-starvation and neglected colds had predisposed most of the pupils to receive infection: forty-five out of the eighty girls lay ill at one time.",
+        "translation": "Yarı aç bırakılma ve ihmal edilmiş soğuk algınlıkları öğrencilerin çoğunu bulaşıcı hastalığa yatkın kılmıştı: seksen kızdan kırk beşi aynı anda hastaydı.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "There was, indeed, so deep a blush over Fanny’s face at that moment as might warrant strong suspicion in a predisposed mind.",
+        "translation": "Gerçekten de o an Fanny'nin yüzünde, önyargılı bir zihinde güçlü bir kuşku uyandırabilecek kadar derin bir kızarıklık vardı.",
+        "source": "Jane Austen · Mansfield Park",
+        "url": "https://www.gutenberg.org/ebooks/141"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I wonder if because I'm genetically predisposed to it",
+        "translation": "Acaba buna genetik olarak yatkın olduğum için mi diye düşünüyorum.",
+        "source": "Token · Happiness · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      },
+      {
+        "quote": "Predisposed to hating truth, and loving lies",
+        "translation": "Gerçekten nefret etmeye, yalanları sevmeye yatkın.",
+        "source": "Lauryn Hill · Adam Lives In Theory · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler ve örnekler Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; eş ve zıt anlamlılar Wordroom'a aittir; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "debilitate": {
+    "kind": "verb",
+    "unit": "Hareket ve değişim",
+    "ipa": "/dɪˈbɪlɪteɪt/ · ABD /dɪˈbɪləˌteɪt/",
+    "translation": "güçten düşürmek, zayıflatmak, takatini kesmek",
+    "definition": "To make (someone or something) weak; to reduce the strength of (someone or something).",
+    "grammar": "debilitates, debilitated, debilitating · geçişli fiil (+ obj) · resmî ve teknik dil · çoğunlukla edilgen: be debilitated by (hastalık, savaş vb.) · sıfat: debilitating (a debilitating illness), isim: debilitation (sayılamaz).",
+    "forms": [
+      {
+        "word": "debilitating",
+        "kind": "sıfat",
+        "translation": "güçten düşüren, yıpratıcı",
+        "example": {
+          "quote": "The symptoms can be debilitating.",
+          "translation": "Belirtiler insanı güçten düşürebilir.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "debilitation",
+        "kind": "isim",
+        "ipa": "/dɪˌbɪləˈteɪʃən/",
+        "translation": "zayıflama, güçten düşme",
+        "example": {
+          "quote": "physical debilitation",
+          "translation": "bedensel güçsüzlük",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "debilitated",
+        "kind": "sıfat",
+        "translation": "güçsüz düşmüş, takati kesilmiş",
+        "example": {
+          "quote": "His body was debilitated [=weakened] by the disease.",
+          "translation": "Vücudu hastalık yüzünden güçten düşmüştü.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Zayıflatmak",
+        "words": [
+          "weaken",
+          "enfeeble",
+          "sap",
+          "enervate",
+          "devitalize"
+        ],
+        "note": "debilitate, özellikle hastalık gibi bir etkenin bedeni güçten düşürmesini anlatır; weaken genel ve gündelik sözcüktür, sap yavaş yavaş tüketmeyi, enervate ise enerjiyi çekip almayı vurgular."
+      },
+      {
+        "label": "Yorgunluk",
+        "words": [
+          "tire",
+          "waste",
+          "prostrate",
+          "exhaust",
+          "wear out"
+        ],
+        "note": "Yorarak halsiz bırakma yönü: prostrate tamamen yere sermek gibi çok güçlü bir etkidir."
+      },
+      {
+        "label": "Sakat bırakmak",
+        "words": [
+          "cripple",
+          "disable",
+          "incapacitate",
+          "hamstring",
+          "impair"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: işlevi büsbütün ya da kısmen elinden almak; debilitate'den daha ağır bir hasarı anlatabilir."
+      }
+    ],
+    "antonyms": [
+      "strengthen",
+      "fortify",
+      "invigorate",
+      "energize"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Güçlendirmek",
+        "words": [
+          "strengthen",
+          "fortify",
+          "beef up"
+        ],
+        "note": "Webster'ın zıt anlamlıları: debilitate'in tam tersi, güç katmak."
+      },
+      {
+        "label": "Canlandırmak",
+        "words": [
+          "invigorate",
+          "energize",
+          "rejuvenate",
+          "vitalize"
+        ],
+        "note": "Webster'ın yakın zıtları: enerji ve canlılık vermek."
+      },
+      {
+        "label": "Sertleştirmek",
+        "words": [
+          "harden",
+          "season",
+          "toughen"
+        ],
+        "note": "Zorluğa karşı dayanıklı kılmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "debilitating disease / illness",
+        "translation": "güçten düşüren hastalık"
+      },
+      {
+        "phrase": "debilitating condition",
+        "translation": "yıpratıcı sağlık durumu"
+      },
+      {
+        "phrase": "debilitating effects",
+        "translation": "yıpratıcı etkiler"
+      },
+      {
+        "phrase": "debilitate the immune system",
+        "translation": "bağışıklık sistemini zayıflatmak"
+      },
+      {
+        "phrase": "be debilitated by",
+        "translation": "…-den güçten düşmek"
+      },
+      {
+        "phrase": "seriously debilitate",
+        "translation": "ciddi ölçüde zayıflatmak"
+      },
+      {
+        "phrase": "debilitate performance",
+        "translation": "performansı düşürmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The virus debilitates the body's immune system.",
+        "translation": "Virüs vücudun bağışıklık sistemini zayıflatıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "His body was debilitated [=weakened] by the disease.",
+        "translation": "Vücudu hastalık yüzünden güçten düşmüştü.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The country's economy has been debilitated by years of civil war.",
+        "translation": "Ülkenin ekonomisi yıllarca süren iç savaşla güçten düşmüş durumda.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a debilitating condition/disease/illness",
+        "translation": "güçten düşüren bir durum/hastalık",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the heart surgery debilitated the college athlete beyond his worst fears",
+        "translation": "kalp ameliyatı üniversiteli sporcuyu en kötü korkularının ötesinde güçten düşürdü",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "He turned on hearing a noise, and perceiving me, shrieked loudly, and quitting the hut, ran across the fields with a speed of which his debilitated form hardly appeared capable.",
+        "translation": "Bir ses duyunca döndü, beni görünce yüksek sesle çığlık attı ve kulübeden çıkıp, güçten düşmüş bedeninin gücü yetmeyeceğe benzeyen bir hızla tarlalar boyunca koştu.",
+        "source": "Mary Wollstonecraft Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      },
+      {
+        "quote": "It is thus that human weakness fails, from its debilitated and imperfect organs.",
+        "translation": "İnsan zayıflığı, güçten düşmüş ve kusurlu organları yüzünden işte böyle çöker.",
+        "source": "Alexandre Dumas · The Count of Monte Cristo",
+        "url": "https://www.gutenberg.org/ebooks/1184"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "So I am debilitated",
+        "translation": "Böylece güçten düştüm.",
+        "source": "Alanis Morissette · Diagnosis · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

@@ -13772,5 +13772,1900 @@
     ],
     "lyrics": [],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "exclusive": {
+    "kind": "adjective · noun",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/ɪkˈskluːsɪv/ · ABD /ɪkˈskluːsɪv/",
+    "translation": "(sıfat) münhasır, tekel olarak yalnızca birine ait; seçkin, sadece belli kesime hitap eden; tam, bölünmemiş · (isim) özel haber, ekskülüzif haber",
+    "definition": "Adjective: not shared; available to only one person or group; only allowing in people from a high social class or available to only a few people because of high cost; full and complete. Noun: a news story that appears in only one newspaper or that is broadcast by only one television or radio station.",
+    "grammar": "Sıfat olarak sayılamaz bir niteliği anlatır; more exclusive, most exclusive. Kalıplar: exclusive use of, exclusive rights to, exclusive of (resmî: …’i saymazsak, …’in dışında). Zıttı: non-exclusive (münhasır olmayan; sözleşme ve lisans dilinde sık geçer). Isim olarak sayılabilir: an exclusive (özel haber).",
+    "forms": [
+      {
+        "word": "exclusively",
+        "kind": "zarf",
+        "translation": "yalnızca, sadece, tamamen",
+        "example": {
+          "quote": "a restaurant that exclusively [=only] serves vegetarian cuisine = a restaurant that serves vegetarian cuisine exclusively",
+          "translation": "yalnızca vejetaryen yemek sunan bir restoran",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "exclusiveness",
+        "kind": "isim",
+        "translation": "seçkinlik, kapalılık",
+        "example": {
+          "quote": "The club has been criticized for its exclusiveness. [=exclusivity]",
+          "translation": "Kulüp, kapalı ve seçkinci yapısı yüzünden eleştirildi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "non-exclusive",
+        "kind": "sıfat",
+        "translation": "münhasır olmayan, başkalarıyla paylaşılabilen",
+        "example": {
+          "quote": "The author granted the publisher a non-exclusive license.",
+          "translation": "Yazar, yayıncıya münhasır olmayan bir lisans verdi.",
+          "source": "Wordroom"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Yalnızca birine ait",
+        "words": [
+          "single",
+          "sole",
+          "unshared"
+        ],
+        "note": "Hak ya da kullanım sadece bir kişiye aittir; exclusive bunlara göre hukuk ve ticaret dilinde daha yaygındır (exclusive rights)."
+      },
+      {
+        "label": "Bölünmemiş",
+        "words": [
+          "all",
+          "concentrated",
+          "entire",
+          "focused",
+          "undivided",
+          "whole"
+        ],
+        "note": "Dikkat başka yere dağılmaz: exclusive attention, tam ve bölünmemiş ilgi demektir."
+      },
+      {
+        "label": "Seçkin ve pahalı",
+        "words": [
+          "high-end",
+          "upmarket",
+          "upscale"
+        ],
+        "note": "Varlıklı müşteriye hitap eden yerler; exclusive bunlardan farklı olarak içeri herkesin giremediği, kapalı bir havayı da anlatır."
+      }
+    ],
+    "antonyms": [
+      "nonexclusive",
+      "common",
+      "shared",
+      "diffuse",
+      "divided"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Paylaşılan",
+        "words": [
+          "common",
+          "communal",
+          "joint",
+          "mutual",
+          "public",
+          "shared"
+        ],
+        "note": "Birden çok kişiye ait olan şeyler; exclusive’in tam tersi."
+      },
+      {
+        "label": "Dağınık",
+        "words": [
+          "diffuse",
+          "divided",
+          "scattered"
+        ],
+        "note": "Dikkat ya da ilgi tek yerde toplanmamıştır."
+      },
+      {
+        "label": "Sıradan ve ucuz",
+        "words": [
+          "discount",
+          "downscale",
+          "low-end"
+        ],
+        "note": "Seçkin anlamının karşıtı: herkese açık, ucuz mekân ve ürünler."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "exclusive rights",
+        "translation": "münhasır haklar"
+      },
+      {
+        "phrase": "exclusive use of",
+        "translation": "…’in tek kullanım hakkı"
+      },
+      {
+        "phrase": "exclusive interview",
+        "translation": "özel röportaj"
+      },
+      {
+        "phrase": "exclusive club",
+        "translation": "seçkin kulüp"
+      },
+      {
+        "phrase": "exclusive jurisdiction",
+        "translation": "münhasır yargı yetkisi"
+      },
+      {
+        "phrase": "exclusive of",
+        "translation": "…’i saymazsak, …’i hariç tutarak"
+      },
+      {
+        "phrase": "mutually exclusive",
+        "translation": "birbirini dışlayan"
+      },
+      {
+        "phrase": "non-exclusive license",
+        "translation": "münhasır olmayan lisans"
+      },
+      {
+        "phrase": "exclusively for",
+        "translation": "yalnızca … için"
+      },
+      {
+        "phrase": "exclusive attention",
+        "translation": "bölünmemiş ilgi"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "We have exclusive use of the beach. [=we are the only ones who can use the beach]",
+        "translation": "Plajı yalnızca biz kullanabiliyoruz.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The company has exclusive rights to (use) the logo.",
+        "translation": "Şirket, logoyu kullanma konusunda münhasır haklara sahip.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "an exclusive interview",
+        "translation": "özel bir röportaj",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He belongs to an exclusive club.",
+        "translation": "Seçkin bir kulübün üyesi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She attended an exclusive private school.",
+        "translation": "Seçkin bir özel okula gitti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "one of the city's most exclusive restaurants",
+        "translation": "şehrin en seçkin restoranlarından biri",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They gave their exclusive attention to the job.",
+        "translation": "Bütün dikkatlerini işe verdiler.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "for five days exclusive of today",
+        "translation": "bugün hariç beş gün boyunca",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "residents of the apartment complex have exclusive use of the pool",
+        "translation": "sitenin sakinleri havuzu yalnızca kendileri kullanabiliyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Crime belongs exclusively to the lower orders.",
+        "translation": "Suç, yalnızca alt tabakalara özgüdür.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "My own exclusive breakfast of a penny loaf and a pennyworth of milk, I provided myself.",
+        "translation": "Yalnızca bana ait olan kahvaltımı, bir peni’lik somunla bir peni’lik sütü, kendim alırdım.",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      },
+      {
+        "quote": "It’s a six-roomer, exclusive of kitchens",
+        "translation": "Mutfaklar hariç altı odalı bir yer.",
+        "source": "Charles Dickens · Bleak House",
+        "url": "https://www.gutenberg.org/ebooks/1023"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I want you exclusively",
+        "translation": "Seni yalnızca kendime istiyorum.",
+        "source": "Tiana Major9 · ...Exclusively · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı (non-exclusive örneği Wordroom'a aittir); şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "wager": {
+    "kind": "noun · verb",
+    "unit": "Para ve ekonomi",
+    "ipa": "/ˈweɪʤɚ/ · ABD /ˈweɪʤɚ/",
+    "translation": "(isim) bahis, iddia, iddiaya konan para · (fiil) bahse girmek, iddiaya girmek, (bir şeyi) riske atmak",
+    "definition": "Noun: an agreement in which people try to guess what will happen and the person who guesses wrong has to give something (such as money) to the person who guesses right; the money or other valuable thing that you could win or lose in a bet. Verb: to risk losing something (such as money) if your guess about what will happen is wrong.",
+    "grammar": "Sayılabilir isim: a wager, wagers · fiil: wagers, wagered, wagering · wager on (bir şeye bahse girmek), wager against, wager something on something, wager that … · place/make a wager (bahis oynamak) · I’ll wager (günlük, biraz eski: bahse girerim ki, eminim ki). Bet ile eş anlamlıdır ama daha resmî ve edebî bir tonu vardır.",
+    "forms": [
+      {
+        "word": "wagerer",
+        "kind": "isim",
+        "translation": "bahis oynayan kişi"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Bahis",
+        "words": [
+          "bet",
+          "stake"
+        ],
+        "note": "Kazanma ya da kaybetme ihtimaline konan şey. wager bunlara göre daha resmî ve edebî kalır; bet günlük dilde çok daha yaygındır."
+      },
+      {
+        "label": "Riske atmak",
+        "words": [
+          "gamble",
+          "stake",
+          "venture",
+          "hazard",
+          "chance"
+        ],
+        "note": "Sonucu belirsiz bir işe bir şey yatırmak; wager somut bir bahis çağrışımı taşır, gamble ve hazard daha çok şansa güvenmeyi anlatır."
+      },
+      {
+        "label": "Tehlikeye atmak",
+        "words": [
+          "endanger",
+          "imperil",
+          "jeopardize"
+        ],
+        "note": "Bir şeyi zarar görme ihtimaline sokmak; bahis anlamı yoktur, yalnızca riski anlatır."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "place a wager",
+        "translation": "bahis oynamak"
+      },
+      {
+        "phrase": "make a wager",
+        "translation": "iddiaya girmek"
+      },
+      {
+        "phrase": "a friendly wager",
+        "translation": "dostane bir iddia"
+      },
+      {
+        "phrase": "a small wager",
+        "translation": "küçük bir bahis"
+      },
+      {
+        "phrase": "a foolish wager",
+        "translation": "akılsızca bir bahis"
+      },
+      {
+        "phrase": "wager on",
+        "translation": "…’e bahse girmek"
+      },
+      {
+        "phrase": "wager against",
+        "translation": "…’in aleyhine bahis oynamak"
+      },
+      {
+        "phrase": "I’ll wager that …",
+        "translation": "…, bahse girerim ki …"
+      },
+      {
+        "phrase": "Pascalian wager",
+        "translation": "Pascal’ın bahsi"
+      },
+      {
+        "phrase": "lay a wager",
+        "translation": "iddiaya tutuşmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He has a wager on the game.",
+        "translation": "Maça bahis oynamış.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a friendly wager",
+        "translation": "dostane bir iddia",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I don't think the horse will win. What's your wager?",
+        "translation": "Bence at kazanmaz. Sen ne kadarına bahse girersin?",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I placed/made a wager on the horse. [=I bet money on the horse]",
+        "translation": "Ata para yatırdım.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She wagered $50 on the game.",
+        "translation": "Maça 50 dolarlık bahis oynadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I wouldn't wager against them.",
+        "translation": "Onların aleyhine bahse girmezdim.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He'll get promoted, I'll wager. [=I believe]",
+        "translation": "Terfi alacak, bahse girerim.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I'll wager that most people have never heard of him.",
+        "translation": "İnsanların çoğu onun adını hiç duymamıştır, bahse girerim.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "wagered 20 dollars that his favorite team would win",
+        "translation": "en sevdiği takımın kazanacağına 20 dolar bahse girdi",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Another sable warder (a carpenter, who had once eaten two geese for a wager) opened the door, and showed me into the best parlour.",
+        "translation": "Kara giysili bir bekçi daha (bir zamanlar iddiaya girip iki kaz yemiş bir marangozdu) kapıyı açıp beni en iyi salona aldı.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      {
+        "quote": "I walked as if for a wager, mile after mile, till a turn brought me in view of the Heights",
+        "translation": "Sanki iddiaya girmişim gibi mil mil yürüdüm; sonunda bir dönemeç beni Heights’ın göründüğü yere çıkardı.",
+        "source": "Emily Brontë · Wuthering Heights",
+        "url": "https://www.gutenberg.org/ebooks/768"
+      },
+      {
+        "quote": "But I’ll wager that at ninety she would be near as upright as me, and near as broad across the shoulders.",
+        "translation": "Ama doksan yaşında bile benim kadar dik duracağına, omuzlarının da benimki kadar geniş olacağına bahse girerim.",
+        "source": "Charles Dickens · Bleak House",
+        "url": "https://www.gutenberg.org/ebooks/1023"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "And I'd wager all",
+        "translation": "Ve her şeyimi ortaya koyardım.",
+        "source": "The Decemberists · The Hazards Of Love 2 (Wager All) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, örnekler ve eş anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "implausible": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "ABD /ɪmˈplɑːzəbəl/",
+    "translation": "inandırıcı olmayan, akla yatmayan, gerçek dışı gibi duran",
+    "definition": "not believable or realistic; not plausible.",
+    "grammar": "more implausible, most implausible · plausible'ın olumsuzu · it is implausible that … / implausible to think/suggest … · sık kullanım: implausible claim/excuse/story/explanation/theory · zarfı implausibly, ismi implausibility (sayılamaz)",
+    "forms": [
+      {
+        "word": "implausibility",
+        "kind": "isim",
+        "translation": "inandırıcılıktan uzak olma, akla yatmazlık",
+        "example": {
+          "quote": "the implausibility of the novel's ending",
+          "translation": "romanın sonunun inandırıcılıktan uzak olması",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "implausibly",
+        "kind": "zarf",
+        "translation": "akla yatmayacak biçimde",
+        "example": {
+          "quote": "an implausibly happy ending",
+          "translation": "akla yatmayacak kadar mutlu bir son",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Akla sığmaz",
+        "words": [
+          "fantastic",
+          "inconceivable",
+          "incredible",
+          "unbelievable",
+          "unimaginable",
+          "unthinkable"
+        ],
+        "note": "Daha güçlü: bunlar inanmayı neredeyse imkânsız kılar; implausible ise daha çok 'mantıklı ya da gerçekçi görünmüyor' demektir."
+      },
+      {
+        "label": "İkna etmeyen",
+        "words": [
+          "uncompelling",
+          "unconvincing"
+        ],
+        "note": "Anlatımın ikna etmemesine odaklanır; implausible olasılığın kendisini sorgular."
+      },
+      {
+        "label": "Şüpheli ve uzak ihtimal",
+        "words": [
+          "dubious",
+          "far-fetched",
+          "questionable",
+          "shaky",
+          "unlikely",
+          "fishy"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: far-fetched zorlama, fishy ise günlük dilde 'kokusu var' gibi bir şüphedir."
+      }
+    ],
+    "antonyms": [
+      "plausible",
+      "believable",
+      "credible",
+      "convincing"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İnandırıcı",
+        "words": [
+          "believable",
+          "convincing",
+          "credible",
+          "creditable",
+          "plausible"
+        ],
+        "note": "implausible'ın doğrudan zıtları: kulağa makul gelen, inanılabilir şeyler."
+      },
+      {
+        "label": "Düşünülebilir",
+        "words": [
+          "conceivable",
+          "imaginable",
+          "supposable",
+          "thinkable",
+          "cogitable"
+        ],
+        "note": "Hayal edilebilir olma yönünden zıt."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "implausible claim",
+        "translation": "inandırıcı olmayan iddia"
+      },
+      {
+        "phrase": "implausible excuse",
+        "translation": "akla yatmayan bahane"
+      },
+      {
+        "phrase": "implausible story",
+        "translation": "inandırıcılıktan uzak hikâye"
+      },
+      {
+        "phrase": "implausible explanation",
+        "translation": "tatmin etmeyen, akla yatmayan açıklama"
+      },
+      {
+        "phrase": "implausible theory",
+        "translation": "mantıksız görünen kuram"
+      },
+      {
+        "phrase": "implausible ending",
+        "translation": "gerçekçi olmayan son"
+      },
+      {
+        "phrase": "highly/quite/rather implausible",
+        "translation": "oldukça inandırıcı olmayan"
+      },
+      {
+        "phrase": "seem implausible",
+        "translation": "akla yatmaz görünmek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She's been making implausible claims.",
+        "translation": "İnandırıcı olmayan iddialarda bulunup duruyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He gave an implausible excuse for showing up late for work.",
+        "translation": "İşe geç gelmek için akla yatmayan bir bahane uydurdu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The novel has an implausible ending.",
+        "translation": "Romanın sonu gerçekçilikten uzak.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the terrorist attacks generated a whole passel of implausible conspiracy theories that dishonor the memory of those who perished",
+        "translation": "saldırılar, hayatını kaybedenlerin anısına leke süren bir sürü akla yatmayan komplo teorisi doğurdu",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [],
+    "lyrics": [
+      {
+        "quote": "I'm not giving up on implausible dreams",
+        "translation": "Gerçekçi görünmeyen hayallerimden vazgeçmiyorum.",
+        "source": "Rush · The Enemy Within (Part I Of Fear) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı."
+  },
+  "skanky": {
+    "kind": "adjective",
+    "unit": "Kişilik ve tutum",
+    "ipa": "ABD /ˈskæŋki/",
+    "translation": "(argo, kaba) ahlaksız görünen, pasaklı ve cinsel açıdan kaşar; sefil, iğrenç",
+    "definition": "Vulgar slang, chiefly US, impolite. Adjective form of skank: noun, a person and especially a woman who is very sexually active or dresses in an overly sexual way. Thesaurus: having loose sexual morals. Kaba ve hakaret içerir; kullanmaktan kaçının, yalnızca başkalarının kullanımını anlamak için öğrenin.",
+    "grammar": "Argo ve kaba: resmi ya da nezaket gereken ortamlarda kullanılmaz; çoğunlukla bir kişiyi aşağılamak için kullanılır, hakaret sayılabilir · more skanky, most skanky · isim hâli skank (sayılabilir): a skank · Günlük dilde 'pis, iğrenç' anlamı da taşıyabilir (Webster bu anlamı vermez).",
+    "forms": [
+      {
+        "word": "skank",
+        "kind": "isim (argo, kaba)",
+        "translation": "cinsel açıdan çok hareketli ya da aşırı kışkırtıcı giyinen kişi (özellikle kadın; aşağılayıcı)",
+        "example": {
+          "quote": "She was dressed like a skank.",
+          "translation": "Kaşar gibi giyinmişti.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Ahlaksız görünen",
+        "words": [
+          "sleazy",
+          "sluttish",
+          "slutty",
+          "trampy"
+        ],
+        "note": "Hepsi aşağılayıcıdır; sleazy en hafifidir ve ortama ya da kişiye de uygulanabilir, skanky ise genellikle kişiye yönelik kaba bir argodur."
+      },
+      {
+        "label": "Ahlak dışı",
+        "words": [
+          "indecent",
+          "lewd",
+          "lascivious",
+          "wanton",
+          "debauched",
+          "dissolute"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: skanky'den daha resmî ve edebî, hakaret içermeyen sıfatlardır."
+      }
+    ],
+    "antonyms": [
+      "prim",
+      "prudish",
+      "chaste",
+      "modest"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Ağırbaşlı, ölçülü",
+        "words": [
+          "prim",
+          "priggish",
+          "prudish",
+          "puritanical",
+          "straitlaced"
+        ],
+        "note": "Aşırı sıkı ahlak anlayışı; skanky'nin tersi olarak, fazla titiz olmayı gösterir."
+      },
+      {
+        "label": "Edepli",
+        "words": [
+          "chaste",
+          "modest",
+          "moral",
+          "pure",
+          "virtuous",
+          "decent",
+          "proper"
+        ],
+        "note": "Yakın zıt: ahlaken temiz ve ölçülü."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "skanky possum",
+        "translation": "pis, tüyleri dökük keseli sıçan (argo, mecazi)"
+      },
+      {
+        "phrase": "skanky little …",
+        "translation": "aşağılık/iğrenç küçük … (aşağılayıcı)"
+      },
+      {
+        "phrase": "look/dress skanky",
+        "translation": "kaşar gibi görünmek/giyinmek (kaba)"
+      },
+      {
+        "phrase": "more skanky than sexy",
+        "translation": "çekici olmaktan çok bayağı"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She was dressed like a skank.",
+        "translation": "Kaşar gibi giyinmişti. (kaba, aşağılayıcı)",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a pop star who cultivates an image that is more skanky than sexy",
+        "translation": "çekici olmaktan çok bayağı bir imaj yaratan pop yıldızı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı."
+  },
+  "dissuade": {
+    "kind": "verb",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "ABD /dɪˈsweɪd/",
+    "translation": "vazgeçirmek, caydırmak, fikrini değiştirmek",
+    "definition": "to convince (someone) not to do something.",
+    "grammar": "dissuades, dissuaded, dissuading · geçişli fiil · dissuade someone from (doing) something: vazgeçirmek · edilgen: be dissuaded from · persuade/convince'in karşıtı: persuade someone to do / dissuade someone from doing · isim hâli dissuasion (resmî)",
+    "forms": [
+      {
+        "word": "dissuasion",
+        "kind": "isim",
+        "translation": "caydırma, vazgeçirme"
+      },
+      {
+        "word": "dissuasive",
+        "kind": "sıfat",
+        "translation": "caydırıcı"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Caydırmak",
+        "words": [
+          "deter",
+          "discourage",
+          "inhibit"
+        ],
+        "note": "deter korkutarak ya da bir engel koyarak engeller; dissuade ise söz ve nedenle karşı tarafı ikna ederek vazgeçirir."
+      },
+      {
+        "label": "Saptırmak",
+        "words": [
+          "divert",
+          "repel"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: divert yönünü başka yöne çevirir, repel iter."
+      }
+    ],
+    "antonyms": [
+      "encourage",
+      "persuade",
+      "urge",
+      "goad"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Teşvik etmek",
+        "words": [
+          "encourage",
+          "persuade"
+        ],
+        "note": "Doğrudan zıt: birini bir şeyi yapmaya yöneltmek."
+      },
+      {
+        "label": "Dürtmek",
+        "words": [
+          "egg on",
+          "exhort",
+          "goad",
+          "prod",
+          "urge",
+          "impel",
+          "induce",
+          "prompt"
+        ],
+        "note": "Webster'ın yakın zıtları: daha ısrarlı biçimde harekete geçirmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "dissuade someone from doing something",
+        "translation": "birini bir şeyi yapmaktan vazgeçirmek"
+      },
+      {
+        "phrase": "try to dissuade",
+        "translation": "vazgeçirmeye çalışmak"
+      },
+      {
+        "phrase": "be dissuaded from",
+        "translation": "…-den caydırılmak"
+      },
+      {
+        "phrase": "dissuade them from going",
+        "translation": "onları gitmekten vazgeçirmek"
+      },
+      {
+        "phrase": "not be dissuaded",
+        "translation": "fikrinden vazgeçmemek"
+      },
+      {
+        "phrase": "dissuade potential customers",
+        "translation": "olası müşterileri caydırmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Our warnings did not dissuade them.",
+        "translation": "Uyarılarımız onları caydırmadı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He tried to dissuade them from going.",
+        "translation": "Onları gitmekten vazgeçirmeye çalıştı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "tried to dissuade her from her intention to drop out of college",
+        "translation": "üniversiteyi bırakma niyetinden onu vazgeçirmeye çalıştı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "No one interfered to encourage or dissuade.",
+        "translation": "Kimse ne teşvik etmek ne de vazgeçirmek için araya girdi.",
+        "source": "Jane Austen · Mansfield Park",
+        "url": "https://www.gutenberg.org/ebooks/141"
+      },
+      {
+        "quote": "Henry wished to dissuade me, but seeing me bent on this plan, ceased to remonstrate.",
+        "translation": "Henry beni vazgeçirmek istedi, ama bu plana kararlı olduğumu görünce itiraz etmeyi bıraktı.",
+        "source": "Mary Wollstonecraft Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Dislikes don't dissuade me",
+        "translation": "Beğenmeyenler beni yolumdan döndüremez.",
+        "source": "Nas, DIVINE, Naezy, Ranveer Singh · NY Se Mumbai · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı; edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "indiscretion": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "ABD /ˌɪndɪˈskrɛʃən/",
+    "translation": "düşüncesizlik, patavatsızlık; densizlik, kabahat, ayıp sayılan davranış",
+    "definition": "Noun: 1 (noncount) lack of good judgment or care in behavior and especially in speech; lack of discretion. 2 (count) an act or remark that shows a lack of good judgment; an indiscreet act or remark.",
+    "grammar": "Sayılamaz (düşüncesizlik) ve sayılabilir (bir densizlik: an indiscretion, indiscretions) · sık kullanım: a youthful indiscretion, a minor/past indiscretion, commit an indiscretion · sıfatı indiscreet, karşıtı discretion · Gündelik dilde çoğunlukla aşk ilişkisi ya da küçük bir hata için örtmece olarak kullanılır.",
+    "forms": [
+      {
+        "word": "indiscreet",
+        "kind": "sıfat",
+        "translation": "patavatsız, ihtiyatsız"
+      },
+      {
+        "word": "indiscreetly",
+        "kind": "zarf",
+        "translation": "dikkatsizce, patavatsızca"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Toplumsal hata",
+        "words": [
+          "faux pas",
+          "gaffe",
+          "impropriety",
+          "solecism",
+          "familiarity"
+        ],
+        "note": "Daha çok toplumsal uygunsuzluğu gösterir; indiscretion bir de konuşmada ya da davranışta sırrı tutmama düşüncesizliğini taşır."
+      },
+      {
+        "label": "Hata",
+        "words": [
+          "blunder",
+          "error",
+          "lapse",
+          "misstep",
+          "mistake",
+          "slip",
+          "slipup",
+          "oversight"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: genel hatalar; indiscretion bir 'şunu yapmamalıydı' ayıbıdır."
+      },
+      {
+        "label": "Yargı hatası",
+        "words": [
+          "misjudgment",
+          "miscalculation"
+        ],
+        "note": "Yanlış tartı; indiscretion'da asıl sorun sorumsuz davranıştır."
+      }
+    ],
+    "antonyms": [
+      "courtesy",
+      "civility",
+      "discretion",
+      "tact"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Nezaket",
+        "words": [
+          "amenity",
+          "civility",
+          "courtesy",
+          "formality",
+          "gesture",
+          "pleasantry"
+        ],
+        "note": "Webster'ın zıtları: uygun, kibar davranış."
+      },
+      {
+        "label": "Kurallar",
+        "words": [
+          "form",
+          "manners",
+          "mores",
+          "proprieties"
+        ],
+        "note": "Webster'ın yakın zıtları: toplumsal kurallara uyma."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "a youthful indiscretion",
+        "translation": "gençlik hatası"
+      },
+      {
+        "phrase": "commit an indiscretion",
+        "translation": "densizlik yapmak"
+      },
+      {
+        "phrase": "minor/slight indiscretion",
+        "translation": "küçük bir densizlik"
+      },
+      {
+        "phrase": "serious/grave indiscretion",
+        "translation": "ağır bir hata"
+      },
+      {
+        "phrase": "sexual indiscretion",
+        "translation": "cinsel ilişki kaynaklı ayıp"
+      },
+      {
+        "phrase": "past indiscretions",
+        "translation": "geçmişteki hatalar"
+      },
+      {
+        "phrase": "dietary indiscretion",
+        "translation": "perhiz ihlali (yemek konusunda dikkatsizlik)"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He has been criticized for showing indiscretion in his remarks. [=for carelessly saying things that should not be said]",
+        "translation": "Sözlerindeki patavatsızlık nedeniyle eleştirildi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She committed a few minor indiscretions.",
+        "translation": "Birkaç küçük densizlik yaptı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He describes his drug use in college as just a youthful indiscretion. [=a minor mistake made by a young person]",
+        "translation": "Üniversitedeki uyuşturucu kullanımını sadece bir gençlik hatası olarak anlatıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "put the incident down as just a youthful indiscretion",
+        "translation": "olayı yalnızca bir gençlik hatası saydı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Your Majesty has indeed committed an indiscretion.",
+        "translation": "Majesteleri gerçekten de bir densizlik yapmış.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      },
+      {
+        "quote": "The slightest indiscretion is as bad as betrayal in a thing like this.",
+        "translation": "Böyle bir işte en ufak bir düşüncesizlik bile ihanet kadar kötüdür.",
+        "source": "Fyodor Dostoyevsky · Crime and Punishment",
+        "url": "https://www.gutenberg.org/ebooks/2554"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I take your indiscretions all in good fun",
+        "translation": "Densizliklerini hep şakaya vuruyorum.",
+        "source": "Taylor Swift · tolerate it (tolerate it) · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı; edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "refrain": {
+    "kind": "verb · noun",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "ABD /rɪˈfreɪn/",
+    "translation": "(fiil) kendini tutmak, kaçınmak, yapmaktan geri durmak · (isim) nakarat; sürekli tekrarlanan söz",
+    "definition": "Verb (formal): to stop yourself from doing something that you want to do. Noun: 1 a phrase or verse that is repeated regularly in a poem or song; chorus. 2 a comment or statement that is often repeated.",
+    "grammar": "refrains, refrained, refraining · fiil, nesnesiz: refrain from + isim/-ing (refrain from smoking) · resmî, duyuruların dilinde: Please refrain from … · isim sayılabilir: a refrain · 'a familiar refrain' kalıbı: hep tekrarlanan şikâyet/söz",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Kendini tutmak",
+        "words": [
+          "abstain",
+          "hold back",
+          "desist",
+          "forbear",
+          "avoid"
+        ],
+        "note": "refrain resmî ve daha çok bir isteği bastırmaktır; abstain ise belirli bir şeyden bilerek uzak durmaktır."
+      },
+      {
+        "label": "Nakarat",
+        "words": [
+          "burden",
+          "chorus",
+          "repeat",
+          "response"
+        ],
+        "note": "Webster Thesaurus: şarkının tekrarlanan kısmı; refrain bir de sürekli tekrarlanan söz için mecazi kullanılır."
+      }
+    ],
+    "antonyms": [
+      "indulge",
+      "persist",
+      "continue"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Kendini bırakmak",
+        "words": [
+          "indulge",
+          "persist",
+          "continue"
+        ],
+        "note": "Fiil anlamının tersi: kendini tutmak yerine yapmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "refrain from doing something",
+        "translation": "bir şeyi yapmaktan kaçınmak"
+      },
+      {
+        "phrase": "please refrain from smoking",
+        "translation": "lütfen sigara içmeyiniz"
+      },
+      {
+        "phrase": "familiar refrain",
+        "translation": "hep duyulan söz, tanıdık nakarat"
+      },
+      {
+        "phrase": "common refrain",
+        "translation": "yaygın söylem"
+      },
+      {
+        "phrase": "constant refrain",
+        "translation": "sürekli tekrarlanan söz"
+      },
+      {
+        "phrase": "sad/haunting refrain",
+        "translation": "hüzünlü/akılda kalan nakarat"
+      },
+      {
+        "phrase": "refrain from comment",
+        "translation": "yorum yapmaktan kaçınmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "I was going to make a joke but I refrained.",
+        "translation": "Şaka yapacaktım ama kendimi tuttum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Please refrain from smoking.",
+        "translation": "Lütfen sigara içmeyin.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She refrained from saying what she truly felt.",
+        "translation": "Gerçekten ne hissettiğini söylemekten kaçındı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "A common/familiar refrain among teachers these days is that the schools need more funding.",
+        "translation": "Bugünlerde öğretmenler arasında sık tekrarlanan söz, okulların daha fazla bütçeye ihtiyaç duyduğu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "I didn't know the verses of the song, so I only sang on the refrain",
+        "translation": "Şarkının kıtalarını bilmediğim için yalnızca nakaratta eşlik ettim.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "While I thought you could not help yourself, as it were, I refrained from saying it.",
+        "translation": "Elinde olmadan öyle yaptığını düşündüğüm sürece bunu söylemekten kendimi tuttum.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      {
+        "quote": "Sometimes, preoccupied with her work, she sang the refrain very low, very lingeringly; ‘A long time ago’ came out like the saddest cadence of a funeral hymn.",
+        "translation": "Bazen işine dalmışken nakaratı çok alçak sesle, uzata uzata söylerdi; ‘A long time ago’ bir cenaze ilahisinin en hüzünlü kapanışı gibi çıkardı.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Is a sad refrain",
+        "translation": "Hüzünlü bir nakarat.",
+        "source": "Jose Mari Chan · Refrain · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı; edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "prude": {
+    "kind": "noun",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/pruːd/ · ABD /pruːd/",
+    "translation": "aşırı ahlakçı, ılımsız utangaç kimse; cinsellikle ilgili her şeyden rahatsız olan kişi",
+    "definition": "[disapproving] a person who is easily shocked or offended by things that do not shock or offend other people.",
+    "grammar": "çoğul: prudes · sayılabilir isim, olumsuz (küçümseyici) tonda · 'a prude' / 'such a prude' · sıfatı prudish; 'prudish about sex' kalıbı yaygın",
+    "forms": [
+      {
+        "word": "prudish",
+        "kind": "sıfat",
+        "translation": "aşırı tutucu, ahlakçı",
+        "example": {
+          "quote": "She's very prudish about sex.",
+          "translation": "Cinsellik konusunda çok tutucu.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "prudishly",
+        "kind": "zarf",
+        "translation": "aşırı ahlakçı bir tavırla"
+      },
+      {
+        "word": "prudishness",
+        "kind": "isim",
+        "translation": "aşırı ahlakçılık, tutuculuk"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Ahlakçılar",
+        "words": [
+          "bluenose",
+          "moralist",
+          "puritan",
+          "wowser",
+          "Mrs. Grundy"
+        ],
+        "note": "Ahlak konusunda sert tutum takınan kişiler. prude özellikle cinsel konulardan rahatsız olan kişiyi anlatır."
+      },
+      {
+        "label": "Fazla titiz kişiler",
+        "words": [
+          "prig",
+          "goody-goody",
+          "Goody Two-shoes",
+          "stuffed shirt",
+          "fuddy-duddy",
+          "spoilsport",
+          "old maid"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: kuralcı, havalı ya da eğlenceyi baltalayan kişiler; prude daha çok cinsellik ve ahlak üzerinedir."
+      }
+    ],
+    "antonyms": [
+      "libertine",
+      "libertarian",
+      "immoralist"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Serbest yaşayanlar",
+        "words": [
+          "libertarian",
+          "libertine",
+          "misbehaver",
+          "immoralist"
+        ],
+        "note": "Ahlak kurallarını umursamayan, özgür davranan kişiler; prude'un tam tersi."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "such a prude",
+        "translation": "tam bir ahlak bekçisi"
+      },
+      {
+        "phrase": "a little prude",
+        "translation": "küçük bir tutucu"
+      },
+      {
+        "phrase": "an old prude",
+        "translation": "yaşlı bir ahlakçı"
+      },
+      {
+        "phrase": "Victorian prude",
+        "translation": "Viktorya dönemi ahlakçısı gibi tutucu biri"
+      },
+      {
+        "phrase": "prude about sex",
+        "translation": "cinsellik konusunda aşırı çekingen"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "He is too much of a prude to enjoy movies containing sex and violence.",
+        "translation": "Cinsellik ve şiddet içeren filmlerden zevk alamayacak kadar tutucu biri.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the racy sitcom frequently satirizes exactly the sort of prude who would like to see the show taken off the air",
+        "translation": "cüretkâr dizi, tam da yayından kaldırılmasını isteyecek türden ahlakçıları sık sık hicveder",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "A prig would have said that he had lost culture, and a prude that he had become coarse.",
+        "translation": "Kendini beğenmiş biri kültürünü yitirdiğini söylerdi, aşırı ahlakçı biri ise kabalaştığını.",
+        "source": "Thomas Hardy · Tess of the d'Urbervilles: A Pure Woman",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      },
+      {
+        "quote": "Let us be neither prudes nor prudent men nor prudhommes.",
+        "translation": "Ne aşırı ahlakçı olalım, ne ihtiyatlı, ne de bilgiçlik taslayanlar.",
+        "source": "Victor Hugo · Les Misérables",
+        "url": "https://www.gutenberg.org/ebooks/135"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "glean": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ɡliːn/ · ABD /ɡliːn/",
+    "translation": "(bilgi vb.) yavaş yavaş toplamak, çıkarmak, öğrenmek · taramak · (hasattan sonra) tarlada artık başak toplamak",
+    "definition": "To gather or collect (something) in a gradual way; to search (something) carefully; to gather grain or other material that is left after the main crop has been gathered.",
+    "grammar": "gleans, gleaned, gleaning · geçişli · glean something from something (bir kaynaktan bilgi çıkarmak) · nesne olarak information, data, insight, idea sık gelir · tarımsal anlamda geçişsiz de kullanılır",
+    "forms": [
+      {
+        "word": "gleaner",
+        "kind": "isim",
+        "translation": "artık başak toplayan kişi; bilgi derleyen kişi"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Toplamak",
+        "words": [
+          "gather",
+          "reap",
+          "collect",
+          "harvest",
+          "garner"
+        ],
+        "note": "Webster'ın eşanlamlısı 'gather, reap'; glean yavaş yavaş, parça parça toplamayı vurgular."
+      }
+    ],
+    "antonyms": [
+      "scatter",
+      "waste"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Dağıtmak, harcamak",
+        "words": [
+          "scatter",
+          "disperse",
+          "waste"
+        ],
+        "note": "Toplamanın tersi; Webster listelemiyor, anlam karşıtı olarak eklendi."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "glean information",
+        "translation": "bilgi toplamak, çıkarmak"
+      },
+      {
+        "phrase": "glean from",
+        "translation": "…-den çıkarmak"
+      },
+      {
+        "phrase": "glean insight",
+        "translation": "kavrayış edinmek"
+      },
+      {
+        "phrase": "glean data",
+        "translation": "veri derlemek"
+      },
+      {
+        "phrase": "glean ideas",
+        "translation": "fikir toplamak"
+      },
+      {
+        "phrase": "can glean",
+        "translation": "çıkarılabilir"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She gleaned her data from various studies.",
+        "translation": "Verilerini çeşitli çalışmalardan derledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He has a collection of antique tools gleaned from flea markets and garage sales.",
+        "translation": "Bit pazarlarından ve garaj satışlarından topladığı antika aletlerden oluşan bir koleksiyonu var.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They spent days gleaning the files for information.",
+        "translation": "Bilgi bulmak için günlerce dosyaları taradılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They spent hours gleaning in the wheat fields.",
+        "translation": "Saatlerce buğday tarlalarında artık başak topladılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "gleaning stray ears of corn",
+        "translation": "dağınık başakları toplamak",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "gleaning a vineyard",
+        "translation": "bağda hasat artığı üzümleri toplamak",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "We all looked at each other, trying to glean something each from the other.",
+        "translation": "Hepimiz birbirimize baktık, herkes diğerinden bir şey çıkarmaya çalışıyordu.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "He seemed to know, and he sometimes said in covert words, that some one had gleaned certain information in a certain district about a family which had disappeared.",
+        "translation": "Biri belli bir bölgede, yok olmuş bir aile hakkında bazı bilgiler edindiğini biliyor gibiydi ve bunu bazen üstü kapalı sözlerle dile getiriyordu.",
+        "source": "Victor Hugo · Les Misérables",
+        "url": "https://www.gutenberg.org/ebooks/135"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "All that mystery and beauty gleaned",
+        "translation": "Bütün o gizem ve güzellik, toplanıp derlenmiş",
+        "source": "Lorde · California · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "blunt": {
+    "kind": "adjective · verb",
+    "unit": "Kişilik ve tutum",
+    "ipa": "/blʌnt/ · ABD /blʌnt/",
+    "translation": "(sıfat) kör, kesmez; lafını sakınmayan, açık sözlü, sert · (fiil) körleştirmek; (etkiyi, acıyı) hafifletmek, köreltmek",
+    "definition": "Adjective: having a thick edge or point, not sharp; saying or expressing something in a very direct way that may upset some people. Verb: to make (something) less sharp; often used figuratively.",
+    "grammar": "sıfat: blunter, bluntest (veya more/most blunt) · be blunt about something, to be blunt, blunt instrument/force trauma · fiil: blunts, blunted, blunting; geçişli · figüratif: blunt the effect/impact/pain · zarfı bluntly",
+    "forms": [
+      {
+        "word": "bluntly",
+        "kind": "zarf",
+        "translation": "lafı dolandırmadan, açıkça",
+        "example": {
+          "quote": "She bluntly refused their offer.",
+          "translation": "Tekliflerini lafı dolandırmadan reddetti.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "bluntness",
+        "kind": "isim",
+        "translation": "açık sözlülük, sertlik",
+        "example": {
+          "quote": "He replied with characteristic bluntness.",
+          "translation": "Her zamanki açık sözlülüğüyle yanıt verdi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Açık sözlü, sert",
+        "words": [
+          "abrupt",
+          "brusque",
+          "curt",
+          "downright",
+          "short",
+          "unceremonious",
+          "gruff"
+        ],
+        "note": "Lafını sakınmayan, bazen kaba tavır; blunt dürüstlüğü ve dolambaçsızlığı vurgular, bu sözcüklerden daha az düşmancadır."
+      },
+      {
+        "label": "Açık, dürüst",
+        "words": [
+          "candid",
+          "direct",
+          "forthright",
+          "frank",
+          "outspoken",
+          "plainspoken",
+          "straightforward"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: dürüst ve doğrudan; blunt'ta ise kırıcı olma riski vardır."
+      },
+      {
+        "label": "Kör (keskin olmayan)",
+        "words": [
+          "dull",
+          "dulled",
+          "blunted",
+          "obtuse"
+        ],
+        "note": "Kesici ucu olmayan nesneler."
+      },
+      {
+        "label": "Etkiyi azaltmak",
+        "words": [
+          "dampen",
+          "deaden",
+          "dull",
+          "numb",
+          "benumb"
+        ],
+        "note": "Fiil olarak blunt, etkiyi ya da acıyı hafifletmek demektir."
+      }
+    ],
+    "antonyms": [
+      "sharp",
+      "tactful",
+      "diplomatic",
+      "polite"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Lafı dolandıran",
+        "words": [
+          "circuitous",
+          "mealymouthed"
+        ],
+        "note": "Webster'ın zıtları: konuyu dolambaçlı söyleyen kişi."
+      },
+      {
+        "label": "Keskin",
+        "words": [
+          "sharp",
+          "keen",
+          "pointed",
+          "honed",
+          "whetted"
+        ],
+        "note": "Ucu ya da kenarı keskin olan nesne."
+      },
+      {
+        "label": "Nazik, ince",
+        "words": [
+          "tactful",
+          "diplomatic",
+          "polite",
+          "courteous",
+          "gracious"
+        ],
+        "note": "Webster'ın yakın zıtları: söyleyişte nazik olmak."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "to be blunt",
+        "translation": "açık konuşmak gerekirse"
+      },
+      {
+        "phrase": "blunt force trauma",
+        "translation": "künt travma"
+      },
+      {
+        "phrase": "blunt instrument",
+        "translation": "künt alet"
+      },
+      {
+        "phrase": "blunt object",
+        "translation": "sivri olmayan nesne"
+      },
+      {
+        "phrase": "blunt language",
+        "translation": "açık sözlü dil"
+      },
+      {
+        "phrase": "blunt about",
+        "translation": "…-i açıkça söylemek"
+      },
+      {
+        "phrase": "blunt the effect of",
+        "translation": "…-in etkisini azaltmak"
+      },
+      {
+        "phrase": "blunt end",
+        "translation": "kör uç"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "scissors with blunt [=rounded] ends",
+        "translation": "uçları künt makas",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was hit over the head with a blunt instrument. [=an object without sharp edges or points]",
+        "translation": "Başına künt bir aletle vuruldu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "blunt language",
+        "translation": "açık sözlü dil",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a blunt statement",
+        "translation": "dolambaçsız bir açıklama",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "To be perfectly blunt, I find her annoying.",
+        "translation": "Açık konuşmak gerekirse, onu sinir bozucu buluyorum.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He was blunt about needing more privacy.",
+        "translation": "Daha fazla özel alana ihtiyacı olduğunu açıkça söyledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a weapon blunted by use",
+        "translation": "kullanıldıkça körelmiş bir silah",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They tried to blunt [=soften] their criticism by praising her energy and enthusiasm.",
+        "translation": "Enerjisini ve hevesini överek eleştirilerini yumuşatmaya çalıştılar.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "he values honesty and is quite blunt about telling people what he doesn't like about them",
+        "translation": "dürüstlüğe değer veriyor ve insanlara onlardan nelerden hoşlanmadığını söylemekte oldukça açık sözlü",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "the mushy music blunted the effect of the movie's final tragic scene",
+        "translation": "sulu müzik, filmin son trajik sahnesinin etkisini azalttı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Under that peculiar sort of dry, blunt manner, I know you have the warmest heart.",
+        "translation": "O tuhaf kuru, açık sözlü tavrın altında en sıcak kalbe sahip olduğunu biliyorum.",
+        "source": "Jane Austen · Emma",
+        "url": "https://www.gutenberg.org/ebooks/158"
+      },
+      {
+        "quote": "The head had been beaten in by repeated blows of some heavy and blunt weapon.",
+        "translation": "Kafa, ağır ve künt bir silahla art arda vurularak ezilmişti.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I be too blunt, I say the wrong things",
+        "translation": "Fazla açık sözlüyüm, yanlış şeyler söylüyorum",
+        "source": "A Boogie Wit da Hoodie · Blunt · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "indifference": {
+    "kind": "noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ɪnˈdɪfrəns/ · ABD /ɪnˈdɪfərəns/",
+    "translation": "kayıtsızlık, ilgisizlik, umursamazlık",
+    "definition": "Lack of interest in or concern about something; an indifferent attitude or feeling.",
+    "grammar": "sayılamaz isim · indifference to/toward(s) something · with indifference · a matter of indifference · complete/utter/total indifference · sıfatı indifferent",
+    "forms": [
+      {
+        "word": "indifferent",
+        "kind": "sıfat",
+        "translation": "kayıtsız, ilgisiz; vasat",
+        "example": {
+          "quote": "She watched them with a cool indifference.",
+          "translation": "Onları soğuk bir kayıtsızlıkla izledi.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "İlgisizlik",
+        "words": [
+          "apathy",
+          "unconcern",
+          "disinterestedness",
+          "disregard",
+          "incuriosity"
+        ],
+        "note": "Hiçbir şey hissetmemek ya da umursamamak; indifference bunların en genel olanıdır."
+      },
+      {
+        "label": "Rahat umursamazlık",
+        "words": [
+          "casualness",
+          "insouciance",
+          "nonchalance",
+          "complacence"
+        ],
+        "note": "Umursamamanın hafif, rahat tonu; nonchalance ve insouciance daha şık ve gamsız."
+      },
+      {
+        "label": "Soğukluk",
+        "words": [
+          "aloofness",
+          "coldness",
+          "detachment",
+          "callousness",
+          "dispassion"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: duygusal mesafe ve sertlik."
+      },
+      {
+        "label": "Uyuşukluk",
+        "words": [
+          "torpor",
+          "lethargy",
+          "listlessness"
+        ],
+        "note": "Enerjisizlikten kaynaklı ilgisizlik."
+      }
+    ],
+    "antonyms": [
+      "concern",
+      "interest",
+      "regard",
+      "curiosity"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İlgi",
+        "words": [
+          "concern",
+          "interest",
+          "regard",
+          "attention",
+          "curiosity"
+        ],
+        "note": "Webster'ın zıtları: ilgi ve dikkat."
+      },
+      {
+        "label": "Tutku",
+        "words": [
+          "ardor",
+          "passion",
+          "zeal",
+          "warmth",
+          "fervency"
+        ],
+        "note": "Webster'ın yakın zıtları: güçlü duygu."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "complete indifference",
+        "translation": "tam bir kayıtsızlık"
+      },
+      {
+        "phrase": "utter indifference",
+        "translation": "büsbütün ilgisizlik"
+      },
+      {
+        "phrase": "cold indifference",
+        "translation": "soğuk bir kayıtsızlık"
+      },
+      {
+        "phrase": "apparent indifference",
+        "translation": "görünürdeki kayıtsızlık"
+      },
+      {
+        "phrase": "indifference to",
+        "translation": "…-e karşı kayıtsızlık"
+      },
+      {
+        "phrase": "with indifference",
+        "translation": "kayıtsızlıkla"
+      },
+      {
+        "phrase": "public indifference",
+        "translation": "kamuoyunun ilgisizliği"
+      },
+      {
+        "phrase": "indifference curve",
+        "translation": "kayıtsızlık eğrisi (iktisat)"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "She was amazed that some people could watch the trial with indifference.",
+        "translation": "Bazı insanların davayı kayıtsızca izleyebilmesine şaşırdı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "You can go or you can stay. It's a matter of complete indifference to me. [=I do not care at all if you go or stay]",
+        "translation": "İster git ister kal. Benim için hiç fark etmez.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The government has shown complete/utter indifference to the struggles of organized labor.",
+        "translation": "Hükümet, örgütlü işçilerin mücadelesine tam bir kayıtsızlık gösterdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She watched them with a cool indifference.",
+        "translation": "Onları soğuk bir kayıtsızlıkla izledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "an alarming indifference toward the well-being of his own children",
+        "translation": "kendi çocuklarının iyiliğine karşı endişe verici bir kayıtsızlık",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "After all, his indifference was probably merely a mood that would pass away.",
+        "translation": "Sonuçta onun kayıtsızlığı muhtemelen geçip gidecek bir ruh halinden ibaretti.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "My guardian threw his supplicant off with supreme indifference, and left him dancing on the pavement as if it were red hot.",
+        "translation": "Vasim, yalvaran adamı büyük bir kayıtsızlıkla silkeledi ve onu, kaldırım kızgınmış gibi zıplarken bıraktı.",
+        "source": "Charles Dickens · Great Expectations",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Beneath the vast indifference of heaven",
+        "translation": "Göğün uçsuz bucaksız kayıtsızlığı altında",
+        "source": "Warren Zevon · The Indifference of Heaven · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "sparse": {
+    "kind": "adjective",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/spɑːs/ · ABD /spɑːrs/",
+    "translation": "seyrek, az, yetersiz, dağınık",
+    "definition": "Present only in small amounts less than necessary or normal.",
+    "grammar": "sparser, sparsest · sıfat · sparse population/vegetation/hair/data · sparsely + sıfat/ participle (sparsely populated, sparsely furnished) · isim hâli sparseness (sayılamaz)",
+    "forms": [
+      {
+        "word": "sparsely",
+        "kind": "zarf",
+        "translation": "seyrek biçimde",
+        "example": {
+          "quote": "a sparsely populated area",
+          "translation": "seyrek nüfuslu bir bölge",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "sparseness",
+        "kind": "isim",
+        "translation": "seyreklik, azlık"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Az, kıt",
+        "words": [
+          "scant",
+          "scanty",
+          "scarce",
+          "meager",
+          "skimpy",
+          "slender",
+          "slim"
+        ],
+        "note": "Yeterli olandan az; sparse özellikle dağılımın seyrek olduğunu ima eder."
+      },
+      {
+        "label": "Yetersiz",
+        "words": [
+          "deficient",
+          "inadequate",
+          "insufficient",
+          "lacking",
+          "short",
+          "wanting"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: ihtiyacı karşılamayan miktar."
+      },
+      {
+        "label": "Çıplak, az",
+        "words": [
+          "bare",
+          "bare-bones",
+          "minimal",
+          "thin",
+          "spare",
+          "sparing"
+        ],
+        "note": "Gereken en azla yetinen; sparse'tan farklı olarak bazen bilinçli sadelik anlatır."
+      }
+    ],
+    "antonyms": [
+      "abundant",
+      "plentiful",
+      "dense",
+      "ample"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Bol",
+        "words": [
+          "abundant",
+          "ample",
+          "bountiful",
+          "copious",
+          "generous",
+          "liberal",
+          "plenteous",
+          "plentiful"
+        ],
+        "note": "Webster'ın zıtları: bol ve yeterli."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "sparse population",
+        "translation": "seyrek nüfus"
+      },
+      {
+        "phrase": "sparse vegetation",
+        "translation": "cılız bitki örtüsü"
+      },
+      {
+        "phrase": "sparse data",
+        "translation": "kıt veri"
+      },
+      {
+        "phrase": "sparse hair",
+        "translation": "seyrek saç"
+      },
+      {
+        "phrase": "sparse information",
+        "translation": "yetersiz bilgi"
+      },
+      {
+        "phrase": "sparse grass",
+        "translation": "seyrek çimen"
+      },
+      {
+        "phrase": "sparse evidence",
+        "translation": "az kanıt"
+      },
+      {
+        "phrase": "sparsely populated",
+        "translation": "seyrek nüfuslu"
+      },
+      {
+        "phrase": "sparsely furnished",
+        "translation": "az eşyalı döşenmiş"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Reliable data is sparse.",
+        "translation": "Güvenilir veri kıt.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a sparsely populated area",
+        "translation": "seyrek nüfuslu bir bölge",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The room was sparsely furnished.",
+        "translation": "Oda az eşyayla döşenmişti.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "open land is sparse around here",
+        "translation": "buralarda açık arazi azdır",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "In this latter end of autumn, with a sparse remnant of yellow leaves falling slowly athwart the dark evergreens in a stillness without sunshine, the house too had an air of autumnal decline, and Mr.",
+        "translation": "Güz sonunda, güneşsiz bir sessizlikte, koyu yeşil ağaçların arasından yavaşça düşen birkaç sarı yaprak kalıntısıyla, ev de sonbahar solgunluğu taşıyordu.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      {
+        "quote": "Across the track was a pasture of dwarf clover and sparse lawn cut by earthy cow-paths; beyond its placid narrow green, the rough immensity of new stubble, jagged with wheat-stacks like huge pineapples.",
+        "translation": "Raylar boyunca cüce yoncalarla seyrek çimenlerin ve toprak inek yollarının kestiği bir otlak uzanıyordu; sakin dar yeşilliğin ötesinde, kocaman ananaslar gibi buğday yığınlarıyla tırtıklı, yeni anızın engin pürüzlülüğü vardı.",
+        "source": "Sinclair Lewis · Main Street",
+        "url": "https://www.gutenberg.org/ebooks/543"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "With autumn leaves falling sparse across the mid-afternoon",
+        "translation": "Öğleden sonranın ortasında seyrekçe dökülen sonbahar yapraklarıyla",
+        "source": "The 1975 · Loving Someone · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }

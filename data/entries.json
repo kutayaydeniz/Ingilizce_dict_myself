@@ -12152,5 +12152,1625 @@
       }
     ],
     "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "discern": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/dɪˈsɜːn/ · ABD /dɪˈsɚn/",
+    "translation": "(fiil) seçmek, fark etmek, zar zor görmek · anlamak, kavramak · ayırt etmek",
+    "definition": "Verb: to see, hear, or notice (something) with difficulty or effort; to come to know, recognize, or understand (something).",
+    "grammar": "discerns, discerned, discerning · geçişli fiil: discern something · discern between A and B / discern A from B (ayırt etmek) · discern what/how/whether … · çoğunlukla can/could ile: could just discern · resmî ve yazılı dilde yaygın",
+    "forms": [
+      {
+        "word": "discernible",
+        "kind": "sıfat",
+        "translation": "fark edilebilir, seçilebilir",
+        "example": {
+          "quote": "There is no discernible difference between the original and the copy.",
+          "translation": "Orijinal ile kopya arasında fark edilebilir bir ayrım yok.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "discernibly",
+        "kind": "zarf",
+        "translation": "gözle görülür biçimde",
+        "example": {
+          "quote": "The original and copy aren't discernibly different.",
+          "translation": "Orijinal ile kopya gözle görülür biçimde farklı değil.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "discerning",
+        "kind": "sıfat",
+        "translation": "sezgisi ve zevki keskin, ince eleyip sık dokuyan"
+      },
+      {
+        "word": "discernment",
+        "kind": "isim",
+        "translation": "ayırt etme yetisi, sağduyulu yargı"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Görmek, fark etmek",
+        "words": [
+          "catch",
+          "distinguish",
+          "espy",
+          "notice",
+          "observe",
+          "perceive",
+          "spot",
+          "spy"
+        ],
+        "note": "Gözle bir şeyi fark etmek. discern bunlardan farklı olarak çoğu zaman sis, karanlık gibi bir engele rağmen güçlükle seçmeyi anlatır."
+      },
+      {
+        "label": "Ayırt etmek",
+        "words": [
+          "differentiate",
+          "discriminate",
+          "distinguish",
+          "separate"
+        ],
+        "note": "İki şey arasındaki farkı görmek; discern burada daha çok akılla, incelikle fark etmeyi anlatır."
+      },
+      {
+        "label": "Anlamak",
+        "words": [
+          "comprehend",
+          "decipher",
+          "grasp",
+          "perceive",
+          "recognize",
+          "make out"
+        ],
+        "note": "Bir şeyin anlamını kavramak; discern genellikle kolay görünmeyen bir anlamı sezmeyi anlatır."
+      }
+    ],
+    "antonyms": [
+      "confuse",
+      "mistake",
+      "miss",
+      "overlook"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Karıştırmak",
+        "words": [
+          "confuse",
+          "mistake",
+          "mix (up)"
+        ],
+        "note": "Farkı görememek, birini ötekiyle karıştırmak."
+      },
+      {
+        "label": "Gözden kaçırmak",
+        "words": [
+          "disregard",
+          "ignore",
+          "miss",
+          "overlook",
+          "neglect"
+        ],
+        "note": "Webster'ın yakın zıtları: bir şeyi hiç fark etmemek ya da önemsememek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "discern a pattern",
+        "translation": "bir örüntü seçmek"
+      },
+      {
+        "phrase": "discern the difference",
+        "translation": "farkı ayırt etmek"
+      },
+      {
+        "phrase": "discern between right and wrong",
+        "translation": "doğruyu yanlıştan ayırt etmek"
+      },
+      {
+        "phrase": "discern the meaning",
+        "translation": "anlamı kavramak"
+      },
+      {
+        "phrase": "hard / difficult to discern",
+        "translation": "fark etmesi zor"
+      },
+      {
+        "phrase": "barely / dimly discern",
+        "translation": "güçlükle / belli belirsiz seçmek"
+      },
+      {
+        "phrase": "discern what",
+        "translation": "neyin … olduğunu anlamak"
+      },
+      {
+        "phrase": "discern whether",
+        "translation": "… olup olmadığını anlamak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "We could just discern [=distinguish, make out] the ship through the fog.",
+        "translation": "Gemiyi sisin içinden ancak seçebiliyorduk.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The reasons behind this sudden change are difficult to discern.",
+        "translation": "Bu ani değişikliğin ardındaki nedenleri anlamak zor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The purpose of the study is to discern [=identify] patterns of criminal behavior.",
+        "translation": "Çalışmanın amacı suç davranışındaki örüntüleri belirlemek.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "unable to discern [=distinguish] right from wrong",
+        "translation": "doğruyu yanlıştan ayıramayan",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "barely able to discern the garden gate through the mist",
+        "translation": "bahçe kapısını sisin içinde zar zor seçebilen",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "too young to discern between right and wrong",
+        "translation": "doğruyla yanlış arasındaki farkı ayırt edemeyecek kadar küçük",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Rain, wind, and darkness filled the air; nevertheless, I dimly discerned a wall before me and a door open in it; through this door I passed with my new guide: she shut and locked it behind her.",
+        "translation": "Hava yağmur, rüzgâr ve karanlıkla doluydu; yine de önümde bir duvarı ve duvarda açık bir kapıyı belli belirsiz seçtim; yeni rehberimle o kapıdan geçtim, kadın kapıyı arkamızdan kapatıp kilitledi.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "By their uncertain light she thought she could discern it to be drawn by four horses; and this, while it told the excess of her poor mother’s alarm, gave some explanation to such unexpected rapidity.",
+        "translation": "O belirsiz ışıkta arabayı dört atın çektiğini seçebildiğini sandı; bu da zavallı annesinin telaşının ne kadar büyük olduğunu gösteriyor, böyle beklenmedik bir hızı biraz açıklıyordu.",
+        "source": "Jane Austen · Sense and Sensibility",
+        "url": "https://www.gutenberg.org/ebooks/161"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "offspring": {
+    "kind": "noun",
+    "unit": "Ev ve çevre",
+    "ipa": "/ˈɒfsprɪŋ/ · ABD /ˈɑːfˌsprɪŋ/",
+    "translation": "(isim) çocuk(lar), döl, yavru, soy",
+    "definition": "Noun: a person's child; the young of an animal or plant.",
+    "grammar": "Çoğul hâli de offspring'tir (offsprings nadirdir) · tekil ya da çoğul gibi kullanılır: the offspring is / are · his/her/their offspring · offspring of … · resmî ya da bilimsel dil; günlük dilde şakacı biçimde çocuklar için de kullanılır",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Soy, döl",
+        "words": [
+          "issue",
+          "posterity",
+          "progeny",
+          "seed",
+          "spawn",
+          "get",
+          "fruit"
+        ],
+        "note": "Bir kişi ya da hayvanın soyundan gelenler. offspring bunlardan daha nötr ve yaygındır; progeny ve posterity daha edebî ya da hukuki, spawn ise çoğunlukla olumsuzdur."
+      },
+      {
+        "label": "Aile ve yavru",
+        "words": [
+          "brood",
+          "litter",
+          "young",
+          "child",
+          "scion",
+          "family",
+          "kin",
+          "lineage",
+          "stock"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: brood ve litter tek seferde doğan yavrular, scion soyluların çocuğu, lineage ise soy zinciridir."
+      }
+    ],
+    "antonyms": [
+      "ancestor",
+      "forebear",
+      "parent",
+      "progenitor"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Ata ve ebeveyn",
+        "words": [
+          "ancestor",
+          "antecedent",
+          "forebear",
+          "forefather",
+          "grandfather",
+          "parent",
+          "progenitor",
+          "primogenitor",
+          "father"
+        ],
+        "note": "Webster'ın yakın zıtları: offspring soydan gelenleri, bunlar ise soyun çıktığı kişileri anlatır."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "offspring of …",
+        "translation": "…'in çocuğu / yavrusu"
+      },
+      {
+        "phrase": "one's own offspring",
+        "translation": "kişinin kendi çocukları"
+      },
+      {
+        "phrase": "male / female offspring",
+        "translation": "erkek / dişi yavru"
+      },
+      {
+        "phrase": "produce offspring",
+        "translation": "döl vermek"
+      },
+      {
+        "phrase": "healthy offspring",
+        "translation": "sağlıklı yavrular"
+      },
+      {
+        "phrase": "hybrid offspring",
+        "translation": "melez döl"
+      },
+      {
+        "phrase": "legitimate / illegitimate offspring",
+        "translation": "meşru / gayrimeşru çocuk"
+      },
+      {
+        "phrase": "future offspring",
+        "translation": "gelecekteki çocuklar"
+      },
+      {
+        "phrase": "parent and offspring",
+        "translation": "ebeveyn ve yavru"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The disease can be transmitted from parent to offspring.",
+        "translation": "Hastalık ebeveynden çocuğa geçebilir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The show is about two couples and the adventures of their rebellious offspring.",
+        "translation": "Dizi iki çifti ve asi çocuklarının maceralarını anlatıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The colt is the offspring of two racing champions.",
+        "translation": "Tay, iki yarış şampiyonunun yavrusu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the racehorse's offspring all proved to be very good racers as well",
+        "translation": "yarış atının tüm yavruları da çok iyi yarışçı çıktı",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "the couple celebrated their 50th wedding anniversary surrounded by three generations of offspring",
+        "translation": "çift 50. evlilik yıldönümünü üç kuşaktan çocuklarıyla çevrili olarak kutladı",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "She left to my care her only child, a little girl, the offspring of her first guilty connection, who was then about three years old.",
+        "translation": "Tek çocuğunu, ilk suçlu ilişkisinden doğan küçük bir kızı, o sırada yaklaşık üç yaşındaydı, bana emanet etti.",
+        "source": "Jane Austen · Sense and Sensibility",
+        "url": "https://www.gutenberg.org/ebooks/161"
+      },
+      {
+        "quote": "My mother had much desired to have a daughter, but I continued their single offspring.",
+        "translation": "Annem çok istemişti bir kızı olsun, ama ben onların tek çocuğu olarak kaldım.",
+        "source": "Mary Wollstonecraft Shelley · Frankenstein; or, The modern Prometheus",
+        "url": "https://www.gutenberg.org/ebooks/84"
+      },
+      {
+        "quote": "Mistress and man were engaged in the operation of making a lamb ‘take,’ which is performed whenever an ewe has lost her own offspring, one of the twins of another ewe being given her as a substitute.",
+        "translation": "Hanım ile adamı, bir kuzuyu ‘benimsetme’ işiyle uğraşıyordu; bu iş, bir koyun kendi yavrusunu kaybettiğinde yapılır ve başka bir koyunun ikizlerinden biri ona yerine verilir.",
+        "source": "Thomas Hardy · Far from the Madding Crowd",
+        "url": "https://www.gutenberg.org/ebooks/27"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "quell": {
+    "kind": "verb",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/kwel/ · ABD /kwɛl/",
+    "translation": "(fiil) bastırmak, yatıştırmak, susturmak, yok etmek (isyanı, korkuyu)",
+    "definition": "Verb: to end or stop (something) usually by using force; to calm or reduce (something, such as fear or worry).",
+    "grammar": "quells, quelled, quelling · geçişli fiil: quell something · nesne olarak riot, rebellion, unrest, fear, doubt, anxiety gibi sözcükler alır · resmî ve haber dili",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Güçle bastırmak",
+        "words": [
+          "crush",
+          "put down",
+          "quash",
+          "repress",
+          "squash",
+          "subdue",
+          "suppress",
+          "crack down (on)"
+        ],
+        "note": "Bir isyanı ya da karışıklığı zorla bitirmek. quell bunlardan farklı olarak hem güç kullanımını hem de ortalığın yatışmasını vurgular; crush daha sert, subdue daha hafiftir."
+      },
+      {
+        "label": "Susturmak",
+        "words": [
+          "hush",
+          "mute",
+          "quiet",
+          "settle",
+          "shush",
+          "silence",
+          "squelch",
+          "still"
+        ],
+        "note": "Gürültüyü ya da konuşmayı kesmek; quell bunu otoriteyle yapar."
+      },
+      {
+        "label": "Söndürmek, boğmak",
+        "words": [
+          "douse",
+          "extinguish",
+          "quench",
+          "smother",
+          "stifle"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: bir ateşi söndürür gibi duyguyu ya da olayı bitirmek."
+      }
+    ],
+    "antonyms": [
+      "incite",
+      "provoke",
+      "foment",
+      "encourage"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Körüklemek",
+        "words": [
+          "foment",
+          "incite",
+          "instigate",
+          "provoke",
+          "stir",
+          "whip (up)"
+        ],
+        "note": "Webster'ın yakın zıtları: quell bir olayı bitirir, bunlar çıkmasına yol açar ya da alevlendirir."
+      },
+      {
+        "label": "Desteklemek",
+        "words": [
+          "abet",
+          "aid",
+          "assist",
+          "back",
+          "support",
+          "foster",
+          "nourish",
+          "nurture",
+          "promote"
+        ],
+        "note": "Bir şeyin büyümesine yardım etmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "quell a riot",
+        "translation": "isyanı bastırmak"
+      },
+      {
+        "phrase": "quell a rebellion",
+        "translation": "ayaklanmayı bastırmak"
+      },
+      {
+        "phrase": "quell fears",
+        "translation": "korkuları yatıştırmak"
+      },
+      {
+        "phrase": "quell unrest",
+        "translation": "huzursuzluğu dindirmek"
+      },
+      {
+        "phrase": "quell rumors",
+        "translation": "söylentileri susturmak"
+      },
+      {
+        "phrase": "quell disturbances",
+        "translation": "karışıklıkları bastırmak"
+      },
+      {
+        "phrase": "help quell",
+        "translation": "bastırmaya yardım etmek"
+      },
+      {
+        "phrase": "quell doubts",
+        "translation": "şüpheleri gidermek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Police quelled [=quashed] the riot.",
+        "translation": "Polis isyanı bastırdı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The president's remarks quelled [=eased] employees' fears.",
+        "translation": "Başkanın sözleri çalışanların korkularını yatıştırdı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the National Guard was called in to help quell the late-night disturbances downtown",
+        "translation": "Ulusal Muhafız, şehir merkezindeki gece olaylarını bastırmaya yardım etmek için çağrıldı",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "the principal held up her hand to quell the students so they could hear the urgent announcement",
+        "translation": "müdire, öğrencilerin acil duyuruyu duyabilmesi için elini kaldırıp onları susturdu",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Discipline prevailed: in five minutes the confused throng was resolved into order, and comparative silence quelled the Babel clamour of tongues.",
+        "translation": "Disiplin üstün geldi: beş dakika içinde karışık kalabalık düzene girdi ve göreli bir sessizlik, dillerin Babil gürültüsünü bastırdı.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "Fred’s mind, on the other hand, was busy with an anxiety which even his ready hopefulness could not immediately quell.",
+        "translation": "Fred'in zihni ise, her zamanki umutlu hâlinin bile hemen yatıştıramadığı bir kaygıyla meşguldü.",
+        "source": "George Eliot · Middlemarch",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      {
+        "quote": "But at once quelling the storm within her, she sat down and began talking to their guest.",
+        "translation": "Ama içindeki fırtınayı hemen bastırarak oturdu ve konuklarıyla konuşmaya başladı.",
+        "source": "graf Leo Tolstoy · Anna Karenina",
+        "url": "https://www.gutenberg.org/ebooks/1399"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "imperative": {
+    "kind": "adjective · noun",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/ɪmˈperətɪv/ · ABD /ɪmˈperətɪv/",
+    "translation": "(sıfat) zorunlu, çok önemli, hayati · buyurgan, emredici · (dilbilgisi) emir kipinde · (isim) zorunluluk, gereklilik, görev · emir kipi",
+    "definition": "Adjective: very important; having the form that expresses a command rather than a statement or a question; expressing a command in a forceful and confident way. Noun: a command, rule, duty, etc., that is very important or necessary; the form that a verb or sentence has when it is expressing a command.",
+    "grammar": "sıfat: more imperative, most imperative · It is imperative that + özne + fiilin yalın hâli (It is imperative that he be informed) · It is imperative to + fiil · isim: sayılabilir (a moral imperative; legal imperatives) · dilbilgisinde the imperative (mood) = emir kipi · resmî dil",
+    "forms": [
+      {
+        "word": "imperatively",
+        "kind": "zarf",
+        "translation": "buyurgan bir tavırla, zorunlu olarak"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Zorunlu",
+        "words": [
+          "compulsory",
+          "mandatory",
+          "obligatory",
+          "required",
+          "necessary",
+          "incumbent"
+        ],
+        "note": "Yasa ya da kuralla bağlayıcı olan. imperative bunlardan farklı olarak ayrıca durumun ciddiyetini ve ertelenemezliğini vurgular."
+      },
+      {
+        "label": "Vazgeçilmez",
+        "words": [
+          "critical",
+          "essential",
+          "indispensable",
+          "vital",
+          "must-have",
+          "requisite"
+        ],
+        "note": "Onsuz olmayacak şey; imperative burada 'yapılması şart' ağırlığı taşır."
+      },
+      {
+        "label": "Acil",
+        "words": [
+          "acute",
+          "burning",
+          "critical",
+          "dire",
+          "pressing",
+          "urgent",
+          "exigent"
+        ],
+        "note": "Hemen ilgilenmeyi gerektiren; imperative resmî dilde bu aciliyeti güçlü biçimde söyler."
+      },
+      {
+        "label": "Emir, görev (isim)",
+        "words": [
+          "command",
+          "decree",
+          "directive",
+          "edict",
+          "injunction",
+          "order",
+          "duty",
+          "obligation",
+          "responsibility"
+        ],
+        "note": "imperative isim olarak hem verilen emri hem de insanın üstlendiği görevi anlatır."
+      }
+    ],
+    "antonyms": [
+      "optional",
+      "voluntary",
+      "elective",
+      "dispensable",
+      "unnecessary"
+    ],
+    "antonymGroups": [
+      {
+        "label": "İsteğe bağlı",
+        "words": [
+          "elective",
+          "optional",
+          "voluntary"
+        ],
+        "note": "Zorunlu olmayan, kişinin isteğine bırakılan."
+      },
+      {
+        "label": "Gereksiz",
+        "words": [
+          "dispensable",
+          "inessential",
+          "needless",
+          "nonessential",
+          "unnecessary",
+          "unneeded"
+        ],
+        "note": "Olmasa da olur: imperative'in tam tersi."
+      },
+      {
+        "label": "Acil olmayan",
+        "words": [
+          "noncritical",
+          "nonurgent"
+        ],
+        "note": "Hemen yapılması gerekmeyen."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "it is imperative that",
+        "translation": "… olması şarttır"
+      },
+      {
+        "phrase": "imperative need",
+        "translation": "acil ihtiyaç"
+      },
+      {
+        "phrase": "moral imperative",
+        "translation": "ahlaki zorunluluk"
+      },
+      {
+        "phrase": "categorical imperative",
+        "translation": "koşulsuz buyruk (Kant)"
+      },
+      {
+        "phrase": "imperative mood",
+        "translation": "emir kipi"
+      },
+      {
+        "phrase": "imperative sentence",
+        "translation": "emir cümlesi"
+      },
+      {
+        "phrase": "economic imperative",
+        "translation": "ekonomik zorunluluk"
+      },
+      {
+        "phrase": "strategic imperative",
+        "translation": "stratejik zorunluluk"
+      },
+      {
+        "phrase": "absolutely imperative",
+        "translation": "kesinlikle şart"
+      },
+      {
+        "phrase": "an imperative tone",
+        "translation": "buyurgan bir ses tonu"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "It is imperative that the public be informed about these dangers. = It is imperative to inform the public about these dangers.",
+        "translation": "Halkın bu tehlikelerden haberdar edilmesi şarttır.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "an imperative duty",
+        "translation": "vazgeçilmez bir görev",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "People resented his imperative tone of voice.",
+        "translation": "İnsanlar onun buyurgan ses tonuna içerledi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Eat your spinach! is an imperative sentence.",
+        "translation": "'Eat your spinach!' bir emir cümlesidir.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She considers it a moral imperative to help people in need.",
+        "translation": "İhtiyacı olanlara yardım etmeyi ahlaki bir görev sayıyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "proper equipment is imperative for the success of this chemical experiment",
+        "translation": "bu kimya deneyinin başarısı için uygun ekipman şart",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "an imperative need for medical supplies in the earthquake-ravaged country",
+        "translation": "depremle yıkılan ülkede tıbbi malzemeye acil ihtiyaç",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "It became imperative to lance the flying whale, or be content to lose him.",
+        "translation": "Kaçan balinayı zıpkınlamak ya da onu kaybetmeyi kabullenmek artık zorunlu hâle gelmişti.",
+        "source": "Herman Melville · Moby Dick; Or, The Whale",
+        "url": "https://www.gutenberg.org/ebooks/2701"
+      },
+      {
+        "quote": "It was imperative that she should go home.",
+        "translation": "Eve gitmesi şarttı.",
+        "source": "Thomas Hardy · Tess of the d'Urbervilles: A Pure Woman",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      },
+      {
+        "quote": "I therefore tried to raise her up, and said, as gravely as I could, that I thanked her, but my duty was imperative, and that I must go.",
+        "translation": "Bu yüzden onu kaldırmaya çalıştım ve olabildiğince ciddi bir sesle ona teşekkür ettiğimi, ama görevimin zorunlu olduğunu ve gitmem gerektiğini söyledim.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "coincide": {
+    "kind": "verb",
+    "unit": "Hareket ve değişim",
+    "ipa": "/ˌkəʊɪnˈsaɪd/ · ABD /ˌkoʊənˈsaɪd/",
+    "translation": "(fiil) aynı zamana denk gelmek, çakışmak · (fikir, çıkar) örtüşmek, uyuşmak, aynı olmak",
+    "definition": "Verb: to happen at the same time as something else; to agree with something exactly or to be the same as something else.",
+    "grammar": "coincides, coincided, coinciding · geçişsiz fiil · coincide with something (en yaygın kalıp) · edilgen kullanılmaz · özne çoğul olursa with gerekmez: The earthquakes coincided · zaman için: coincide with an event; görüş/çıkar için: interests/goals/opinions coincide",
+    "forms": [
+      {
+        "word": "coincidence",
+        "kind": "isim",
+        "translation": "tesadüf, rastlantı; denk gelme"
+      },
+      {
+        "word": "coincident",
+        "kind": "sıfat",
+        "translation": "aynı anda olan, örtüşen"
+      },
+      {
+        "word": "coincidental",
+        "kind": "sıfat",
+        "translation": "tesadüfi, rastlantısal"
+      },
+      {
+        "word": "coincidentally",
+        "kind": "zarf",
+        "translation": "tesadüfen"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Aynı anda olmak",
+        "words": [
+          "accompany",
+          "attend",
+          "coexist",
+          "co-occur",
+          "synchronize",
+          "concur"
+        ],
+        "note": "İki şeyin aynı zamanda olması. coincide, bunun çoğu kez tesadüfen ya da bir plan sonucu denk gelmesini anlatır."
+      },
+      {
+        "label": "Uyuşmak",
+        "words": [
+          "accord",
+          "agree",
+          "correspond",
+          "match",
+          "tally",
+          "square",
+          "conform",
+          "dovetail",
+          "fit",
+          "harmonize"
+        ],
+        "note": "İki şeyin her noktada örtüşmesi; coincide tam örtüşmeyi vurgular."
+      },
+      {
+        "label": "Aynı fikirde olmak",
+        "words": [
+          "agree",
+          "concur"
+        ],
+        "note": "Aynı görüşe varmak; coincide burada görüşlerin kendiliğinden aynı çıkmasıdır."
+      }
+    ],
+    "antonyms": [
+      "differ",
+      "disagree",
+      "clash",
+      "conflict",
+      "diverge"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Ayrışmak",
+        "words": [
+          "differ (from)",
+          "disagree (with)",
+          "diverge"
+        ],
+        "note": "Aynı zamanda ya da aynı noktada buluşmamak."
+      },
+      {
+        "label": "Çatışmak",
+        "words": [
+          "clash",
+          "conflict",
+          "contradict",
+          "dispute",
+          "oppose"
+        ],
+        "note": "Webster'ın yakın zıtları: fikir ya da çıkarların çakışması yerine uyuşmazlık."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "coincide with",
+        "translation": "… ile aynı zamana denk gelmek / örtüşmek"
+      },
+      {
+        "phrase": "coincide exactly",
+        "translation": "tam örtüşmek"
+      },
+      {
+        "phrase": "coincide closely",
+        "translation": "büyük ölçüde örtüşmek"
+      },
+      {
+        "phrase": "coincide perfectly",
+        "translation": "mükemmel biçimde örtüşmek"
+      },
+      {
+        "phrase": "not necessarily coincide",
+        "translation": "her zaman örtüşmek zorunda değil"
+      },
+      {
+        "phrase": "interests coincide",
+        "translation": "çıkarlar örtüşür"
+      },
+      {
+        "phrase": "be timed to coincide with",
+        "translation": "… ile aynı zamana denk getirilmek"
+      },
+      {
+        "phrase": "opinions coincide",
+        "translation": "görüşler uyuşur"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The earthquakes coincided.",
+        "translation": "Depremler aynı zamana denk geldi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The population increase coincided with rapid industrial growth.",
+        "translation": "Nüfus artışı hızlı sanayi büyümesiyle aynı döneme denk geldi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The parade is scheduled to coincide with the city's 200th birthday.",
+        "translation": "Geçit töreni şehrin 200. yıldönümüne denk getirilecek şekilde planlandı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The goals of the business partners coincide.",
+        "translation": "İş ortaklarının hedefleri örtüşüyor.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her job coincided well with her career goals.",
+        "translation": "İşi kariyer hedefleriyle iyi örtüşüyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the heaviest snowfall of the season coincided with the start of our weeklong ski vacation",
+        "translation": "sezonun en yoğun kar yağışı bir haftalık kayak tatilimizin başlangıcına denk geldi",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "their wishes coincide exactly with my desire",
+        "translation": "onların istekleri benim arzumla tam olarak örtüşüyor",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Thought fitted thought; opinion met opinion: we coincided, in short, perfectly.",
+        "translation": "Düşünce düşünceye uydu, görüş görüşle buluştu: kısacası mükemmel biçimde uyuşuyorduk.",
+        "source": "Charlotte Brontë · Jane Eyre: An Autobiography",
+        "url": "https://www.gutenberg.org/ebooks/1260"
+      },
+      {
+        "quote": "I could not be happy with a man whose taste did not in every point coincide with my own.",
+        "translation": "Zevkleri her noktada benimkiyle örtüşmeyen bir adamla mutlu olamazdım.",
+        "source": "Jane Austen · Sense and Sensibility",
+        "url": "https://www.gutenberg.org/ebooks/161"
+      },
+      {
+        "quote": "The most vigorous expression of a resolution does not always coincide with the greatest vigour of the resolution itself.",
+        "translation": "Bir kararlılığın en güçlü ifadesi, her zaman kararlılığın kendisinin en güçlü olduğu ana denk gelmez.",
+        "source": "Thomas Hardy · Far from the Madding Crowd",
+        "url": "https://www.gutenberg.org/ebooks/27"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "'Cause we both coincide",
+        "translation": "Çünkü ikimiz de aynı noktada buluşuyoruz.",
+        "source": "Catfish and the Bottlemen · Coincide · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "unilateral": {
+    "kind": "adjective",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ˌjuːnɪˈlætərəl/ · ABD /ˌjuːnɪˈlætərəl/",
+    "translation": "tek taraflı, tek yanlı, tek yönlü",
+    "definition": "involving only one group or country",
+    "grammar": "Sıfattır, isimden önce kullanılır: unilateral action / decision / declaration. Karşıtı bilateral (iki taraflı), multilateral (çok taraflı). Zarfı unilaterally; isim hâli unilateralism (sayılamaz). Tıpta 'tek taraflı (vücudun bir yanında)' anlamında da geçer.",
+    "forms": [
+      {
+        "word": "unilateralism",
+        "kind": "isim",
+        "translation": "tek taraflılık, tek taraflı politika"
+      },
+      {
+        "word": "unilaterally",
+        "kind": "zarf",
+        "translation": "tek taraflı olarak",
+        "example": {
+          "quote": "We will act unilaterally to defend our interests.",
+          "translation": "Çıkarlarımızı korumak için tek taraflı hareket edeceğiz.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Tek",
+        "words": [
+          "single",
+          "individual"
+        ],
+        "note": "Webster Thesaurus'ta 'single, individual' anlamıyla verilir; unilateral ise özellikle birden çok tarafın olabileceği bir işte yalnızca bir tarafın hareket etmesini anlatır."
+      }
+    ],
+    "antonyms": [
+      "bilateral",
+      "multilateral",
+      "trilateral"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Çok taraflı",
+        "words": [
+          "bilateral",
+          "multilateral",
+          "trilateral"
+        ],
+        "note": "Webster'ın karşılaştır notu: iki, üç ya da daha çok tarafın birlikte katıldığı durumlar; unilateral'de tek taraf karar verir."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "unilateral action",
+        "translation": "tek taraflı eylem"
+      },
+      {
+        "phrase": "unilateral declaration",
+        "translation": "tek taraflı bildiri"
+      },
+      {
+        "phrase": "unilateral decision",
+        "translation": "tek taraflı karar"
+      },
+      {
+        "phrase": "unilateral disarmament",
+        "translation": "tek taraflı silahsızlanma"
+      },
+      {
+        "phrase": "unilateral cease-fire",
+        "translation": "tek taraflı ateşkes"
+      },
+      {
+        "phrase": "unilateral measures",
+        "translation": "tek taraflı önlemler"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Our country is prepared to take unilateral action.",
+        "translation": "Ülkemiz tek taraflı adım atmaya hazır.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "a unilateral cease-fire",
+        "translation": "tek taraflı bir ateşkes",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We will act unilaterally to defend our interests.",
+        "translation": "Çıkarlarımızı korumak için tek taraflı hareket edeceğiz.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "He turned squarely from her and, peering earnestly at Kennicott, resumed, ‘Doctor, what's been your experience with unilateral pyelonephritis?",
+        "translation": "Ona sırtını dönüp Kennicott'a dikkatle bakarak sürdürdü: ‘Doktor, tek taraflı piyelonefrit konusundaki deneyiminiz nedir?",
+        "source": "Sinclair Lewis · Main Street",
+        "url": "https://www.gutenberg.org/ebooks/543"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Unilaterally I withdraw",
+        "translation": "Tek taraflı olarak çekiliyorum.",
+        "source": "Sparks · Reinforcements · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "distort": {
+    "kind": "verb",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/dɪˈstɔːt/ · ABD /dɪˈstoɚt/",
+    "translation": "(fiil) çarpıtmak, bozmak, biçimini bozmak, saptırmak",
+    "definition": "1. to change the natural, normal, or original shape, appearance, or sound of (something) in a way that is usually not attractive or pleasing. 2. to change (something) so that it is no longer true or accurate.",
+    "grammar": "distorts, distorted, distorting · geçişli fiil (distort the facts); biçim/ses için geçişsiz de kullanılır: The plastic distorted. Sık edilgen: be distorted by. Sıfat hâli distorted (more distorted), isim hâli distortion (sayılabilir/sayılamaz).",
+    "forms": [
+      {
+        "word": "distorted",
+        "kind": "sıfat",
+        "translation": "çarpık, bozulmuş",
+        "example": {
+          "quote": "He had a distorted view of the situation.",
+          "translation": "Duruma çarpık bir gözle bakıyordu.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      },
+      {
+        "word": "distortion",
+        "kind": "isim",
+        "translation": "çarpıtma, bozulma, distorsiyon",
+        "example": {
+          "quote": "The statement was an intentional distortion of the facts.",
+          "translation": "Bu açıklama gerçeklerin kasıtlı bir çarpıtılmasıydı.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Anlamı çarpıtmak",
+        "words": [
+          "falsify",
+          "misinterpret",
+          "misrepresent",
+          "misstate",
+          "pervert",
+          "slant",
+          "twist",
+          "garble",
+          "color"
+        ],
+        "note": "Bir şeyin anlamını ya da izlenimini değiştirmek; distort bunların arasında en genel olanıdır, kasıtlı da kasıtsız da olabilir."
+      },
+      {
+        "label": "Biçimini bozmak",
+        "words": [
+          "contort",
+          "deform",
+          "misshape",
+          "warp",
+          "twist"
+        ],
+        "note": "Fiziksel şekli doğal hâlinden çıkarmak; warp özellikle bükülüp eğrilen cisimler için, contort yüz ve vücut için kullanılır."
+      }
+    ],
+    "antonyms": [
+      "clarify",
+      "explain",
+      "straighten",
+      "interpret"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Açıklığa kavuşturmak",
+        "words": [
+          "clarify",
+          "clear up",
+          "explain",
+          "illuminate",
+          "interpret",
+          "spell out"
+        ],
+        "note": "Webster'ın yakın zıtları: anlamı çarpıtmanın tersi, netleştirmek."
+      },
+      {
+        "label": "Düzeltmek",
+        "words": [
+          "straighten",
+          "unbend",
+          "uncurl"
+        ],
+        "note": "Bozulmuş biçimi yeniden düzgün hâle getirmek."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "distort the facts",
+        "translation": "gerçekleri çarpıtmak"
+      },
+      {
+        "phrase": "distort reality",
+        "translation": "gerçekliği çarpıtmak"
+      },
+      {
+        "phrase": "distort competition",
+        "translation": "rekabeti bozmak"
+      },
+      {
+        "phrase": "distort the truth",
+        "translation": "gerçeği saptırmak"
+      },
+      {
+        "phrase": "distorted by pain",
+        "translation": "acıdan yüzü buruşmuş"
+      },
+      {
+        "phrase": "distorted view",
+        "translation": "çarpık bakış"
+      },
+      {
+        "phrase": "distort an image / a sound",
+        "translation": "görüntüyü / sesi bozmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "Her face was distorted by pain.",
+        "translation": "Yüzü acıdan buruşmuştu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The sound of the guitar was distorted.",
+        "translation": "Gitarın sesi bozuktu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Heat caused the plastic to distort.",
+        "translation": "Isı yüzünden plastik şeklini yitirdi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "She felt he was distorting the facts.",
+        "translation": "Onun gerçekleri çarpıttığını düşünüyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The story was distorted by the press.",
+        "translation": "Haber basın tarafından çarpıtıldı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "the coach's message was so distorted after passing through so many people that it was unintelligible",
+        "translation": "antrenörün mesajı o kadar çok kişinin ağzından geçtikten sonra öyle bozulmuştu ki anlaşılmaz hâle gelmişti",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Suddenly the door was burst open, and in rushed my patient, with his face distorted with passion.",
+        "translation": "Birden kapı patlarcasına açıldı ve hastam öfkeden çarpılmış yüzüyle içeri daldı.",
+        "source": "Bram Stoker · Dracula",
+        "url": "https://www.gutenberg.org/ebooks/345"
+      },
+      {
+        "quote": "The swift stream raced and gyrated under them, tossing, distorting, and splitting the moon’s reflected face.",
+        "translation": "Hızlı akıntı altlarında hızla dönerek ayın yansıyan yüzünü sallıyor, bozuyor ve parçalıyordu.",
+        "source": "Thomas Hardy · Tess of the d'Urbervilles: A Pure Woman",
+        "url": "https://www.gutenberg.org/ebooks/110"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "Distort the light beam until I like me",
+        "translation": "Kendimi sevene kadar ışık huzmesini bozuyorum.",
+        "source": "Bastille · Distorted Light Beam · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "pedestal": {
+    "kind": "noun",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈpedɪstl/ · ABD /ˈpɛdəstl̟/",
+    "translation": "(isim) kaide, ayaklık, taban · put someone on a pedestal: birini yüceltmek, göklere çıkarmak",
+    "definition": "1. the base of a column or other tall object. 2. used to describe the position of someone who is admired, successful, etc.",
+    "grammar": "Sayılabilir isim: a pedestal, pedestals. Mecaz anlamda kalıplaşmıştır: put/place someone on a pedestal (birini yüceltmek), knock someone off their pedestal (birini yerinden indirmek), be on a pedestal.",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Taban, dayanak",
+        "words": [
+          "base",
+          "stand",
+          "plinth",
+          "support"
+        ],
+        "note": "Bir şeyin üzerinde durduğu alt kısım; pedestal özellikle heykel, vazo ya da sütun gibi gösterilen nesnenin altındaki yüksekçe kaidedir."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "put someone on a pedestal",
+        "translation": "birini yüceltmek, kusursuz görmek"
+      },
+      {
+        "phrase": "place someone on a pedestal",
+        "translation": "birini yüce bir yere koymak"
+      },
+      {
+        "phrase": "knock someone off their pedestal",
+        "translation": "birini yüksek yerinden indirmek"
+      },
+      {
+        "phrase": "fall off a pedestal",
+        "translation": "yüceliğini yitirmek"
+      },
+      {
+        "phrase": "marble / stone pedestal",
+        "translation": "mermer / taş kaide"
+      },
+      {
+        "phrase": "pedestal of a statue",
+        "translation": "heykel kaidesi"
+      },
+      {
+        "phrase": "pedestal table / sink / desk",
+        "translation": "ayaklı masa / lavabo / çekmeceli masa"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "the pedestal of a vase/lamp/statue",
+        "translation": "bir vazonun/lambanın/heykelin kaidesi",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her boyfriend put/placed her on a pedestal. [=thought of her as a perfect person with no faults]",
+        "translation": "Erkek arkadaşı onu göklere çıkarıyordu. [= kusursuz biri olarak görüyordu]",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "They're trying to knock the champions off their pedestal. [=to defeat the champions]",
+        "translation": "Şampiyonları tahtlarından indirmeye çalışıyorlar. [= onları yenmek]",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "There's a tendency to put the person you love on a pedestal.",
+        "translation": "Sevdiğin kişiyi yüceltme eğilimi vardır.",
+        "source": "Merriam-Webster Thesaurus"
+      },
+      {
+        "quote": "The museum displayed the jewels on a pedestal inside a glass case.",
+        "translation": "Müze mücevherleri cam vitrinin içinde bir kaide üzerinde sergiledi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "I want to place her on a pedestal of gold and to see the world worship the woman who is mine.",
+        "translation": "Onu altından bir kaideye oturtmak ve dünyanın benim olan kadına tapınışını görmek istiyorum.",
+        "source": "Oscar Wilde · The Picture of Dorian Gray",
+        "url": "https://www.gutenberg.org/ebooks/174"
+      },
+      {
+        "quote": "‘Tom’ was evidently the idol of her life; never to be shaken on his pedestal by any commotion; always to be believed in, and done homage to with the whole faith of her heart, come what might.",
+        "translation": "‘Tom’ belli ki hayatının putuydu; hiçbir olay onu kaidesinden sarsamazdı; ne olursa olsun yüreğinin bütün inancıyla ona güvenilecek ve ona saygı gösterilecekti.",
+        "source": "Charles Dickens · David Copperfield",
+        "url": "https://www.gutenberg.org/ebooks/766"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "As this pedestal crumbles down",
+        "translation": "Bu kaide yıkılırken.",
+        "source": "Alanis Morissette · Pedestal · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "visceral": {
+    "kind": "adjective",
+    "unit": "Duygu, düşünce ve yargı",
+    "ipa": "/ˈvɪsərəl/ · ABD /ˈvɪsərəl/",
+    "translation": "içgüdüsel, bağırsaktan gelen, akıldan çok duygulara dayanan · (tıp) iç organlara ait",
+    "definition": "1. coming from strong emotions and not from logic or reason. 2. of or relating to the viscera.",
+    "grammar": "Sıfattır; çoğunlukla isimden önce: visceral reaction / hatred / fear. Birinci anlamı edebî (literary) bir kullanımdır. Tıpta visceral organs, visceral fat, visceral pain. Zarfı viscerally.",
+    "forms": [
+      {
+        "word": "viscerally",
+        "kind": "zarf",
+        "translation": "içgüdüsel olarak, iç dürtüyle",
+        "example": {
+          "quote": "They responded viscerally to the criticism.",
+          "translation": "Eleştiriye mantıkla değil, içgüdüsel bir tepkiyle karşılık verdiler.",
+          "source": "Merriam-Webster Learner's Dictionary"
+        }
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "İçgüdüsel",
+        "words": [
+          "instinctive",
+          "gut",
+          "deep-seated",
+          "intuitive"
+        ],
+        "note": "Mantık yürütmeden, doğrudan hisle verilen tepki; visceral bunlardan daha güçlü ve neredeyse bedensel bir duyguyu vurgular."
+      }
+    ],
+    "antonyms": [
+      "rational",
+      "intellectual",
+      "logical"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Mantıksal",
+        "words": [
+          "rational",
+          "intellectual",
+          "logical",
+          "cerebral"
+        ],
+        "note": "Duygudan çok akla ve düşünceye dayanan."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "visceral reaction",
+        "translation": "içgüdüsel tepki"
+      },
+      {
+        "phrase": "visceral hatred",
+        "translation": "içten gelen nefret"
+      },
+      {
+        "phrase": "visceral fear",
+        "translation": "içgüdüsel korku"
+      },
+      {
+        "phrase": "visceral fat",
+        "translation": "iç organ yağı"
+      },
+      {
+        "phrase": "visceral pain",
+        "translation": "iç organ ağrısı"
+      },
+      {
+        "phrase": "visceral organs",
+        "translation": "iç organlar"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "visceral hatred",
+        "translation": "içten gelen, kemiklere işlemiş nefret",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Her visceral reaction was to curse at the other driver.",
+        "translation": "İlk içgüdüsel tepkisi diğer sürücüye küfretmek oldu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "visceral tissues",
+        "translation": "iç organ dokuları",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He had a visceral reaction to the sight of blood.",
+        "translation": "Kanı görünce içgüdüsel bir tepki verdi.",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [],
+    "lyrics": [
+      {
+        "quote": "A visceral love runs the length of our veins",
+        "translation": "Damarlarımız boyunca akan, içten gelen bir sevgi var.",
+        "source": "John Mark McMillan · Visceral · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı."
+  },
+  "compromise": {
+    "kind": "noun · verb",
+    "unit": "Hukuk ve suç",
+    "ipa": "/ˈkɒmprəmaɪz/ · ABD /ˈkɑːmprəˌmaɪz/",
+    "translation": "(isim) uzlaşma, ödün, orta yol · (fiil) uzlaşmak, ödün vermek; zarar vermek, tehlikeye atmak, itibarını zedelemek",
+    "definition": "Noun: a way of reaching agreement in which each person or group gives up something that was wanted in order to end an argument or dispute; something that combines the qualities of two different things; a change that makes something worse and that is not done for a good reason. Verb: to give up something that you want in order to reach an agreement; to expose (something) to risk or danger; to damage or weaken (something); to damage (your reputation, integrity, etc.).",
+    "grammar": "compromises, compromised, compromising · isim: sayılabilir/sayılamaz; reach / make a compromise, compromise between A and B. Fiil: geçişsiz 'uzlaşmak' (compromise on something, compromise with someone); geçişli 'zedelemek' (compromise security / one's principles). compromise yourself: itibarını sarsmak.",
+    "forms": [
+      {
+        "word": "compromiser",
+        "kind": "isim",
+        "translation": "uzlaşmacı kişi"
+      },
+      {
+        "word": "compromising",
+        "kind": "sıfat",
+        "translation": "itibar zedeleyici, kişiyi zor durumda bırakan (compromising letters)"
+      }
+    ],
+    "synonymGroups": [
+      {
+        "label": "Uzlaşma",
+        "words": [
+          "agreement",
+          "settlement",
+          "middle ground",
+          "trade-off"
+        ],
+        "note": "Karşılıklı ödünle varılan anlaşma; compromise her iki tarafın da bir şeyden vazgeçtiğini vurgular."
+      },
+      {
+        "label": "Zarar vermek",
+        "words": [
+          "endanger",
+          "impair",
+          "jeopardize",
+          "undermine"
+        ],
+        "note": "Fiilin 'tehlikeye atmak, zayıflatmak' anlamı; Webster endanger ve impair ile eşleştirir."
+      }
+    ],
+    "antonyms": [
+      "stubbornness",
+      "intransigence"
+    ],
+    "antonymGroups": [
+      {
+        "label": "Tavizsizlik",
+        "words": [
+          "stubbornness",
+          "intransigence",
+          "inflexibility"
+        ],
+        "note": "Hiçbir şeyden vazgeçmemek; uzlaşmanın tersi."
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "reach a compromise",
+        "translation": "uzlaşmaya varmak"
+      },
+      {
+        "phrase": "make a compromise",
+        "translation": "ödün vermek"
+      },
+      {
+        "phrase": "political compromise",
+        "translation": "siyasi uzlaşma"
+      },
+      {
+        "phrase": "acceptable / reasonable compromise",
+        "translation": "kabul edilebilir / makul uzlaşma"
+      },
+      {
+        "phrase": "compromise solution",
+        "translation": "uzlaşma çözümü"
+      },
+      {
+        "phrase": "compromise on something",
+        "translation": "bir konuda ödün vermek"
+      },
+      {
+        "phrase": "compromise security",
+        "translation": "güvenliği tehlikeye atmak"
+      },
+      {
+        "phrase": "compromise your principles",
+        "translation": "ilkelerinden taviz vermek"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "The two sides were unable to reach a compromise. [=unable to come to an agreement]",
+        "translation": "İki taraf uzlaşmaya varamadı. [= anlaşamadı]",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "Both boys will have to make compromises if they are to share the room. [=they will each have to give up something in order to get along]",
+        "translation": "Odayı paylaşacaklarsa iki çocuk da ödün vermek zorunda kalacak. [= geçinmek için ikisi de bir şeyden vazgeçecek]",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The style is a happy compromise between formal and informal.",
+        "translation": "Tarz, resmî ile gündelik arasında iyi bir orta yol.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "The two sides were unwilling/unable to compromise.",
+        "translation": "İki taraf da uzlaşmak istemiyordu / uzlaşamıyordu.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "We can't reveal that information without compromising national security.",
+        "translation": "Bu bilgiyi ulusal güvenliği tehlikeye atmadan açıklayamayız.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He refused to do anything that might compromise his reputation/integrity/principles.",
+        "translation": "İtibarını / dürüstlüğünü / ilkelerini zedeleyebilecek hiçbir şey yapmayı kabul etmedi.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "He agreed to this compromise, and if Caddy had ever been happy in her life, she was happy when we sat down to work.",
+        "translation": "Bu uzlaşmayı kabul etti; Caddy hayatında hiç mutlu olduysa, işe oturduğumuzda mutluydu.",
+        "source": "Charles Dickens · Bleak House",
+        "url": "https://www.gutenberg.org/ebooks/1023"
+      },
+      {
+        "quote": "Your Majesty, as I understand, became entangled with this young person, wrote her some compromising letters, and is now desirous of getting those letters back.",
+        "translation": "Anladığım kadarıyla Majesteleri bu genç kadınla ilişkiye girdi, ona itibarını zedeleyecek birkaç mektup yazdı ve şimdi o mektupları geri almak istiyor.",
+        "source": "Arthur Conan Doyle · The Adventures of Sherlock Holmes",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      }
+    ],
+    "lyrics": [
+      {
+        "quote": "I won't compromise (I won't)",
+        "translation": "Ödün vermeyeceğim (vermeyeceğim).",
+        "source": "Molly Kate Kestner · Compromise · Genius ile bulundu, sözler LRCLIB ile doğrulandı"
+      }
+    ],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı; şarkılar Genius aramasıyla bulundu, sözleri LRCLIB'den doğrulandı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
+  },
+  "foist": {
+    "kind": "verb",
+    "unit": "Sınırlar ve kısıtlamalar",
+    "ipa": "/fɔɪst/ · ABD /ˈfoɪst/",
+    "translation": "(fiil) zorla kabul ettirmek, dayatmak, kakalamak, yutturmak",
+    "definition": "to force someone to accept (something that is not good or not wanted)",
+    "grammar": "foists, foisted, foisting · geçişli fiil; genellikle foist something on/upon someone. Sahte ya da kalitesiz bir şeyi satmak için foist off on kalıbı da kullanılır. Edilgen: be foisted on/upon.",
+    "forms": [],
+    "synonymGroups": [
+      {
+        "label": "Kakalamak",
+        "words": [
+          "fob off",
+          "palm",
+          "palm off",
+          "pass off"
+        ],
+        "note": "Değersiz ya da sahte bir şeyi gerçekmiş gibi yutturmak; foist bunlar gibi hem 'sahte şeyi satmak' hem de 'istenmeyeni zorla kabul ettirmek' anlamına gelir."
+      },
+      {
+        "label": "Dayatmak",
+        "words": [
+          "force",
+          "impose",
+          "inflict"
+        ],
+        "note": "Webster'ın ilgili sözcükleri: istenmeyen bir şeyi birine zorla yüklemek."
+      }
+    ],
+    "antonyms": [],
+    "antonymGroups": [],
+    "collocations": [
+      {
+        "phrase": "foist something on someone",
+        "translation": "bir şeyi birine dayatmak, kakalamak"
+      },
+      {
+        "phrase": "foist something upon someone",
+        "translation": "bir şeyi birine zorla kabul ettirmek"
+      },
+      {
+        "phrase": "foist off on",
+        "translation": "(değersiz şeyi) birine yutturmak"
+      },
+      {
+        "phrase": "foist your opinions on others",
+        "translation": "fikirlerini başkalarına dayatmak"
+      }
+    ],
+    "examples": [
+      {
+        "quote": "scams that foist high funeral expenses on grieving customers",
+        "translation": "yas tutan müşterilere yüksek cenaze masrafları yükleyen dolandırıcılıklar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "He foisted his prejudices upon his young students.",
+        "translation": "Önyargılarını genç öğrencilerine dayattı.",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "phony paintings foisted (off) on naive buyers",
+        "translation": "saf alıcılara yutturulan sahte tablolar",
+        "source": "Merriam-Webster Learner's Dictionary"
+      },
+      {
+        "quote": "shopkeepers who foist shoddy souvenirs on unsuspecting tourists",
+        "translation": "kuşkulanmayan turistlere kalitesiz hediyelik eşyalar kakalayan dükkâncılar",
+        "source": "Merriam-Webster Thesaurus"
+      }
+    ],
+    "literature": [
+      {
+        "quote": "Darya Alexandrovna certainly did not like this little way of Stepan Arkadyevitch’s of foisting his domestic duties on others.",
+        "translation": "Darya Aleksandrovna, Stepan Arkadyeviç'in ev işlerini başkalarına yıkma şeklindeki bu küçük huyunu elbette sevmiyordu.",
+        "source": "Leo Tolstoy · Anna Karenina",
+        "url": "https://www.gutenberg.org/ebooks/1399"
+      }
+    ],
+    "lyrics": [],
+    "sourceNote": "Tanım, telaffuz, türetilmiş kelimeler, örnekler ve eş/zıt anlamlılar Merriam-Webster Learner's Dictionary ve Thesaurus'tan, kalıplar Webster ve Datamuse'tan alındı. Edebî alıntılar Project Gutenberg metinlerinden birebir doğrulandı."
   }
 }
